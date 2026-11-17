@@ -1,0 +1,458 @@
+[
+ {
+  "case": "bread-2-omelettes",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bread, wheat, toasted",
+   "name": "Bread",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 1,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": 30,
+    "per_unit_max_grams": 40,
+    "per_unit_min_grams": 25,
+    "value": 1
+   },
+   "preparation_method": "TOASTED"
+  }
+ },
+ {
+  "case": "bread-2-omelettes",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Egg omelet",
+   "name": "Omelettes",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 2,
+    "origin": "USER_STATED",
+    "per_unit_grams": 100,
+    "per_unit_max_grams": 130,
+    "per_unit_min_grams": 70,
+    "value": 2
+   },
+   "preparation_method": "SAUTEED"
+  }
+ },
+ {
+  "case": "4-roti-dal",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bread, chapati or roti, whole wheat, cooked",
+   "name": "Roti",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 4,
+    "min_value": 4,
+    "origin": "USER_STATED",
+    "per_unit_grams": 40,
+    "per_unit_max_grams": 50,
+    "per_unit_min_grams": 30,
+    "value": 4
+   },
+   "preparation_method": "BAKED"
+  }
+ },
+ {
+  "case": "4-roti-dal",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Lentils, dal, cooked",
+   "name": "Dal",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 120,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "2-boiled-eggs",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Egg, whole, cooked, hard-boiled",
+   "name": "Boiled eggs",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 2,
+    "origin": "USER_STATED",
+    "per_unit_grams": 50,
+    "per_unit_max_grams": 60,
+    "per_unit_min_grams": 45,
+    "value": 2
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "1-guava",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Guava, raw",
+   "name": "Guava",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 1,
+    "min_value": 1,
+    "origin": "USER_STATED",
+    "per_unit_grams": 150,
+    "per_unit_max_grams": 200,
+    "per_unit_min_grams": 100,
+    "value": 1
+   },
+   "preparation_method": "RAW"
+  }
+ },
+ {
+  "case": "2-aloo-paratha-curd",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Paratha, potato stuffed, pan-fried",
+   "name": "Aloo paratha",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 2,
+    "origin": "USER_STATED",
+    "per_unit_grams": 160,
+    "per_unit_max_grams": 200,
+    "per_unit_min_grams": 120,
+    "value": 2
+   },
+   "preparation_method": "SHALLOW_FRIED"
+  }
+ },
+ {
+  "case": "2-aloo-paratha-curd",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Yogurt, plain, whole milk",
+   "name": "Curd",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 150,
+    "min_value": 50,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 100
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "thali-5",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bread, Indian flatbread, roti, cooked",
+   "name": "Roti",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 6,
+    "min_value": 6,
+    "origin": "USER_STATED",
+    "per_unit_grams": 40,
+    "per_unit_max_grams": 50,
+    "per_unit_min_grams": 30,
+    "value": 6
+   },
+   "preparation_method": "BAKED"
+  }
+ },
+ {
+  "case": "thali-5",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Lentils, cooked, seasoned",
+   "name": "Daal",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 120,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "thali-5",
+  "idx": 2,
+  "component": {
+   "canonical_name": "Rice, white, cooked",
+   "name": "Rice",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 100,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "thali-5",
+  "idx": 3,
+  "component": {
+   "canonical_name": "Potatoes, Indian potato curry, cooked",
+   "name": "Aloo sabzi",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 200,
+    "min_value": 80,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 140
+   },
+   "preparation_method": "SAUTEED"
+  }
+ },
+ {
+  "case": "thali-5",
+  "idx": 4,
+  "component": {
+   "canonical_name": "Yogurt, plain, with cucumber, Indian raita",
+   "name": "Raita",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 180,
+    "min_value": 70,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 120
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "dal-rice",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Rice, white, cooked",
+   "name": "Rice",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 300,
+    "min_value": 150,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 225
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "dal-rice",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Lentils, cooked",
+   "name": "Dal",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 120,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "roti-sabzi",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bread, roti, whole wheat, cooked",
+   "name": "Roti",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 3,
+    "min_value": 1,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": 40,
+    "per_unit_max_grams": 50,
+    "per_unit_min_grams": 30,
+    "value": 2
+   },
+   "preparation_method": "BAKED"
+  }
+ },
+ {
+  "case": "roti-sabzi",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Vegetable curry, Indian style, cooked",
+   "name": "Sabzi",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 100,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 175
+   },
+   "preparation_method": "SAUTEED"
+  }
+ },
+ {
+  "case": "banana-milkshake",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Milkshake, banana",
+   "name": "Banana milkshake",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 400,
+    "min_value": 200,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 300
+   },
+   "preparation_method": "BLENDED"
+  }
+ },
+ {
+  "case": "3-idli-sambar-chutney",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Idli, rice and black gram, steamed",
+   "name": "Idli",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 3,
+    "min_value": 3,
+    "origin": "USER_STATED",
+    "per_unit_grams": 40,
+    "per_unit_max_grams": 50,
+    "per_unit_min_grams": 30,
+    "value": 3
+   },
+   "preparation_method": "STEAMED"
+  }
+ },
+ {
+  "case": "3-idli-sambar-chutney",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Sambar, South Indian style",
+   "name": "Sambar",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 120,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "3-idli-sambar-chutney",
+  "idx": 2,
+  "component": {
+   "canonical_name": "Chutney, coconut",
+   "name": "Coconut chutney",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 60,
+    "min_value": 20,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 35
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "chicken-biryani-plate",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Chicken biryani, cooked",
+   "name": "Chicken biryani",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 500,
+    "min_value": 300,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 400
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "150g-rice",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Rice, white, cooked",
+   "name": "Cooked white rice",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 150,
+    "min_value": 150,
+    "origin": "USER_STATED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 150
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "1-banana",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bananas, raw",
+   "name": "Banana",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 1,
+    "min_value": 1,
+    "origin": "USER_STATED",
+    "per_unit_grams": 118,
+    "per_unit_max_grams": 136,
+    "per_unit_min_grams": 100,
+    "value": 1
+   },
+   "preparation_method": "RAW"
+  }
+ }
+]

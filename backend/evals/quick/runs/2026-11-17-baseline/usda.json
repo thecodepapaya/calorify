@@ -1,0 +1,4281 @@
+{
+ "names": [
+  {
+   "name": "Bananas, raw",
+   "type": "BASE",
+   "uses": 20,
+   "src": "base",
+   "fdc_id": 173944,
+   "data_type": "sr_legacy_food",
+   "description": "Bananas, raw",
+   "kcal_per_100g": 89,
+   "kcal_present": true,
+   "similarity": 0.9192341499581562
+  },
+  {
+   "name": "Beans, urad dal, mature seeds, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 175239,
+   "data_type": "sr_legacy_food",
+   "description": "Beans, black turtle, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 130,
+   "kcal_present": true,
+   "similarity": 0.8291118318509112
+  },
+  {
+   "name": "Bread, Indian flatbread, roti, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2707713,
+   "data_type": "survey_food",
+   "description": "Bread, chappatti or roti",
+   "kcal_per_100g": 299,
+   "kcal_present": true,
+   "similarity": 0.8314169142895197
+  },
+  {
+   "name": "Bread, chapati or roti, whole wheat, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2707713,
+   "data_type": "survey_food",
+   "description": "Bread, chappatti or roti",
+   "kcal_per_100g": 299,
+   "kcal_present": true,
+   "similarity": 0.8641699544873336
+  },
+  {
+   "name": "Bread, roti, whole wheat, cooked",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 2707710,
+   "data_type": "survey_food",
+   "description": "Bread, whole wheat, toasted",
+   "kcal_per_100g": 279,
+   "kcal_present": true,
+   "similarity": 0.8409797766162583
+  },
+  {
+   "name": "Bread, wheat, roti, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 172687,
+   "data_type": "sr_legacy_food",
+   "description": "Bread, wheat, toasted",
+   "kcal_per_100g": 313,
+   "kcal_present": true,
+   "similarity": 0.8373556580525198
+  },
+  {
+   "name": "Bread, wheat, toasted",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 172687,
+   "data_type": "sr_legacy_food",
+   "description": "Bread, wheat, toasted",
+   "kcal_per_100g": 313,
+   "kcal_present": true,
+   "similarity": 0.9287287421651297
+  },
+  {
+   "name": "Bread, white, commercially prepared, toasted",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 174925,
+   "data_type": "sr_legacy_food",
+   "description": "Bread, white, commercially prepared, toasted",
+   "kcal_per_100g": 290,
+   "kcal_present": true,
+   "similarity": 0.937057767300693
+  },
+  {
+   "name": "Bread, white, toasted",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 2707599,
+   "data_type": "survey_food",
+   "description": "Bread, white, toasted",
+   "kcal_per_100g": 293,
+   "kcal_present": true,
+   "similarity": 0.9265654262149371
+  },
+  {
+   "name": "Bread, whole-wheat, toasted",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 2707710,
+   "data_type": "survey_food",
+   "description": "Bread, whole wheat, toasted",
+   "kcal_per_100g": 279,
+   "kcal_present": true,
+   "similarity": 0.9316425404980132
+  },
+  {
+   "name": "Carrots, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2710793,
+   "data_type": "survey_food",
+   "description": "Carrots, cooked, as ingredient",
+   "kcal_per_100g": 50,
+   "kcal_present": true,
+   "similarity": 0.8982893193121954
+  },
+  {
+   "name": "Cauliflower, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2710801,
+   "data_type": "survey_food",
+   "description": "Cauliflower, cooked, as ingredient",
+   "kcal_per_100g": 26,
+   "kcal_present": true,
+   "similarity": 0.885431119542653
+  },
+  {
+   "name": "Cauliflower, raw",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 2709777,
+   "data_type": "survey_food",
+   "description": "Cauliflower, raw",
+   "kcal_per_100g": 25,
+   "kcal_present": true,
+   "similarity": 0.9226007507681809
+  },
+  {
+   "name": "Chicken, breast, meat and skin, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171075,
+   "data_type": "sr_legacy_food",
+   "description": "Chicken, broilers or fryers, breast, meat and skin, cooked, roasted",
+   "kcal_per_100g": 197,
+   "kcal_present": true,
+   "similarity": 0.8765854092345201
+  },
+  {
+   "name": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171450,
+   "data_type": "sr_legacy_food",
+   "description": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+   "kcal_per_100g": 239,
+   "kcal_present": true,
+   "similarity": 0.928249022886529
+  },
+  {
+   "name": "Chicken, meat and skin, cooked",
+   "type": "BASE",
+   "uses": 7,
+   "src": "base",
+   "fdc_id": 173635,
+   "data_type": "sr_legacy_food",
+   "description": "Chicken, roasting, meat and skin, cooked, roasted",
+   "kcal_per_100g": 223,
+   "kcal_present": true,
+   "similarity": 0.8709970885532566
+  },
+  {
+   "name": "Chicken, thigh, meat and skin, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 173625,
+   "data_type": "sr_legacy_food",
+   "description": "Chicken, broilers or fryers, thigh, meat and skin, cooked, roasted",
+   "kcal_per_100g": 232,
+   "kcal_present": true,
+   "similarity": 0.8787544496335976
+  },
+  {
+   "name": "Chili pepper, green, raw",
+   "type": "BASE",
+   "uses": 7,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.8996044282390459
+  },
+  {
+   "name": "Chili pepper, hot, green, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.9161867103131769
+  },
+  {
+   "name": "Chili peppers, red, dried",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 168570,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chile, sun-dried",
+   "kcal_per_100g": 324,
+   "kcal_present": true,
+   "similarity": 0.8559511639885039
+  },
+  {
+   "name": "Chili powder",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 171319,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, chili powder",
+   "kcal_per_100g": 282,
+   "kcal_present": true,
+   "similarity": 0.8669198769586354
+  },
+  {
+   "name": "Chillies, green, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.877049169090949
+  },
+  {
+   "name": "Chillies, red, dried",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 168570,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chile, sun-dried",
+   "kcal_per_100g": 324,
+   "kcal_present": true,
+   "similarity": 0.8356251288020606
+  },
+  {
+   "name": "Cilantro, leaves",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709782,
+   "data_type": "survey_food",
+   "description": "Cilantro, raw",
+   "kcal_per_100g": 23,
+   "kcal_present": true,
+   "similarity": 0.8700071185848609
+  },
+  {
+   "name": "Coconut, meat, fresh, grated",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 167903,
+   "data_type": "sr_legacy_food",
+   "description": "Pork, fresh, ground, cooked",
+   "kcal_per_100g": 297,
+   "kcal_present": true,
+   "similarity": 0.7774886124577791
+  },
+  {
+   "name": "Coconut, meat, raw",
+   "type": "BASE",
+   "uses": 8,
+   "src": "base",
+   "fdc_id": 175290,
+   "data_type": "sr_legacy_food",
+   "description": "Veal, ground, raw",
+   "kcal_per_100g": 197,
+   "kcal_present": true,
+   "similarity": 0.7792322155587962
+  },
+  {
+   "name": "Coriander leaves, fresh",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 169997,
+   "data_type": "sr_legacy_food",
+   "description": "Coriander (cilantro) leaves, raw",
+   "kcal_per_100g": 23,
+   "kcal_present": true,
+   "similarity": 0.8346315528407026
+  },
+  {
+   "name": "Coriander leaves, raw",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 169997,
+   "data_type": "sr_legacy_food",
+   "description": "Coriander (cilantro) leaves, raw",
+   "kcal_per_100g": 23,
+   "kcal_present": true,
+   "similarity": 0.8830387383173409
+  },
+  {
+   "name": "Cucumber, peeled, raw",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 169225,
+   "data_type": "sr_legacy_food",
+   "description": "Cucumber, peeled, raw",
+   "kcal_per_100g": 10,
+   "kcal_present": true,
+   "similarity": 0.926718822326579
+  },
+  {
+   "name": "Cucumber, with peel, raw",
+   "type": "BASE",
+   "uses": 8,
+   "src": "base",
+   "fdc_id": 168409,
+   "data_type": "sr_legacy_food",
+   "description": "Cucumber, with peel, raw",
+   "kcal_per_100g": 15,
+   "kcal_present": true,
+   "similarity": 0.9221314195484389
+  },
+  {
+   "name": "Cumin seed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170923,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, cumin seed",
+   "kcal_per_100g": 375,
+   "kcal_present": true,
+   "similarity": 0.8321654248484411
+  },
+  {
+   "name": "Curry leaves, raw",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 169272,
+   "data_type": "sr_legacy_food",
+   "description": "Pumpkin leaves, raw",
+   "kcal_per_100g": 19,
+   "kcal_present": true,
+   "similarity": 0.8315125750769075
+  },
+  {
+   "name": "Drumstick pods, cooked",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 170484,
+   "data_type": "sr_legacy_food",
+   "description": "Drumstick pods, cooked, boiled, drained, without salt",
+   "kcal_per_100g": 36,
+   "kcal_present": true,
+   "similarity": 0.8869855466156946
+  },
+  {
+   "name": "Drumstick, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170484,
+   "data_type": "sr_legacy_food",
+   "description": "Drumstick pods, cooked, boiled, drained, without salt",
+   "kcal_per_100g": 36,
+   "kcal_present": true,
+   "similarity": 0.8398907244042675
+  },
+  {
+   "name": "Drumsticks, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 168532,
+   "data_type": "sr_legacy_food",
+   "description": "Drumstick pods, cooked, boiled, drained, with salt",
+   "kcal_per_100g": 36,
+   "kcal_present": true,
+   "similarity": 0.8232243867845133
+  },
+  {
+   "name": "Egg, whole, cooked",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 172187,
+   "data_type": "sr_legacy_food",
+   "description": "Egg, whole, cooked, scrambled",
+   "kcal_per_100g": 149,
+   "kcal_present": true,
+   "similarity": 0.8978506691993016
+  },
+  {
+   "name": "Egg, whole, cooked, hard-boiled",
+   "type": "BASE",
+   "uses": 10,
+   "src": "base",
+   "fdc_id": 173424,
+   "data_type": "sr_legacy_food",
+   "description": "Egg, whole, cooked, hard-boiled",
+   "kcal_per_100g": 155,
+   "kcal_present": true,
+   "similarity": 0.9315996496202299
+  },
+  {
+   "name": "Egg, whole, cooked, omelet",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 172185,
+   "data_type": "sr_legacy_food",
+   "description": "Egg, whole, cooked, omelet",
+   "kcal_per_100g": 154,
+   "kcal_present": true,
+   "similarity": 0.9169337153436382
+  },
+  {
+   "name": "Egg, whole, raw, fresh",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 171287,
+   "data_type": "sr_legacy_food",
+   "description": "Egg, whole, raw, fresh",
+   "kcal_per_100g": 143,
+   "kcal_present": true,
+   "similarity": 0.9143075840841468
+  },
+  {
+   "name": "Garlic, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709932,
+   "data_type": "survey_food",
+   "description": "Garlic, cooked",
+   "kcal_per_100g": 142,
+   "kcal_present": true,
+   "similarity": 0.9313178967971517
+  },
+  {
+   "name": "Garlic, raw",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 2709786,
+   "data_type": "survey_food",
+   "description": "Garlic, raw",
+   "kcal_per_100g": 143,
+   "kcal_present": true,
+   "similarity": 0.9183521720802681
+  },
+  {
+   "name": "Ghee",
+   "type": "BASE",
+   "uses": 8,
+   "src": "base",
+   "fdc_id": 2710168,
+   "data_type": "survey_food",
+   "description": "Ghee, clarified butter",
+   "kcal_per_100g": 876,
+   "kcal_present": true,
+   "similarity": 0.8779523604967547
+  },
+  {
+   "name": "Ginger root, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 169231,
+   "data_type": "sr_legacy_food",
+   "description": "Ginger root, raw",
+   "kcal_per_100g": 80,
+   "kcal_present": true,
+   "similarity": 0.9256535271072912
+  },
+  {
+   "name": "Ginger, raw",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 169231,
+   "data_type": "sr_legacy_food",
+   "description": "Ginger root, raw",
+   "kcal_per_100g": 80,
+   "kcal_present": true,
+   "similarity": 0.916418713687559
+  },
+  {
+   "name": "Guava, raw",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 2709238,
+   "data_type": "survey_food",
+   "description": "Guava, raw",
+   "kcal_per_100g": 68,
+   "kcal_present": true,
+   "similarity": 0.9076020803364145
+  },
+  {
+   "name": "Guavas, common, raw",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 173044,
+   "data_type": "sr_legacy_food",
+   "description": "Guavas, common, raw",
+   "kcal_per_100g": 68,
+   "kcal_present": true,
+   "similarity": 0.937900303134736
+  },
+  {
+   "name": "Guavas, raw",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 173044,
+   "data_type": "sr_legacy_food",
+   "description": "Guavas, common, raw",
+   "kcal_per_100g": 68,
+   "kcal_present": true,
+   "similarity": 0.9018762766196707
+  },
+  {
+   "name": "Herbs, cilantro, raw",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 2709782,
+   "data_type": "survey_food",
+   "description": "Cilantro, raw",
+   "kcal_per_100g": 23,
+   "kcal_present": true,
+   "similarity": 0.881322667756455
+  },
+  {
+   "name": "Herbs, coriander leaves, raw",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 2709782,
+   "data_type": "survey_food",
+   "description": "Cilantro, raw",
+   "kcal_per_100g": 23,
+   "kcal_present": true,
+   "similarity": 0.8621664232511728
+  },
+  {
+   "name": "Herbs, mint, fresh",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 173475,
+   "data_type": "sr_legacy_food",
+   "description": "Spearmint, fresh",
+   "kcal_per_100g": 44,
+   "kcal_present": true,
+   "similarity": 0.8591051537959848
+  },
+  {
+   "name": "Herbs, mint, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709796,
+   "data_type": "survey_food",
+   "description": "Parsley, raw",
+   "kcal_per_100g": 36,
+   "kcal_present": true,
+   "similarity": 0.7999695778110663
+  },
+  {
+   "name": "Idli, rice and black gram, steamed",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 2708994,
+   "data_type": "survey_food",
+   "description": "Black beans and white rice",
+   "kcal_per_100g": 160,
+   "kcal_present": true,
+   "similarity": 0.73645676129242
+  },
+  {
+   "name": "Lemon juice, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 167747,
+   "data_type": "sr_legacy_food",
+   "description": "Lemon juice, raw",
+   "kcal_per_100g": 22,
+   "kcal_present": true,
+   "similarity": 0.9221425242084469
+  },
+  {
+   "name": "Lentils, cooked",
+   "type": "BASE",
+   "uses": 24,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.8702714311105917
+  },
+  {
+   "name": "Lentils, mature seeds, black gram, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.858347994581464
+  },
+  {
+   "name": "Lentils, mature seeds, cooked",
+   "type": "BASE",
+   "uses": 15,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.8996496679069451
+  },
+  {
+   "name": "Lentils, pigeon peas, mature seeds, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.865086098041092
+  },
+  {
+   "name": "Lentils, urad, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.8323090372638897
+  },
+  {
+   "name": "Lentils, urad, mature seeds, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 175254,
+   "data_type": "sr_legacy_food",
+   "description": "Lentils, mature seeds, cooked, boiled, with salt",
+   "kcal_per_100g": 114,
+   "kcal_present": true,
+   "similarity": 0.8646886445118606
+  },
+  {
+   "name": "Milk, whole, 3.25% milkfat",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 172217,
+   "data_type": "sr_legacy_food",
+   "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+   "kcal_per_100g": 61,
+   "kcal_present": true,
+   "similarity": 0.8928071355873537
+  },
+  {
+   "name": "Milk, whole, 3.25% milkfat, with added vitamin D",
+   "type": "BASE",
+   "uses": 8,
+   "src": "base",
+   "fdc_id": 171265,
+   "data_type": "sr_legacy_food",
+   "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+   "kcal_per_100g": 61,
+   "kcal_present": true,
+   "similarity": 0.9130487053278779
+  },
+  {
+   "name": "Mint, fresh",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 173475,
+   "data_type": "sr_legacy_food",
+   "description": "Spearmint, fresh",
+   "kcal_per_100g": 44,
+   "kcal_present": true,
+   "similarity": 0.8967646156514091
+  },
+  {
+   "name": "Mung beans, mature seeds, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 174256,
+   "data_type": "sr_legacy_food",
+   "description": "Mung beans, mature seeds, raw",
+   "kcal_per_100g": 347,
+   "kcal_present": true,
+   "similarity": 0.9253597508500547
+  },
+  {
+   "name": "Mustard oil",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 172337,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, mustard",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.897401462746364
+  },
+  {
+   "name": "Mustard seed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2710085,
+   "data_type": "survey_food",
+   "description": "Mustard",
+   "kcal_per_100g": 69,
+   "kcal_present": true,
+   "similarity": 0.8317317561463965
+  },
+  {
+   "name": "Mustard seed, ground",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170929,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, mustard seed, ground",
+   "kcal_per_100g": 508,
+   "kcal_present": true,
+   "similarity": 0.8532473636135444
+  },
+  {
+   "name": "Mustard seed, whole",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 170929,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, mustard seed, ground",
+   "kcal_per_100g": 508,
+   "kcal_present": true,
+   "similarity": 0.8035733220831575
+  },
+  {
+   "name": "Mustard seeds, whole",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 170929,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, mustard seed, ground",
+   "kcal_per_100g": 508,
+   "kcal_present": true,
+   "similarity": 0.8082383160733302
+  },
+  {
+   "name": "Oil, canola",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 748278,
+   "data_type": "foundation_food",
+   "description": "Oil, canola",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9365838992894068
+  },
+  {
+   "name": "Oil, coconut",
+   "type": "BASE",
+   "uses": 9,
+   "src": "base",
+   "fdc_id": 171412,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, coconut",
+   "kcal_per_100g": 892,
+   "kcal_present": true,
+   "similarity": 0.9231186921719166
+  },
+  {
+   "name": "Oil, cooking",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171413,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, olive, salad or cooking",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8576090166105653
+  },
+  {
+   "name": "Oil, sesame, for cooking",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171016,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, sesame, salad or cooking",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.900373020734825
+  },
+  {
+   "name": "Oil, sesame, industrial, cooking",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2710190,
+   "data_type": "survey_food",
+   "description": "Sesame oil",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8608639180622002
+  },
+  {
+   "name": "Oil, sesame, industrial, for salads and cooking",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171016,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, sesame, salad or cooking",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8810882710113265
+  },
+  {
+   "name": "Oil, sesame, industrial, fully hydrogenated",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171441,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, industrial, cottonseed, fully hydrogenated",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8893145060048963
+  },
+  {
+   "name": "Oil, sesame, industrial, refined",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2710190,
+   "data_type": "survey_food",
+   "description": "Sesame oil",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8526116433872993
+  },
+  {
+   "name": "Oil, sesame, salad or cooking",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 171016,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, sesame, salad or cooking",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9330444495571972
+  },
+  {
+   "name": "Oil, sunflower",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 1750349,
+   "data_type": "foundation_food",
+   "description": "Oil, sunflower",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9329608279236393
+  },
+  {
+   "name": "Oil, sunflower,",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 1750349,
+   "data_type": "foundation_food",
+   "description": "Oil, sunflower",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9290531835436818
+  },
+  {
+   "name": "Oil, vegetable",
+   "type": "BASE",
+   "uses": 22,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8572223272423987
+  },
+  {
+   "name": "Oil, vegetable, (partially hydrogenated), cooking",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171012,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, soybean, salad or cooking, (partially hydrogenated)",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8744783471333749
+  },
+  {
+   "name": "Oil, vegetable, canola",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 748278,
+   "data_type": "foundation_food",
+   "description": "Oil, canola",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9024981056172986
+  },
+  {
+   "name": "Oil, vegetable, cooking",
+   "type": "BASE",
+   "uses": 16,
+   "src": "base",
+   "fdc_id": 171413,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, olive, salad or cooking",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8425719360026963
+  },
+  {
+   "name": "Oil, vegetable, soybean",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.9224511701250185
+  },
+  {
+   "name": "Oil, vegetable, sunflower",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 1750349,
+   "data_type": "foundation_food",
+   "description": "Oil, sunflower",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8827765341593146
+  },
+  {
+   "name": "Oil, vegetable, sunflower, refined",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8874214682378411
+  },
+  {
+   "name": "Oil, vegetable, used for cooking",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8379367276555062
+  },
+  {
+   "name": "Oil, vegetable, used for frying",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8306634250847411
+  },
+  {
+   "name": "Onions, cooked",
+   "type": "BASE",
+   "uses": 25,
+   "src": "base",
+   "fdc_id": 2710796,
+   "data_type": "survey_food",
+   "description": "Onions, cooked, as ingredient",
+   "kcal_per_100g": 47,
+   "kcal_present": true,
+   "similarity": 0.9032627036725615
+  },
+  {
+   "name": "Onions, raw",
+   "type": "BASE",
+   "uses": 22,
+   "src": "base",
+   "fdc_id": 2709795,
+   "data_type": "survey_food",
+   "description": "Onions, raw",
+   "kcal_per_100g": 38,
+   "kcal_present": true,
+   "similarity": 0.9254828932204789
+  },
+  {
+   "name": "Onions, sautéed",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 170004,
+   "data_type": "sr_legacy_food",
+   "description": "Onions, yellow, sauteed",
+   "kcal_per_100g": 123,
+   "kcal_present": true,
+   "similarity": 0.8978726450434508
+  },
+  {
+   "name": "Peas, green, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709958,
+   "data_type": "survey_food",
+   "description": "Green peas, cooked, from restaurant",
+   "kcal_per_100g": 119,
+   "kcal_present": true,
+   "similarity": 0.8729500477433338
+  },
+  {
+   "name": "Peas, green, raw",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 170419,
+   "data_type": "sr_legacy_food",
+   "description": "Peas, green, raw",
+   "kcal_per_100g": 81,
+   "kcal_present": true,
+   "similarity": 0.9298357649713533
+  },
+  {
+   "name": "Pepper, hot chile, green, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.9111141284296118
+  },
+  {
+   "name": "Pepper, hot chili, green, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.9226795848191899
+  },
+  {
+   "name": "Peppers, hot chili, green, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170497,
+   "data_type": "sr_legacy_food",
+   "description": "Peppers, hot chili, green, raw",
+   "kcal_per_100g": 40,
+   "kcal_present": true,
+   "similarity": 0.9371277727409361
+  },
+  {
+   "name": "Potatoes, boiled",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709386,
+   "data_type": "survey_food",
+   "description": "Potato, boiled, ready-to-heat",
+   "kcal_per_100g": 126,
+   "kcal_present": true,
+   "similarity": 0.8802916713886725
+  },
+  {
+   "name": "Potatoes, cooked",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 2710790,
+   "data_type": "survey_food",
+   "description": "Potato, cooked, as ingredient",
+   "kcal_per_100g": 81,
+   "kcal_present": true,
+   "similarity": 0.8613640087573626
+  },
+  {
+   "name": "Potatoes, flesh and skin, boiled",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 170114,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, boiled, cooked in skin, flesh, with salt",
+   "kcal_per_100g": 87,
+   "kcal_present": true,
+   "similarity": 0.8735927124047034
+  },
+  {
+   "name": "Potatoes, flesh and skin, cooked",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 170026,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, flesh and skin, raw",
+   "kcal_per_100g": 77,
+   "kcal_present": true,
+   "similarity": 0.875550616450563
+  },
+  {
+   "name": "Potatoes, flesh and skin, cooked, boiled",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 170114,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, boiled, cooked in skin, flesh, with salt",
+   "kcal_per_100g": 87,
+   "kcal_present": true,
+   "similarity": 0.8763701105160635
+  },
+  {
+   "name": "Potatoes, flesh and skin, cooked, mashed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170026,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, flesh and skin, raw",
+   "kcal_per_100g": 77,
+   "kcal_present": true,
+   "similarity": 0.848121426160143
+  },
+  {
+   "name": "Potatoes, flesh and skin, raw",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 170026,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, flesh and skin, raw",
+   "kcal_per_100g": 77,
+   "kcal_present": true,
+   "similarity": 0.9298561602405002
+  },
+  {
+   "name": "Potatoes, peeled, boiled",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170519,
+   "data_type": "sr_legacy_food",
+   "description": "Potatoes, boiled, cooked in skin, skin, with salt",
+   "kcal_per_100g": 78,
+   "kcal_present": true,
+   "similarity": 0.8678555904757658
+  },
+  {
+   "name": "Pumpkin, cooked",
+   "type": "BASE",
+   "uses": 4,
+   "src": "base",
+   "fdc_id": 2709692,
+   "data_type": "survey_food",
+   "description": "Pumpkin, cooked",
+   "kcal_per_100g": 52,
+   "kcal_present": true,
+   "similarity": 0.9315878250007432
+  },
+  {
+   "name": "Rice and black gram, fermented batter, steamed",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 2708994,
+   "data_type": "survey_food",
+   "description": "Black beans and white rice",
+   "kcal_per_100g": 160,
+   "kcal_present": true,
+   "similarity": 0.7628332431866142
+  },
+  {
+   "name": "Rice, white, cooked",
+   "type": "BASE",
+   "uses": 35,
+   "src": "base",
+   "fdc_id": 2710788,
+   "data_type": "survey_food",
+   "description": "Rice, white, cooked, as ingredient",
+   "kcal_per_100g": 130,
+   "kcal_present": true,
+   "similarity": 0.9057158940177155
+  },
+  {
+   "name": "Rice, white, long-grain, cooked",
+   "type": "BASE",
+   "uses": 10,
+   "src": "base",
+   "fdc_id": 169759,
+   "data_type": "sr_legacy_food",
+   "description": "Rice, white, long-grain, parboiled, unenriched, cooked",
+   "kcal_per_100g": 123,
+   "kcal_present": true,
+   "similarity": 0.8949385426846991
+  },
+  {
+   "name": "Rice, white, raw",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2512381,
+   "data_type": "foundation_food",
+   "description": "Rice, white, long grain, unenriched, raw",
+   "kcal_per_100g": 370,
+   "kcal_present": true,
+   "similarity": 0.8861931819299421
+  },
+  {
+   "name": "Salt, table",
+   "type": "BASE",
+   "uses": 54,
+   "src": "base",
+   "fdc_id": 173468,
+   "data_type": "sr_legacy_food",
+   "description": "Salt, table",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.9115222676551131
+  },
+  {
+   "name": "Sambar powder",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.7796228699641157
+  },
+  {
+   "name": "Seed, mustard, whole",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170929,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, mustard seed, ground",
+   "kcal_per_100g": 508,
+   "kcal_present": true,
+   "similarity": 0.8229780932943488
+  },
+  {
+   "name": "Seeds, mustard, whole",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170929,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, mustard seed, ground",
+   "kcal_per_100g": 508,
+   "kcal_present": true,
+   "similarity": 0.8296272538316549
+  },
+  {
+   "name": "Seeds, sesame, whole, dried",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170150,
+   "data_type": "sr_legacy_food",
+   "description": "Seeds, sesame seeds, whole, dried",
+   "kcal_per_100g": 573,
+   "kcal_present": true,
+   "similarity": 0.9127627235141341
+  },
+  {
+   "name": "Spices, Indian curry powder",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.8963733170318631
+  },
+  {
+   "name": "Spices, Indian style, mixed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.7897878182701449
+  },
+  {
+   "name": "Spices, Indian, mixed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 172231,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, turmeric, ground",
+   "kcal_per_100g": 312,
+   "kcal_present": true,
+   "similarity": 0.8048959505310456
+  },
+  {
+   "name": "Spices, biryani masala",
+   "type": "BASE",
+   "uses": 7,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.7840476255828486
+  },
+  {
+   "name": "Spices, biryani spice mixture",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 172231,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, turmeric, ground",
+   "kcal_per_100g": 312,
+   "kcal_present": true,
+   "similarity": 0.7744313285773942
+  },
+  {
+   "name": "Spices, chili powder",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 171319,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, chili powder",
+   "kcal_per_100g": 282,
+   "kcal_present": true,
+   "similarity": 0.9115198396877986
+  },
+  {
+   "name": "Spices, coriander seed",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 170922,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, coriander seed",
+   "kcal_per_100g": 298,
+   "kcal_present": true,
+   "similarity": 0.9145877786595158
+  },
+  {
+   "name": "Spices, cumin seed",
+   "type": "BASE",
+   "uses": 17,
+   "src": "base",
+   "fdc_id": 170923,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, cumin seed",
+   "kcal_per_100g": 375,
+   "kcal_present": true,
+   "similarity": 0.9097571372985904
+  },
+  {
+   "name": "Spices, curry powder",
+   "type": "BASE",
+   "uses": 24,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.9121142583337214
+  },
+  {
+   "name": "Spices, mixed",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171315,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, allspice, ground",
+   "kcal_per_100g": 263,
+   "kcal_present": true,
+   "similarity": 0.8161331757391552
+  },
+  {
+   "name": "Spices, mixed, ground",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171315,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, allspice, ground",
+   "kcal_per_100g": 263,
+   "kcal_present": true,
+   "similarity": 0.8724559785719884
+  },
+  {
+   "name": "Spices, sambar powder",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 170924,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, curry powder",
+   "kcal_per_100g": 325,
+   "kcal_present": true,
+   "similarity": 0.8357033684828927
+  },
+  {
+   "name": "Spices, turmeric, ground",
+   "type": "BASE",
+   "uses": 6,
+   "src": "base",
+   "fdc_id": 172231,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, turmeric, ground",
+   "kcal_per_100g": 312,
+   "kcal_present": true,
+   "similarity": 0.9244777751147749
+  },
+  {
+   "name": "Spices, whole and ground",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 171315,
+   "data_type": "sr_legacy_food",
+   "description": "Spices, allspice, ground",
+   "kcal_per_100g": 263,
+   "kcal_present": true,
+   "similarity": 0.8734953787665128
+  },
+  {
+   "name": "Sugar, granulated",
+   "type": "BASE",
+   "uses": 8,
+   "src": "base",
+   "fdc_id": 169655,
+   "data_type": "sr_legacy_food",
+   "description": "Sugars, granulated",
+   "kcal_per_100g": 387,
+   "kcal_present": true,
+   "similarity": 0.922816212345413
+  },
+  {
+   "name": "Tamarind, pulp",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2709269,
+   "data_type": "survey_food",
+   "description": "Tamarind",
+   "kcal_per_100g": 239,
+   "kcal_present": true,
+   "similarity": 0.8494310199536652
+  },
+  {
+   "name": "Tamarind, raw",
+   "type": "BASE",
+   "uses": 3,
+   "src": "base",
+   "fdc_id": 167763,
+   "data_type": "sr_legacy_food",
+   "description": "Tamarinds, raw",
+   "kcal_per_100g": 239,
+   "kcal_present": true,
+   "similarity": 0.8945502764523717
+  },
+  {
+   "name": "Tamarinds, raw",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 167763,
+   "data_type": "sr_legacy_food",
+   "description": "Tamarinds, raw",
+   "kcal_per_100g": 239,
+   "kcal_present": true,
+   "similarity": 0.9195048260985251
+  },
+  {
+   "name": "Tomatoes, cooked",
+   "type": "BASE",
+   "uses": 19,
+   "src": "base",
+   "fdc_id": 2709721,
+   "data_type": "survey_food",
+   "description": "Tomatoes, fresh, cooked",
+   "kcal_per_100g": 50,
+   "kcal_present": true,
+   "similarity": 0.904906792325996
+  },
+  {
+   "name": "Tomatoes, raw",
+   "type": "BASE",
+   "uses": 11,
+   "src": "base",
+   "fdc_id": 2709719,
+   "data_type": "survey_food",
+   "description": "Tomatoes, raw",
+   "kcal_per_100g": 20,
+   "kcal_present": true,
+   "similarity": 0.9099599882900702
+  },
+  {
+   "name": "Tomatoes, red, ripe, cooked",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 170050,
+   "data_type": "sr_legacy_food",
+   "description": "Tomatoes, red, ripe, cooked",
+   "kcal_per_100g": 18,
+   "kcal_present": true,
+   "similarity": 0.9319386794311407
+  },
+  {
+   "name": "Tomatoes, red, ripe, raw",
+   "type": "BASE",
+   "uses": 11,
+   "src": "base",
+   "fdc_id": 2709719,
+   "data_type": "survey_food",
+   "description": "Tomatoes, raw",
+   "kcal_per_100g": 20,
+   "kcal_present": true,
+   "similarity": 0.8877031541756109
+  },
+  {
+   "name": "Vegetable oil",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 172370,
+   "data_type": "sr_legacy_food",
+   "description": "Oil, vegetable, soybean, refined",
+   "kcal_per_100g": 884,
+   "kcal_present": true,
+   "similarity": 0.8550649445089024
+  },
+  {
+   "name": "Vegetables, mixed, cooked",
+   "type": "BASE",
+   "uses": 12,
+   "src": "base",
+   "fdc_id": 2710012,
+   "data_type": "survey_food",
+   "description": "Classic mixed vegetables, cooked, from restaurant",
+   "kcal_per_100g": 100,
+   "kcal_present": true,
+   "similarity": 0.8613223607540269
+  },
+  {
+   "name": "Water",
+   "type": "BASE",
+   "uses": 27,
+   "src": "base",
+   "fdc_id": 2710707,
+   "data_type": "survey_food",
+   "description": "Water, tap",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.8521940179565396
+  },
+  {
+   "name": "Water, bottled, generic",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 174158,
+   "data_type": "sr_legacy_food",
+   "description": "Water, bottled, generic",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.923278872849582
+  },
+  {
+   "name": "Water, municipal",
+   "type": "BASE",
+   "uses": 5,
+   "src": "base",
+   "fdc_id": 175103,
+   "data_type": "sr_legacy_food",
+   "description": "Beverages, water, tap, municipal",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.8621598934794754
+  },
+  {
+   "name": "Water, tap",
+   "type": "BASE",
+   "uses": 10,
+   "src": "base",
+   "fdc_id": 2710707,
+   "data_type": "survey_food",
+   "description": "Water, tap",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.9320549675701482
+  },
+  {
+   "name": "Water, tap, drinking",
+   "type": "BASE",
+   "uses": 35,
+   "src": "base",
+   "fdc_id": 173647,
+   "data_type": "sr_legacy_food",
+   "description": "Beverages, water, tap, drinking",
+   "kcal_per_100g": 0,
+   "kcal_present": true,
+   "similarity": 0.9116516340709849
+  },
+  {
+   "name": "Wheat flour, whole-grain",
+   "type": "BASE",
+   "uses": 33,
+   "src": "base",
+   "fdc_id": 168944,
+   "data_type": "sr_legacy_food",
+   "description": "Wheat flour, whole-grain, soft wheat",
+   "kcal_per_100g": 332,
+   "kcal_present": true,
+   "similarity": 0.8793186761167048
+  },
+  {
+   "name": "Wheat, whole grain, flour",
+   "type": "BASE",
+   "uses": 2,
+   "src": "base",
+   "fdc_id": 168944,
+   "data_type": "sr_legacy_food",
+   "description": "Wheat flour, whole-grain, soft wheat",
+   "kcal_per_100g": 332,
+   "kcal_present": true,
+   "similarity": 0.8794020558116432
+  },
+  {
+   "name": "Yogurt, plain, whole milk",
+   "type": "BASE",
+   "uses": 30,
+   "src": "base",
+   "fdc_id": 2705418,
+   "data_type": "survey_food",
+   "description": "Yogurt, whole milk, plain",
+   "kcal_per_100g": 78,
+   "kcal_present": true,
+   "similarity": 0.9245594278766158
+  },
+  {
+   "name": "Yogurt, whole milk, plain",
+   "type": "BASE",
+   "uses": 1,
+   "src": "base",
+   "fdc_id": 2705418,
+   "data_type": "survey_food",
+   "description": "Yogurt, whole milk, plain",
+   "kcal_per_100g": 78,
+   "kcal_present": true,
+   "similarity": 0.9256112023824542
+  }
+ ],
+ "groups": [
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "pigeon peas, mature seeds, cooked",
+     "fdc_id": 170430,
+     "description": "Pigeonpeas, immature seeds, cooked, boiled, drained, without salt",
+     "kcal_per_100g": 111,
+     "kcal_present": true,
+     "similarity": 0.856
+    },
+    {
+     "term": "toor dal",
+     "fdc_id": 2707427,
+     "description": "Dal",
+     "kcal_per_100g": 145,
+     "kcal_present": true,
+     "similarity": 0.743
+    },
+    {
+     "term": "split pigeon pea",
+     "fdc_id": 2707459,
+     "description": "Soup, split pea",
+     "kcal_per_100g": 61,
+     "kcal_present": true,
+     "similarity": 0.765
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "rice, white, cooked",
+     "fdc_id": 2710788,
+     "description": "Rice, white, cooked, as ingredient",
+     "kcal_per_100g": 130,
+     "kcal_present": true,
+     "similarity": 0.905
+    },
+    {
+     "term": "steamed rice",
+     "fdc_id": 169712,
+     "description": "Rice, white, steamed, Chinese restaurant",
+     "kcal_per_100g": 151,
+     "kcal_present": true,
+     "similarity": 0.816
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "bottle gourd, cooked",
+     "fdc_id": 2710004,
+     "description": "Winter melon, cooked",
+     "kcal_per_100g": 36,
+     "kcal_present": true,
+     "similarity": 0.81
+    },
+    {
+     "term": "lauki",
+     "fdc_id": 2706873,
+     "description": "Lau lau",
+     "kcal_per_100g": 140,
+     "kcal_present": true,
+     "similarity": 0.768
+    },
+    {
+     "term": "calabash",
+     "fdc_id": 2710062,
+     "description": "Squash, summer, souffle",
+     "kcal_per_100g": 125,
+     "kcal_present": true,
+     "similarity": 0.701
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "ghee, clarified butter",
+     "fdc_id": 2710168,
+     "description": "Ghee, clarified butter",
+     "kcal_per_100g": 876,
+     "kcal_present": true,
+     "similarity": 0.892
+    },
+    {
+     "term": "ghee",
+     "fdc_id": 2710168,
+     "description": "Ghee, clarified butter",
+     "kcal_per_100g": 876,
+     "kcal_present": true,
+     "similarity": 0.829
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "spices, turmeric, ground",
+     "fdc_id": 172231,
+     "description": "Spices, turmeric, ground",
+     "kcal_per_100g": 312,
+     "kcal_present": true,
+     "similarity": 0.911
+    },
+    {
+     "term": "haldi",
+     "fdc_id": 172231,
+     "description": "Spices, turmeric, ground",
+     "kcal_per_100g": 312,
+     "kcal_present": true,
+     "similarity": 0.691
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "spices, cumin seed, ground",
+     "fdc_id": 170923,
+     "description": "Spices, cumin seed",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.856
+    },
+    {
+     "term": "jeera",
+     "fdc_id": 170923,
+     "description": "Spices, cumin seed",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.73
+    }
+   ]
+  },
+  {
+   "case": "indian-thali-lunch",
+   "terms": [
+    {
+     "term": "yogurt, plain, whole milk",
+     "fdc_id": 2705418,
+     "description": "Yogurt, whole milk, plain",
+     "kcal_per_100g": 78,
+     "kcal_present": true,
+     "similarity": 0.909
+    },
+    {
+     "term": "curd",
+     "fdc_id": 2705748,
+     "description": "Cheese, cottage, creamed, large or small curd",
+     "kcal_per_100g": 103,
+     "kcal_present": true,
+     "similarity": 0.788
+    },
+    {
+     "term": "dahi",
+     "fdc_id": 2705393,
+     "description": "Buttermilk",
+     "kcal_per_100g": 43,
+     "kcal_present": true,
+     "similarity": 0.745
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "rice, flattened, cooked",
+     "fdc_id": 2710788,
+     "description": "Rice, white, cooked, as ingredient",
+     "kcal_per_100g": 130,
+     "kcal_present": true,
+     "similarity": 0.82
+    },
+    {
+     "term": "poha",
+     "fdc_id": 2709128,
+     "description": "Upma",
+     "kcal_per_100g": 87,
+     "kcal_present": true,
+     "similarity": 0.749
+    },
+    {
+     "term": "beaten rice",
+     "fdc_id": 2709078,
+     "description": "Dirty rice",
+     "kcal_per_100g": 112,
+     "kcal_present": true,
+     "similarity": 0.771
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "semolina, enriched, dry",
+     "fdc_id": 169715,
+     "description": "Semolina, enriched",
+     "kcal_per_100g": 360,
+     "kcal_present": true,
+     "similarity": 0.887
+    },
+    {
+     "term": "sooji",
+     "fdc_id": 2512373,
+     "description": "Flour, sorghum",
+     "kcal_per_100g": 364,
+     "kcal_present": true,
+     "similarity": 0.745
+    },
+    {
+     "term": "rava",
+     "fdc_id": 169702,
+     "description": "Millet, raw",
+     "kcal_per_100g": 378,
+     "kcal_present": true,
+     "similarity": 0.728
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "tea, black, brewed",
+     "fdc_id": 173227,
+     "description": "Beverages, tea, black, brewed, prepared with tap water",
+     "kcal_per_100g": 1,
+     "kcal_present": true,
+     "similarity": 0.861
+    },
+    {
+     "term": "masala chai",
+     "fdc_id": 1922778,
+     "description": "CHAI MASALA",
+     "kcal_per_100g": 393,
+     "kcal_present": true,
+     "similarity": 0.842
+    },
+    {
+     "term": "chai",
+     "fdc_id": 173776,
+     "description": "SILK Chai, soymilk",
+     "kcal_per_100g": 53,
+     "kcal_present": true,
+     "similarity": 0.769
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "peppers, hot chili, green, raw",
+     "fdc_id": 170497,
+     "description": "Peppers, hot chili, green, raw",
+     "kcal_per_100g": 40,
+     "kcal_present": true,
+     "similarity": 0.933
+    },
+    {
+     "term": "green chilli",
+     "fdc_id": 170497,
+     "description": "Peppers, hot chili, green, raw",
+     "kcal_per_100g": 40,
+     "kcal_present": true,
+     "similarity": 0.797
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "spices, mustard seed, ground",
+     "fdc_id": 170929,
+     "description": "Spices, mustard seed, ground",
+     "kcal_per_100g": 508,
+     "kcal_present": true,
+     "similarity": 0.919
+    }
+   ]
+  },
+  {
+   "case": "indian-breakfast",
+   "terms": [
+    {
+     "term": "curry leaves, raw",
+     "fdc_id": 169272,
+     "description": "Pumpkin leaves, raw",
+     "kcal_per_100g": 19,
+     "kcal_present": true,
+     "similarity": 0.816
+    }
+   ]
+  },
+  {
+   "case": "south-indian-meal",
+   "terms": [
+    {
+     "term": "black gram, mature seeds, raw",
+     "fdc_id": 173734,
+     "description": "Beans, black, mature seeds, raw",
+     "kcal_per_100g": 341,
+     "kcal_present": true,
+     "similarity": 0.846
+    },
+    {
+     "term": "urad dal",
+     "fdc_id": 2707427,
+     "description": "Dal",
+     "kcal_per_100g": 145,
+     "kcal_present": true,
+     "similarity": 0.728
+    },
+    {
+     "term": "black gram",
+     "fdc_id": 1937772,
+     "description": "BLACK BEANS",
+     "kcal_per_100g": 184,
+     "kcal_present": true,
+     "similarity": 0.781
+    }
+   ]
+  },
+  {
+   "case": "south-indian-meal",
+   "terms": [
+    {
+     "term": "rice, parboiled, raw",
+     "fdc_id": 169758,
+     "description": "Rice, white, long-grain, parboiled, unenriched, dry",
+     "kcal_per_100g": 374,
+     "kcal_present": true,
+     "similarity": 0.837
+    },
+    {
+     "term": "idli rice",
+     "fdc_id": 2709078,
+     "description": "Dirty rice",
+     "kcal_per_100g": 112,
+     "kcal_present": true,
+     "similarity": 0.719
+    }
+   ]
+  },
+  {
+   "case": "south-indian-meal",
+   "terms": [
+    {
+     "term": "nuts, coconut meat, raw",
+     "fdc_id": 170169,
+     "description": "Nuts, coconut meat, raw",
+     "kcal_per_100g": 354,
+     "kcal_present": true,
+     "similarity": 0.939
+    },
+    {
+     "term": "coconut",
+     "fdc_id": 2707500,
+     "description": "Coconut, fresh",
+     "kcal_per_100g": 354,
+     "kcal_present": true,
+     "similarity": 0.848
+    }
+   ]
+  },
+  {
+   "case": "south-indian-meal",
+   "terms": [
+    {
+     "term": "spices, sambar powder",
+     "fdc_id": 170924,
+     "description": "Spices, curry powder",
+     "kcal_per_100g": 325,
+     "kcal_present": true,
+     "similarity": 0.81
+    }
+   ]
+  },
+  {
+   "case": "south-indian-meal",
+   "terms": [
+    {
+     "term": "spices, asafoetida, ground",
+     "fdc_id": 171315,
+     "description": "Spices, allspice, ground",
+     "kcal_per_100g": 263,
+     "kcal_present": true,
+     "similarity": 0.83
+    },
+    {
+     "term": "hing",
+     "fdc_id": 2705881,
+     "description": "Ham, ground",
+     "kcal_per_100g": 167,
+     "kcal_present": true,
+     "similarity": 0.708
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "eggs, scrambled",
+     "fdc_id": 173272,
+     "description": "Fast foods, egg, scrambled",
+     "kcal_per_100g": 212,
+     "kcal_present": true,
+     "similarity": 0.868
+    },
+    {
+     "term": "eggs",
+     "fdc_id": 1664337,
+     "description": "EGGS",
+     "kcal_per_100g": 140,
+     "kcal_present": true,
+     "similarity": 0.883
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "bacon, cooked",
+     "fdc_id": 2706135,
+     "description": "Turkey bacon, cooked",
+     "kcal_per_100g": 368,
+     "kcal_present": true,
+     "similarity": 0.889
+    },
+    {
+     "term": "bacon",
+     "fdc_id": 2707466,
+     "description": "Bacon bits",
+     "kcal_per_100g": 476,
+     "kcal_present": true,
+     "similarity": 0.832
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "pancakes, buttermilk, cooked",
+     "fdc_id": 175047,
+     "description": "Pancakes, buttermilk, prepared from recipe",
+     "kcal_per_100g": 227,
+     "kcal_present": true,
+     "similarity": 0.891
+    },
+    {
+     "term": "pancakes",
+     "fdc_id": 2708304,
+     "description": "Pancakes, plain",
+     "kcal_per_100g": 282,
+     "kcal_present": true,
+     "similarity": 0.843
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "syrup, maple",
+     "fdc_id": 169661,
+     "description": "Syrups, maple",
+     "kcal_per_100g": 260,
+     "kcal_present": true,
+     "similarity": 0.921
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "coffee, black, brewed",
+     "fdc_id": 2710375,
+     "description": "Coffee, brewed",
+     "kcal_per_100g": 1,
+     "kcal_present": true,
+     "similarity": 0.876
+    },
+    {
+     "term": "coffee",
+     "fdc_id": 2710375,
+     "description": "Coffee, brewed",
+     "kcal_per_100g": 1,
+     "kcal_present": true,
+     "similarity": 0.825
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "butter, salted",
+     "fdc_id": 173410,
+     "description": "Butter, salted",
+     "kcal_per_100g": 717,
+     "kcal_present": true,
+     "similarity": 0.912
+    },
+    {
+     "term": "butter",
+     "fdc_id": 2710157,
+     "description": "Butter, light",
+     "kcal_per_100g": 499,
+     "kcal_present": true,
+     "similarity": 0.853
+    }
+   ]
+  },
+  {
+   "case": "american-breakfast",
+   "terms": [
+    {
+     "term": "orange juice, raw",
+     "fdc_id": 169925,
+     "description": "Tangerine juice, raw",
+     "kcal_per_100g": 43,
+     "kcal_present": true,
+     "similarity": 0.88
+    }
+   ]
+  },
+  {
+   "case": "branded-beverages",
+   "terms": [
+    {
+     "term": "pepsi cola",
+     "fdc_id": 175093,
+     "description": "Beverages, carbonated, cola, fast-food cola",
+     "kcal_per_100g": 37,
+     "kcal_present": true,
+     "similarity": 0.79
+    },
+    {
+     "term": "cola soft drink",
+     "fdc_id": 175093,
+     "description": "Beverages, carbonated, cola, fast-food cola",
+     "kcal_per_100g": 37,
+     "kcal_present": true,
+     "similarity": 0.835
+    }
+   ]
+  },
+  {
+   "case": "branded-beverages",
+   "terms": [
+    {
+     "term": "coca cola",
+     "fdc_id": 175093,
+     "description": "Beverages, carbonated, cola, fast-food cola",
+     "kcal_per_100g": 37,
+     "kcal_present": true,
+     "similarity": 0.802
+    },
+    {
+     "term": "cola soft drink",
+     "fdc_id": 175093,
+     "description": "Beverages, carbonated, cola, fast-food cola",
+     "kcal_per_100g": 37,
+     "kcal_present": true,
+     "similarity": 0.835
+    }
+   ]
+  },
+  {
+   "case": "branded-beverages",
+   "terms": [
+    {
+     "term": "red bull energy drink",
+     "fdc_id": 173210,
+     "description": "Beverages, Energy drink, RED BULL",
+     "kcal_per_100g": 43,
+     "kcal_present": true,
+     "similarity": 0.826
+    },
+    {
+     "term": "energy drink",
+     "fdc_id": 2710756,
+     "description": "Energy Drink",
+     "kcal_per_100g": 43,
+     "kcal_present": true,
+     "similarity": 0.86
+    }
+   ]
+  },
+  {
+   "case": "branded-beverages",
+   "terms": [
+    {
+     "term": "water",
+     "fdc_id": 2710707,
+     "description": "Water, tap",
+     "kcal_per_100g": 0,
+     "kcal_present": true,
+     "similarity": 0.835
+    }
+   ]
+  },
+  {
+   "case": "branded-pantry",
+   "terms": [
+    {
+     "term": "amul butter",
+     "fdc_id": 2710156,
+     "description": "Butter, tub",
+     "kcal_per_100g": 731,
+     "kcal_present": true,
+     "similarity": 0.71
+    },
+    {
+     "term": "butter",
+     "fdc_id": 2710157,
+     "description": "Butter, light",
+     "kcal_per_100g": 499,
+     "kcal_present": true,
+     "similarity": 0.853
+    }
+   ]
+  },
+  {
+   "case": "branded-pantry",
+   "terms": [
+    {
+     "term": "nutella hazelnut spread",
+     "fdc_id": 168000,
+     "description": "Chocolate-flavored hazelnut spread",
+     "kcal_per_100g": 539,
+     "kcal_present": true,
+     "similarity": 0.82
+    },
+    {
+     "term": "hazelnut spread",
+     "fdc_id": 168000,
+     "description": "Chocolate-flavored hazelnut spread",
+     "kcal_per_100g": 539,
+     "kcal_present": true,
+     "similarity": 0.842
+    }
+   ]
+  },
+  {
+   "case": "branded-pantry",
+   "terms": [
+    {
+     "term": "heinz tomato ketchup",
+     "fdc_id": 2709733,
+     "description": "Ketchup",
+     "kcal_per_100g": 109,
+     "kcal_present": true,
+     "similarity": 0.774
+    },
+    {
+     "term": "ketchup",
+     "fdc_id": 2709733,
+     "description": "Ketchup",
+     "kcal_per_100g": 109,
+     "kcal_present": true,
+     "similarity": 0.871
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "chickpeas, mature seeds, cooked",
+     "fdc_id": 173799,
+     "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, with salt",
+     "kcal_per_100g": 164,
+     "kcal_present": true,
+     "similarity": 0.843
+    },
+    {
+     "term": "chickpeas",
+     "fdc_id": 2010581,
+     "description": "HUMMUS CHICKPEA CHIPS, HUMMUS",
+     "kcal_per_100g": 500,
+     "kcal_present": true,
+     "similarity": 0.771
+    },
+    {
+     "term": "garbanzo beans",
+     "fdc_id": 2015036,
+     "description": "GARBANZO BEANS",
+     "kcal_per_100g": 244,
+     "kcal_present": true,
+     "similarity": 0.828
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "sesame butter, tahini",
+     "fdc_id": 2262073,
+     "description": "Sesame butter, creamy",
+     "kcal_per_100g": 648,
+     "kcal_present": true,
+     "similarity": 0.864
+    },
+    {
+     "term": "tahini",
+     "fdc_id": 2707587,
+     "description": "Tahini",
+     "kcal_per_100g": 697,
+     "kcal_present": true,
+     "similarity": 0.86
+    },
+    {
+     "term": "sesame paste",
+     "fdc_id": 170191,
+     "description": "Seeds, sesame butter, paste",
+     "kcal_per_100g": 586,
+     "kcal_present": true,
+     "similarity": 0.863
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "beans, fava, mature seeds, cooked",
+     "fdc_id": 2707367,
+     "description": "Fava beans, cooked",
+     "kcal_per_100g": 161,
+     "kcal_present": true,
+     "similarity": 0.867
+    },
+    {
+     "term": "fava beans",
+     "fdc_id": 168574,
+     "description": "Beans, fava, in pod, raw",
+     "kcal_per_100g": 88,
+     "kcal_present": true,
+     "similarity": 0.842
+    },
+    {
+     "term": "broad beans",
+     "fdc_id": 170377,
+     "description": "Broadbeans, immature seeds, raw",
+     "kcal_per_100g": 72,
+     "kcal_present": true,
+     "similarity": 0.792
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "bread, pita, white",
+     "fdc_id": 174915,
+     "description": "Bread, pita, white, enriched",
+     "kcal_per_100g": 275,
+     "kcal_present": true,
+     "similarity": 0.896
+    },
+    {
+     "term": "pita bread",
+     "fdc_id": 174916,
+     "description": "Bread, pita, whole-wheat",
+     "kcal_per_100g": 262,
+     "kcal_present": true,
+     "similarity": 0.845
+    },
+    {
+     "term": "pita",
+     "fdc_id": 174916,
+     "description": "Bread, pita, whole-wheat",
+     "kcal_per_100g": 262,
+     "kcal_present": true,
+     "similarity": 0.801
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "oil, olive, extra virgin",
+     "fdc_id": 748608,
+     "description": "Oil, olive, extra virgin",
+     "kcal_per_100g": 884,
+     "kcal_present": true,
+     "similarity": 0.913
+    },
+    {
+     "term": "olive oil",
+     "fdc_id": 2710186,
+     "description": "Olive oil",
+     "kcal_per_100g": 900,
+     "kcal_present": true,
+     "similarity": 0.87
+    }
+   ]
+  },
+  {
+   "case": "middle-eastern-mezze",
+   "terms": [
+    {
+     "term": "cheese, feta",
+     "fdc_id": 173420,
+     "description": "Cheese, feta",
+     "kcal_per_100g": 265,
+     "kcal_present": true,
+     "similarity": 0.894
+    },
+    {
+     "term": "feta",
+     "fdc_id": 173420,
+     "description": "Cheese, feta",
+     "kcal_per_100g": 265,
+     "kcal_present": true,
+     "similarity": 0.833
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "tofu, firm, raw",
+     "fdc_id": 172475,
+     "description": "Tofu, raw, firm, prepared with calcium sulfate",
+     "kcal_per_100g": 144,
+     "kcal_present": true,
+     "similarity": 0.85
+    },
+    {
+     "term": "firm tofu",
+     "fdc_id": 173788,
+     "description": "HOUSE FOODS Premium Firm Tofu",
+     "kcal_per_100g": 85,
+     "kcal_present": true,
+     "similarity": 0.836
+    },
+    {
+     "term": "bean curd",
+     "fdc_id": 2707435,
+     "description": "Soybean curd",
+     "kcal_per_100g": 61,
+     "kcal_present": true,
+     "similarity": 0.812
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "oil, sesame, toasted",
+     "fdc_id": 2710190,
+     "description": "Sesame oil",
+     "kcal_per_100g": 884,
+     "kcal_present": true,
+     "similarity": 0.838
+    },
+    {
+     "term": "sesame oil",
+     "fdc_id": 2710190,
+     "description": "Sesame oil",
+     "kcal_per_100g": 884,
+     "kcal_present": true,
+     "similarity": 0.879
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "soy sauce, shoyu",
+     "fdc_id": 2707442,
+     "description": "Soy sauce",
+     "kcal_per_100g": 53,
+     "kcal_present": true,
+     "similarity": 0.854
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "cabbage, bok choy, raw",
+     "fdc_id": 2685572,
+     "description": "Cabbage, bok choy, raw",
+     "kcal_per_100g": 17,
+     "kcal_present": true,
+     "similarity": 0.918
+    },
+    {
+     "term": "bok choy",
+     "fdc_id": 2685572,
+     "description": "Cabbage, bok choy, raw",
+     "kcal_per_100g": 17,
+     "kcal_present": true,
+     "similarity": 0.83
+    },
+    {
+     "term": "chinese cabbage",
+     "fdc_id": 2709774,
+     "description": "Cabbage, Chinese, raw",
+     "kcal_per_100g": 13,
+     "kcal_present": true,
+     "similarity": 0.834
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "mushrooms, shiitake, dried",
+     "fdc_id": 168436,
+     "description": "Mushrooms, shiitake, dried",
+     "kcal_per_100g": 296,
+     "kcal_present": true,
+     "similarity": 0.931
+    },
+    {
+     "term": "shiitake mushrooms",
+     "fdc_id": 1999628,
+     "description": "Mushrooms, shiitake",
+     "kcal_per_100g": 36.4,
+     "kcal_present": true,
+     "similarity": 0.885
+    }
+   ]
+  },
+  {
+   "case": "east-asian-stirfry",
+   "terms": [
+    {
+     "term": "rice, white, jasmine, cooked",
+     "fdc_id": 2710788,
+     "description": "Rice, white, cooked, as ingredient",
+     "kcal_per_100g": 130,
+     "kcal_present": true,
+     "similarity": 0.857
+    },
+    {
+     "term": "jasmine rice",
+     "fdc_id": 2024785,
+     "description": "JASMINE WHITE RICE",
+     "kcal_per_100g": 356,
+     "kcal_present": true,
+     "similarity": 0.866
+    },
+    {
+     "term": "rice",
+     "fdc_id": 2707794,
+     "description": "Bread, rice",
+     "kcal_per_100g": 248,
+     "kcal_present": true,
+     "similarity": 0.826
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "strawberries, frozen, unsweetened",
+     "fdc_id": 2709285,
+     "description": "Strawberries, frozen",
+     "kcal_per_100g": 35,
+     "kcal_present": true,
+     "similarity": 0.871
+    },
+    {
+     "term": "strawberries",
+     "fdc_id": 2709283,
+     "description": "Strawberries, raw",
+     "kcal_per_100g": 36,
+     "kcal_present": true,
+     "similarity": 0.836
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "banana, raw",
+     "fdc_id": 2709224,
+     "description": "Banana, raw",
+     "kcal_per_100g": 97,
+     "kcal_present": true,
+     "similarity": 0.908
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "yogurt, greek, plain",
+     "fdc_id": 170903,
+     "description": "Yogurt, Greek, plain, lowfat",
+     "kcal_per_100g": 73,
+     "kcal_present": true,
+     "similarity": 0.875
+    },
+    {
+     "term": "greek yogurt",
+     "fdc_id": 2705438,
+     "description": "Yogurt, Greek, whole milk, flavors other than fruit",
+     "kcal_per_100g": 104,
+     "kcal_present": true,
+     "similarity": 0.815
+    },
+    {
+     "term": "strained yogurt",
+     "fdc_id": 2707570,
+     "description": "Yogurt, almond milk",
+     "kcal_per_100g": 128,
+     "kcal_present": true,
+     "similarity": 0.786
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "honey",
+     "fdc_id": 2710281,
+     "description": "Honey",
+     "kcal_per_100g": 304,
+     "kcal_present": true,
+     "similarity": 0.89
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "seeds, flaxseed, ground",
+     "fdc_id": 2262075,
+     "description": "Flaxseed, ground",
+     "kcal_per_100g": 514,
+     "kcal_present": true,
+     "similarity": 0.91
+    },
+    {
+     "term": "flaxseed",
+     "fdc_id": 2707588,
+     "description": "Flax seeds",
+     "kcal_per_100g": 545,
+     "kcal_present": true,
+     "similarity": 0.874
+    }
+   ]
+  },
+  {
+   "case": "smoothie-bowl",
+   "terms": [
+    {
+     "term": "granola, homemade",
+     "fdc_id": 171646,
+     "description": "Cereals ready-to-eat, granola, homemade",
+     "kcal_per_100g": 489,
+     "kcal_present": true,
+     "similarity": 0.84
+    },
+    {
+     "term": "muesli",
+     "fdc_id": 1142666,
+     "description": "MUESLI",
+     "kcal_per_100g": 1280,
+     "kcal_present": true,
+     "similarity": 0.845
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "spinach, raw",
+     "fdc_id": 2709614,
+     "description": "Spinach, raw",
+     "kcal_per_100g": 27,
+     "kcal_present": true,
+     "similarity": 0.916
+    },
+    {
+     "term": "baby spinach",
+     "fdc_id": 1999632,
+     "description": "Spinach, baby",
+     "kcal_per_100g": 20.7,
+     "kcal_present": true,
+     "similarity": 0.843
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "cucumber, raw",
+     "fdc_id": 2709784,
+     "description": "Cucumber, raw",
+     "kcal_per_100g": 16,
+     "kcal_present": true,
+     "similarity": 0.893
+    },
+    {
+     "term": "kheera",
+     "fdc_id": 1662681,
+     "description": "KIWICHA AMARANTH",
+     "kcal_per_100g": 377,
+     "kcal_present": true,
+     "similarity": 0.742
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "tomatoes, cherry, raw",
+     "fdc_id": 2709231,
+     "description": "Cherries, raw",
+     "kcal_per_100g": 71,
+     "kcal_present": true,
+     "similarity": 0.868
+    },
+    {
+     "term": "tomatoes",
+     "fdc_id": 2709719,
+     "description": "Tomatoes, raw",
+     "kcal_per_100g": 20,
+     "kcal_present": true,
+     "similarity": 0.846
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "carrots, raw",
+     "fdc_id": 2709660,
+     "description": "Carrots, raw",
+     "kcal_per_100g": 44,
+     "kcal_present": true,
+     "similarity": 0.924
+    },
+    {
+     "term": "carrots",
+     "fdc_id": 2709660,
+     "description": "Carrots, raw",
+     "kcal_per_100g": 44,
+     "kcal_present": true,
+     "similarity": 0.847
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "avocado, raw",
+     "fdc_id": 2709223,
+     "description": "Avocado, raw",
+     "kcal_per_100g": 160,
+     "kcal_present": true,
+     "similarity": 0.917
+    }
+   ]
+  },
+  {
+   "case": "salad-bar",
+   "terms": [
+    {
+     "term": "salad dressing, italian",
+     "fdc_id": 2710224,
+     "description": "Italian dressing, light",
+     "kcal_per_100g": 102,
+     "kcal_present": true,
+     "similarity": 0.862
+    },
+    {
+     "term": "olive oil dressing",
+     "fdc_id": 2710208,
+     "description": "Avocado dressing",
+     "kcal_per_100g": 427,
+     "kcal_present": true,
+     "similarity": 0.802
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "tortillas, corn",
+     "fdc_id": 2707823,
+     "description": "Tortilla, corn",
+     "kcal_per_100g": 218,
+     "kcal_present": true,
+     "similarity": 0.9
+    },
+    {
+     "term": "tortilla",
+     "fdc_id": 2707823,
+     "description": "Tortilla, corn",
+     "kcal_per_100g": 218,
+     "kcal_present": true,
+     "similarity": 0.825
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "beans, black, mature seeds, cooked",
+     "fdc_id": 175237,
+     "description": "Beans, black, mature seeds, cooked, boiled, with salt",
+     "kcal_per_100g": 132,
+     "kcal_present": true,
+     "similarity": 0.894
+    },
+    {
+     "term": "black beans",
+     "fdc_id": 2707366,
+     "description": "Black beans with meat",
+     "kcal_per_100g": 177,
+     "kcal_present": true,
+     "similarity": 0.814
+    },
+    {
+     "term": "frijoles negros",
+     "fdc_id": 173734,
+     "description": "Beans, black, mature seeds, raw",
+     "kcal_per_100g": 341,
+     "kcal_present": true,
+     "similarity": 0.778
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "peppers, jalapeno, raw",
+     "fdc_id": 168576,
+     "description": "Peppers, jalapeno, raw",
+     "kcal_per_100g": 29,
+     "kcal_present": true,
+     "similarity": 0.934
+    },
+    {
+     "term": "jalapeno",
+     "fdc_id": 2710096,
+     "description": "Peppers, jalapenos",
+     "kcal_per_100g": 26,
+     "kcal_present": true,
+     "similarity": 0.836
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "cheese, fresh",
+     "fdc_id": 172223,
+     "description": "Cheese, fresh, queso fresco",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.865
+    },
+    {
+     "term": "queso fresco",
+     "fdc_id": 172223,
+     "description": "Cheese, fresh, queso fresco",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.856
+    },
+    {
+     "term": "fresh cheese",
+     "fdc_id": 172223,
+     "description": "Cheese, fresh, queso fresco",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.828
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "cilantro, raw",
+     "fdc_id": 2709782,
+     "description": "Cilantro, raw",
+     "kcal_per_100g": 23,
+     "kcal_present": true,
+     "similarity": 0.898
+    },
+    {
+     "term": "coriander leaves",
+     "fdc_id": 170921,
+     "description": "Spices, coriander leaf, dried",
+     "kcal_per_100g": 279,
+     "kcal_present": true,
+     "similarity": 0.811
+    }
+   ]
+  },
+  {
+   "case": "mexican-plate",
+   "terms": [
+    {
+     "term": "lime juice, raw",
+     "fdc_id": 168156,
+     "description": "Lime juice, raw",
+     "kcal_per_100g": 25,
+     "kcal_present": true,
+     "similarity": 0.915
+    },
+    {
+     "term": "lime",
+     "fdc_id": 2709170,
+     "description": "Lime, raw",
+     "kcal_per_100g": 30,
+     "kcal_present": true,
+     "similarity": 0.855
+    }
+   ]
+  },
+  {
+   "case": "italian-dinner",
+   "terms": [
+    {
+     "term": "spaghetti, enriched, cooked",
+     "fdc_id": 168934,
+     "description": "Spaghetti, protein-fortified, cooked, enriched (n x 6.25)",
+     "kcal_per_100g": 164,
+     "kcal_present": true,
+     "similarity": 0.867
+    },
+    {
+     "term": "durum wheat pasta",
+     "fdc_id": 169721,
+     "description": "Wheat, durum",
+     "kcal_per_100g": 339,
+     "kcal_present": true,
+     "similarity": 0.85
+    },
+    {
+     "term": "spaghetti",
+     "fdc_id": 1933718,
+     "description": "SPAGHETTI",
+     "kcal_per_100g": 339,
+     "kcal_present": true,
+     "similarity": 0.873
+    }
+   ]
+  },
+  {
+   "case": "italian-dinner",
+   "terms": [
+    {
+     "term": "cheese, parmesan, hard",
+     "fdc_id": 170848,
+     "description": "Cheese, parmesan, hard",
+     "kcal_per_100g": 392,
+     "kcal_present": true,
+     "similarity": 0.931
+    },
+    {
+     "term": "parmesan cheese",
+     "fdc_id": 173431,
+     "description": "Cheese, parmesan, shredded",
+     "kcal_per_100g": 415,
+     "kcal_present": true,
+     "similarity": 0.848
+    },
+    {
+     "term": "parmigiano reggiano",
+     "fdc_id": 2021131,
+     "description": "PARMIGIANO REGGIANO",
+     "kcal_per_100g": 393,
+     "kcal_present": true,
+     "similarity": 0.867
+    }
+   ]
+  },
+  {
+   "case": "italian-dinner",
+   "terms": [
+    {
+     "term": "basil, fresh",
+     "fdc_id": 172232,
+     "description": "Basil, fresh",
+     "kcal_per_100g": 23,
+     "kcal_present": true,
+     "similarity": 0.919
+    }
+   ]
+  },
+  {
+   "case": "italian-dinner",
+   "terms": [
+    {
+     "term": "tomato puree, canned",
+     "fdc_id": 2685582,
+     "description": "Tomato, puree, canned",
+     "kcal_per_100g": 34.8,
+     "kcal_present": true,
+     "similarity": 0.904
+    },
+    {
+     "term": "passata",
+     "fdc_id": 1895510,
+     "description": "PASSATA TOMATO PUREE",
+     "kcal_per_100g": 40,
+     "kcal_present": true,
+     "similarity": 0.803
+    }
+   ]
+  },
+  {
+   "case": "italian-dinner",
+   "terms": [
+    {
+     "term": "garlic, raw",
+     "fdc_id": 2709786,
+     "description": "Garlic, raw",
+     "kcal_per_100g": 143,
+     "kcal_present": true,
+     "similarity": 0.908
+    },
+    {
+     "term": "garlic",
+     "fdc_id": 1922376,
+     "description": "GARLIC",
+     "kcal_per_100g": 321,
+     "kcal_present": true,
+     "similarity": 0.879
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "wheat flour, white, all purpose, enriched",
+     "fdc_id": 789890,
+     "description": "Flour, wheat, all-purpose, enriched, bleached",
+     "kcal_per_100g": 366,
+     "kcal_present": true,
+     "similarity": 0.89
+    },
+    {
+     "term": "maida",
+     "fdc_id": 2003586,
+     "description": "Flour, 00",
+     "kcal_per_100g": 366,
+     "kcal_present": true,
+     "similarity": 0.76
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "wheat flour, whole grain",
+     "fdc_id": 790085,
+     "description": "Flour, whole wheat, unenriched",
+     "kcal_per_100g": 370,
+     "kcal_present": true,
+     "similarity": 0.864
+    },
+    {
+     "term": "atta",
+     "fdc_id": 790085,
+     "description": "Flour, whole wheat, unenriched",
+     "kcal_per_100g": 370,
+     "kcal_present": true,
+     "similarity": 0.744
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "sugar, brown",
+     "fdc_id": 2710260,
+     "description": "Sugar, brown",
+     "kcal_per_100g": 380,
+     "kcal_present": true,
+     "similarity": 0.936
+    },
+    {
+     "term": "raw cane sugar",
+     "fdc_id": 2034101,
+     "description": "RAW CANE SUGAR",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.882
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "butter, unsalted",
+     "fdc_id": 173430,
+     "description": "Butter, without salt",
+     "kcal_per_100g": 717,
+     "kcal_present": true,
+     "similarity": 0.87
+    },
+    {
+     "term": "butter",
+     "fdc_id": 2710157,
+     "description": "Butter, light",
+     "kcal_per_100g": 499,
+     "kcal_present": true,
+     "similarity": 0.853
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "eggs, large, raw",
+     "fdc_id": 748967,
+     "description": "Eggs, Grade A, Large, egg whole",
+     "kcal_per_100g": 148,
+     "kcal_present": true,
+     "similarity": 0.86
+    },
+    {
+     "term": "eggs",
+     "fdc_id": 1664337,
+     "description": "EGGS",
+     "kcal_per_100g": 140,
+     "kcal_present": true,
+     "similarity": 0.883
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "oats, rolled, dry",
+     "fdc_id": 2346396,
+     "description": "Oats, whole grain, rolled, old fashioned",
+     "kcal_per_100g": 379,
+     "kcal_present": true,
+     "similarity": 0.852
+    },
+    {
+     "term": "oats",
+     "fdc_id": 2708489,
+     "description": "Oats, raw",
+     "kcal_per_100g": 379,
+     "kcal_present": true,
+     "similarity": 0.84
+    }
+   ]
+  },
+  {
+   "case": "baking-pantry",
+   "terms": [
+    {
+     "term": "chocolate, dark",
+     "fdc_id": 1912258,
+     "description": "DARK CHOCOALATE",
+     "kcal_per_100g": 539,
+     "kcal_present": true,
+     "similarity": 0.887
+    },
+    {
+     "term": "baking chocolate",
+     "fdc_id": 167567,
+     "description": "Baking chocolate, unsweetened, liquid",
+     "kcal_per_100g": 472,
+     "kcal_present": true,
+     "similarity": 0.812
+    }
+   ]
+  },
+  {
+   "case": "seafood-grill",
+   "terms": [
+    {
+     "term": "fish, salmon, cooked",
+     "fdc_id": 2706287,
+     "description": "Fish, salmon, grilled",
+     "kcal_per_100g": 259,
+     "kcal_present": true,
+     "similarity": 0.864
+    },
+    {
+     "term": "salmon fillet",
+     "fdc_id": 2706284,
+     "description": "Fish, salmon, raw",
+     "kcal_per_100g": 188,
+     "kcal_present": true,
+     "similarity": 0.797
+    },
+    {
+     "term": "salmon",
+     "fdc_id": 2706284,
+     "description": "Fish, salmon, raw",
+     "kcal_per_100g": 188,
+     "kcal_present": true,
+     "similarity": 0.822
+    }
+   ]
+  },
+  {
+   "case": "seafood-grill",
+   "terms": [
+    {
+     "term": "shrimp, cooked",
+     "fdc_id": 175180,
+     "description": "Crustaceans, shrimp, cooked",
+     "kcal_per_100g": 99,
+     "kcal_present": true,
+     "similarity": 0.889
+    },
+    {
+     "term": "prawns",
+     "fdc_id": 175179,
+     "description": "Crustaceans, shrimp, raw",
+     "kcal_per_100g": 85,
+     "kcal_present": true,
+     "similarity": 0.804
+    }
+   ]
+  },
+  {
+   "case": "seafood-grill",
+   "terms": [
+    {
+     "term": "lemon, raw",
+     "fdc_id": 2709168,
+     "description": "Lemon, raw",
+     "kcal_per_100g": 29,
+     "kcal_present": true,
+     "similarity": 0.916
+    },
+    {
+     "term": "lemon",
+     "fdc_id": 2709168,
+     "description": "Lemon, raw",
+     "kcal_per_100g": 29,
+     "kcal_present": true,
+     "similarity": 0.836
+    }
+   ]
+  },
+  {
+   "case": "seafood-grill",
+   "terms": [
+    {
+     "term": "butter, melted",
+     "fdc_id": 2710157,
+     "description": "Butter, light",
+     "kcal_per_100g": 499,
+     "kcal_present": true,
+     "similarity": 0.814
+    },
+    {
+     "term": "butter",
+     "fdc_id": 2710157,
+     "description": "Butter, light",
+     "kcal_per_100g": 499,
+     "kcal_present": true,
+     "similarity": 0.853
+    }
+   ]
+  },
+  {
+   "case": "seafood-grill",
+   "terms": [
+    {
+     "term": "parsley, raw",
+     "fdc_id": 2709796,
+     "description": "Parsley, raw",
+     "kcal_per_100g": 36,
+     "kcal_present": true,
+     "similarity": 0.894
+    },
+    {
+     "term": "parsley",
+     "fdc_id": 170416,
+     "description": "Parsley, fresh",
+     "kcal_per_100g": 36,
+     "kcal_present": true,
+     "similarity": 0.826
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "yam, raw",
+     "fdc_id": 168432,
+     "description": "Mountain yam, hawaii, raw",
+     "kcal_per_100g": 67,
+     "kcal_present": true,
+     "similarity": 0.845
+    },
+    {
+     "term": "white yam",
+     "fdc_id": 168432,
+     "description": "Mountain yam, hawaii, raw",
+     "kcal_per_100g": 67,
+     "kcal_present": true,
+     "similarity": 0.752
+    },
+    {
+     "term": "african yam",
+     "fdc_id": 168432,
+     "description": "Mountain yam, hawaii, raw",
+     "kcal_per_100g": 67,
+     "kcal_present": true,
+     "similarity": 0.735
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "oil, palm",
+     "fdc_id": 171015,
+     "description": "Oil, palm",
+     "kcal_per_100g": 884,
+     "kcal_present": true,
+     "similarity": 0.911
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "fish, dried",
+     "fdc_id": 168052,
+     "description": "Fish, whitefish, dried (Alaska Native)",
+     "kcal_per_100g": 371,
+     "kcal_present": true,
+     "similarity": 0.832
+    },
+    {
+     "term": "smoked fish",
+     "fdc_id": 2706230,
+     "description": "Fish, smoked",
+     "kcal_per_100g": 116,
+     "kcal_present": true,
+     "similarity": 0.869
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "peppers, scotch bonnet, raw",
+     "fdc_id": 2709798,
+     "description": "Peppers, hot, raw",
+     "kcal_per_100g": 34,
+     "kcal_present": true,
+     "similarity": 0.823
+    },
+    {
+     "term": "habanero",
+     "fdc_id": 1928531,
+     "description": "HABANERO LIME",
+     "kcal_per_100g": 429,
+     "kcal_present": true,
+     "similarity": 0.844
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "melon seeds, egusi",
+     "fdc_id": 169407,
+     "description": "Seeds, watermelon seed kernels, dried",
+     "kcal_per_100g": 557,
+     "kcal_present": true,
+     "similarity": 0.758
+    },
+    {
+     "term": "egusi seeds",
+     "fdc_id": 2707586,
+     "description": "Sesame seeds",
+     "kcal_per_100g": 631,
+     "kcal_present": true,
+     "similarity": 0.722
+    }
+   ]
+  },
+  {
+   "case": "west-african-stew",
+   "terms": [
+    {
+     "term": "bitter leaf, cooked",
+     "fdc_id": 2709641,
+     "description": "Bitter melon, horseradish, jute, or radish leaves, cooked",
+     "kcal_per_100g": 56,
+     "kcal_present": true,
+     "similarity": 0.845
+    },
+    {
+     "term": "bitter leaves",
+     "fdc_id": 2709641,
+     "description": "Bitter melon, horseradish, jute, or radish leaves, cooked",
+     "kcal_per_100g": 56,
+     "kcal_present": true,
+     "similarity": 0.784
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "carrots, raw",
+     "fdc_id": 2709660,
+     "description": "Carrots, raw",
+     "kcal_per_100g": 44,
+     "kcal_present": true,
+     "similarity": 0.924
+    },
+    {
+     "term": "carrots",
+     "fdc_id": 2709660,
+     "description": "Carrots, raw",
+     "kcal_per_100g": 44,
+     "kcal_present": true,
+     "similarity": 0.847
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "potatoes, boiled",
+     "fdc_id": 2709386,
+     "description": "Potato, boiled, ready-to-heat",
+     "kcal_per_100g": 126,
+     "kcal_present": true,
+     "similarity": 0.879
+    },
+    {
+     "term": "cooked potatoes",
+     "fdc_id": 2710790,
+     "description": "Potato, cooked, as ingredient",
+     "kcal_per_100g": 81,
+     "kcal_present": true,
+     "similarity": 0.83
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "sweet potato, baked",
+     "fdc_id": 2709700,
+     "description": "Sweet potato, baked, fat added",
+     "kcal_per_100g": 115,
+     "kcal_present": true,
+     "similarity": 0.884
+    },
+    {
+     "term": "roasted sweet potato",
+     "fdc_id": 2709700,
+     "description": "Sweet potato, baked, fat added",
+     "kcal_per_100g": 115,
+     "kcal_present": true,
+     "similarity": 0.823
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "chickpeas, canned, drained",
+     "fdc_id": 2707417,
+     "description": "Chickpeas, from canned, fat added",
+     "kcal_per_100g": 197,
+     "kcal_present": true,
+     "similarity": 0.836
+    },
+    {
+     "term": "canned chickpeas",
+     "fdc_id": 2707417,
+     "description": "Chickpeas, from canned, fat added",
+     "kcal_per_100g": 197,
+     "kcal_present": true,
+     "similarity": 0.841
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "lentils, dry",
+     "fdc_id": 2644283,
+     "description": "Lentils, dry",
+     "kcal_per_100g": 351,
+     "kcal_present": true,
+     "similarity": 0.918
+    },
+    {
+     "term": "raw lentils",
+     "fdc_id": 172420,
+     "description": "Lentils, raw",
+     "kcal_per_100g": 352,
+     "kcal_present": true,
+     "similarity": 0.882
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "lentils, cooked",
+     "fdc_id": 172421,
+     "description": "Lentils, mature seeds, cooked, boiled, without salt",
+     "kcal_per_100g": 116,
+     "kcal_present": true,
+     "similarity": 0.854
+    },
+    {
+     "term": "boiled lentils",
+     "fdc_id": 175254,
+     "description": "Lentils, mature seeds, cooked, boiled, with salt",
+     "kcal_per_100g": 114,
+     "kcal_present": true,
+     "similarity": 0.834
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "onions, sauteed",
+     "fdc_id": 170004,
+     "description": "Onions, yellow, sauteed",
+     "kcal_per_100g": 123,
+     "kcal_present": true,
+     "similarity": 0.892
+    },
+    {
+     "term": "fried onions",
+     "fdc_id": 2710055,
+     "description": "Fried onion rings",
+     "kcal_per_100g": 352,
+     "kcal_present": true,
+     "similarity": 0.822
+    }
+   ]
+  },
+  {
+   "case": "preparation-stress",
+   "terms": [
+    {
+     "term": "broccoli, steamed",
+     "fdc_id": 2709650,
+     "description": "Broccoli, fresh, cooked with oil",
+     "kcal_per_100g": 67,
+     "kcal_present": true,
+     "similarity": 0.838
+    },
+    {
+     "term": "broccoli",
+     "fdc_id": 2709643,
+     "description": "Broccoli, raw",
+     "kcal_per_100g": 39,
+     "kcal_present": true,
+     "similarity": 0.825
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "tea, black, brewed",
+     "fdc_id": 173227,
+     "description": "Beverages, tea, black, brewed, prepared with tap water",
+     "kcal_per_100g": 1,
+     "kcal_present": true,
+     "similarity": 0.861
+    },
+    {
+     "term": "tea",
+     "fdc_id": 2710508,
+     "description": "Tea, bubble",
+     "kcal_per_100g": 55,
+     "kcal_present": true,
+     "similarity": 0.838
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "coffee, espresso, brewed",
+     "fdc_id": 171891,
+     "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+     "kcal_per_100g": 9,
+     "kcal_present": true,
+     "similarity": 0.858
+    },
+    {
+     "term": "coffee",
+     "fdc_id": 2710375,
+     "description": "Coffee, brewed",
+     "kcal_per_100g": 1,
+     "kcal_present": true,
+     "similarity": 0.825
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "yogurt drink, mango",
+     "fdc_id": 1892769,
+     "description": "DRINKABLE YOGURT, MANGO",
+     "kcal_per_100g": 71,
+     "kcal_present": true,
+     "similarity": 0.877
+    },
+    {
+     "term": "mango lassi",
+     "fdc_id": 2709345,
+     "description": "Mango nectar",
+     "kcal_per_100g": 51,
+     "kcal_present": true,
+     "similarity": 0.756
+    },
+    {
+     "term": "yogurt smoothie",
+     "fdc_id": 2707570,
+     "description": "Yogurt, almond milk",
+     "kcal_per_100g": 128,
+     "kcal_present": true,
+     "similarity": 0.798
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "coconut water",
+     "fdc_id": 2052365,
+     "description": "COCONUT WATER",
+     "kcal_per_100g": 21,
+     "kcal_present": true,
+     "similarity": 0.87
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "sugar, cane, unrefined",
+     "fdc_id": 2034101,
+     "description": "RAW CANE SUGAR",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.858
+    },
+    {
+     "term": "jaggery",
+     "fdc_id": 168833,
+     "description": "Sugars, brown",
+     "kcal_per_100g": 380,
+     "kcal_present": true,
+     "similarity": 0.725
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "syrup, agave",
+     "fdc_id": 170277,
+     "description": "Sweetener, syrup, agave",
+     "kcal_per_100g": 310,
+     "kcal_present": true,
+     "similarity": 0.901
+    },
+    {
+     "term": "agave nectar",
+     "fdc_id": 170277,
+     "description": "Sweetener, syrup, agave",
+     "kcal_per_100g": 310,
+     "kcal_present": true,
+     "similarity": 0.817
+    },
+    {
+     "term": "agave syrup",
+     "fdc_id": 170277,
+     "description": "Sweetener, syrup, agave",
+     "kcal_per_100g": 310,
+     "kcal_present": true,
+     "similarity": 0.878
+    }
+   ]
+  },
+  {
+   "case": "beverages-and-sweeteners",
+   "terms": [
+    {
+     "term": "syrup, maple",
+     "fdc_id": 169661,
+     "description": "Syrups, maple",
+     "kcal_per_100g": 260,
+     "kcal_present": true,
+     "similarity": 0.921
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "nuts, almonds, raw",
+     "fdc_id": 2346393,
+     "description": "Nuts, almonds, whole, raw",
+     "kcal_per_100g": 584,
+     "kcal_present": true,
+     "similarity": 0.879
+    },
+    {
+     "term": "almonds",
+     "fdc_id": 170567,
+     "description": "Nuts, almonds",
+     "kcal_per_100g": 579,
+     "kcal_present": true,
+     "similarity": 0.842
+    },
+    {
+     "term": "badam",
+     "fdc_id": 170567,
+     "description": "Nuts, almonds",
+     "kcal_per_100g": 579,
+     "kcal_present": true,
+     "similarity": 0.773
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "nuts, cashews, raw",
+     "fdc_id": 170162,
+     "description": "Nuts, cashew nuts, raw",
+     "kcal_per_100g": 553,
+     "kcal_present": true,
+     "similarity": 0.898
+    },
+    {
+     "term": "kaju",
+     "fdc_id": 1934095,
+     "description": "RAW CASHEWS",
+     "kcal_per_100g": 600,
+     "kcal_present": true,
+     "similarity": 0.794
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "peanuts, raw",
+     "fdc_id": 2707514,
+     "description": "Peanuts, unroasted",
+     "kcal_per_100g": 567,
+     "kcal_present": true,
+     "similarity": 0.873
+    },
+    {
+     "term": "groundnuts",
+     "fdc_id": 2707514,
+     "description": "Peanuts, unroasted",
+     "kcal_per_100g": 567,
+     "kcal_present": true,
+     "similarity": 0.817
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "nuts, walnuts, english",
+     "fdc_id": 170187,
+     "description": "Nuts, walnuts, english",
+     "kcal_per_100g": 654,
+     "kcal_present": true,
+     "similarity": 0.891
+    },
+    {
+     "term": "walnuts",
+     "fdc_id": 2707531,
+     "description": "Walnuts, excluding honey roasted",
+     "kcal_per_100g": 730,
+     "kcal_present": true,
+     "similarity": 0.839
+    },
+    {
+     "term": "akhrot",
+     "fdc_id": 171030,
+     "description": "Oil, walnut",
+     "kcal_per_100g": 884,
+     "kcal_present": true,
+     "similarity": 0.741
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "seeds, sesame, whole, dried",
+     "fdc_id": 170150,
+     "description": "Seeds, sesame seeds, whole, dried",
+     "kcal_per_100g": 573,
+     "kcal_present": true,
+     "similarity": 0.91
+    },
+    {
+     "term": "til",
+     "fdc_id": 2707427,
+     "description": "Dal",
+     "kcal_per_100g": 145,
+     "kcal_present": true,
+     "similarity": 0.713
+    }
+   ]
+  },
+  {
+   "case": "nuts-and-seeds",
+   "terms": [
+    {
+     "term": "seeds, pumpkin, raw",
+     "fdc_id": 168448,
+     "description": "Pumpkin, raw",
+     "kcal_per_100g": 26,
+     "kcal_present": true,
+     "similarity": 0.875
+    },
+    {
+     "term": "pepitas",
+     "fdc_id": 168418,
+     "description": "Pepeao, dried",
+     "kcal_per_100g": 298,
+     "kcal_present": true,
+     "similarity": 0.749
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "milk, whole",
+     "fdc_id": 2705385,
+     "description": "Milk, whole",
+     "kcal_per_100g": 61,
+     "kcal_present": true,
+     "similarity": 0.912
+    },
+    {
+     "term": "full fat milk",
+     "fdc_id": 2705385,
+     "description": "Milk, whole",
+     "kcal_per_100g": 61,
+     "kcal_present": true,
+     "similarity": 0.807
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "milk, skim",
+     "fdc_id": 2705499,
+     "description": "Strawberry milk, fat free  (skim)",
+     "kcal_per_100g": 61,
+     "kcal_present": true,
+     "similarity": 0.828
+    },
+    {
+     "term": "nonfat milk",
+     "fdc_id": 2705396,
+     "description": "Milk, dry, reconstituted, nonfat",
+     "kcal_per_100g": 32,
+     "kcal_present": true,
+     "similarity": 0.839
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "cream, heavy",
+     "fdc_id": 2705597,
+     "description": "Cream, heavy",
+     "kcal_per_100g": 343,
+     "kcal_present": true,
+     "similarity": 0.907
+    },
+    {
+     "term": "double cream",
+     "fdc_id": 2705594,
+     "description": "Cream, half and half",
+     "kcal_per_100g": 131,
+     "kcal_present": true,
+     "similarity": 0.809
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "cheese, paneer",
+     "fdc_id": 2705740,
+     "description": "Cheese, paneer",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.907
+    },
+    {
+     "term": "paneer",
+     "fdc_id": 2705740,
+     "description": "Cheese, paneer",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.842
+    },
+    {
+     "term": "indian cottage cheese",
+     "fdc_id": 172181,
+     "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+     "kcal_per_100g": 72,
+     "kcal_present": true,
+     "similarity": 0.773
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "cheese, cheddar",
+     "fdc_id": 328637,
+     "description": "Cheese, cheddar",
+     "kcal_per_100g": 408,
+     "kcal_present": true,
+     "similarity": 0.887
+    },
+    {
+     "term": "cheddar",
+     "fdc_id": 328637,
+     "description": "Cheese, cheddar",
+     "kcal_per_100g": 408,
+     "kcal_present": true,
+     "similarity": 0.854
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "cheese, mozzarella",
+     "fdc_id": 170845,
+     "description": "Cheese, mozzarella, whole milk",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.871
+    },
+    {
+     "term": "mozzarella",
+     "fdc_id": 170845,
+     "description": "Cheese, mozzarella, whole milk",
+     "kcal_per_100g": 299,
+     "kcal_present": true,
+     "similarity": 0.831
+    }
+   ]
+  },
+  {
+   "case": "dairy-and-eggs",
+   "terms": [
+    {
+     "term": "egg whites, raw",
+     "fdc_id": 2707168,
+     "description": "Egg, white only, raw",
+     "kcal_per_100g": 52,
+     "kcal_present": true,
+     "similarity": 0.844
+    },
+    {
+     "term": "egg white",
+     "fdc_id": 2707168,
+     "description": "Egg, white only, raw",
+     "kcal_per_100g": 52,
+     "kcal_present": true,
+     "similarity": 0.818
+    }
+   ]
+  },
+  {
+   "case": "ambiguous-products",
+   "terms": [
+    {
+     "term": "cereal, corn flakes",
+     "fdc_id": 2708474,
+     "description": "Cereal, corn flakes, flavored",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.849
+    },
+    {
+     "term": "corn flakes",
+     "fdc_id": 2708474,
+     "description": "Cereal, corn flakes, flavored",
+     "kcal_per_100g": 375,
+     "kcal_present": true,
+     "similarity": 0.818
+    }
+   ]
+  },
+  {
+   "case": "ambiguous-products",
+   "terms": [
+    {
+     "term": "protein powder, whey",
+     "fdc_id": 173180,
+     "description": "Beverages, Protein powder whey based",
+     "kcal_per_100g": 352,
+     "kcal_present": true,
+     "similarity": 0.822
+    },
+    {
+     "term": "whey protein powder",
+     "fdc_id": 173180,
+     "description": "Beverages, Protein powder whey based",
+     "kcal_per_100g": 352,
+     "kcal_present": true,
+     "similarity": 0.785
+    }
+   ]
+  }
+ ]
+}
