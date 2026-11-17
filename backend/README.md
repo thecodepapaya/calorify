@@ -40,7 +40,7 @@ docker exec ollama ollama pull embeddinggemma-2
 make usda-setup
 ```
 
-It creates the tables and indexes, loads the archives, applies data corrections and embeds non-branded foods. It is safe to re-run and never deletes anything. `make usda-status` shows the current state. Commands, flags and common tasks are in [`docs/usda-database.md`](docs/usda-database.md).
+It creates the tables and indexes, loads the archives, applies data corrections and embeds non-branded foods. It is safe to re-run and deletes nothing unless `--expunge` is given. `make usda-status` shows the current state. Commands, flags and common tasks are in [`docs/usda-database.md`](docs/usda-database.md).
 
 ### 3. Run the API Server
 ```bash

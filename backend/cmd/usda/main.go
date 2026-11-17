@@ -2,6 +2,7 @@ package main
 
 import (
 	"archive/zip"
+	"bufio"
 	"bytes"
 	"context"
 	"encoding/json"
@@ -435,10 +436,50 @@ func datasetIngested(ctx context.Context, pool *pgxpool.Pool, zipPath string, sp
 	return true, nil
 }
 
+// expungeTables are emptied by --expunge. Tables that reference usda_foods must
+// be listed here too: they are truncated in one statement, without CASCADE, so an
+// unlisted referencing table makes the expunge fail instead of being emptied silently.
+var expungeTables = []string{"usda_foods", "usda_dataset_version"}
+
+// confirmExpunge asks for the word "expunge" on stdin before anything is deleted.
+func confirmExpunge(dbURL string) error {
+	fmt.Printf("\n--expunge empties %s in %s, embeddings included.\n", strings.Join(expungeTables, ", "), redactedURL(dbURL))
+	fmt.Println("All archives are then re-read, and every food has to be embedded again.")
+	fmt.Print("Type 'expunge' to continue: ")
+	answer, _ := bufio.NewReader(os.Stdin).ReadString('\n')
+	if strings.TrimSpace(answer) != "expunge" {
+		return fmt.Errorf("expunge not confirmed; nothing was deleted")
+	}
+	return nil
+}
+
+// expungeData empties every table in expungeTables that exists.
+func expungeData(ctx context.Context, pool *pgxpool.Pool) error {
+	var present []string
+	for _, t := range expungeTables {
+		var exists bool
+		if err := pool.QueryRow(ctx, "SELECT to_regclass('public.' || $1) IS NOT NULL", t).Scan(&exists); err != nil {
+			return fmt.Errorf("checking for %s: %w", t, err)
+		}
+		if exists {
+			present = append(present, t)
+		}
+	}
+	if len(present) == 0 {
+		return nil
+	}
+	if _, err := pool.Exec(ctx, "TRUNCATE "+strings.Join(present, ", ")); err != nil {
+		return fmt.Errorf("expunging %s: %w", strings.Join(present, ", "), err)
+	}
+	log.Printf("Expunged %s.", strings.Join(present, ", "))
+	return nil
+}
+
 // ingestRawData loads the USDA archives into usda_foods. It only inserts and
-// updates rows: nothing is deleted, existing embeddings are kept unless a food's
-// description changed, and archives already loaded are skipped unless force is set.
-func ingestRawData(ctx context.Context, pool *pgxpool.Pool, dataDirFlag string, skipBranded bool, force bool) error {
+// updates rows: existing embeddings are kept unless a food's description changed,
+// and archives already loaded are skipped unless force is set. Nothing is deleted
+// unless expunge is set, which empties the tables first and re-reads every archive.
+func ingestRawData(ctx context.Context, pool *pgxpool.Pool, dataDirFlag string, skipBranded bool, force bool, expunge bool) error {
 	if err := runMigrations(ctx, pool); err != nil {
 		return err
 	}
@@ -446,6 +487,15 @@ func ingestRawData(ctx context.Context, pool *pgxpool.Pool, dataDirFlag string, 
 	dataDir, err := findDataDir(dataDirFlag)
 	if err != nil {
 		return err
+	}
+
+	if expunge {
+		if err := expungeData(ctx, pool); err != nil {
+			return err
+		}
+		force = true
+	} else if force {
+		log.Println("--force overwrites rows in place; rows missing from the new archives are kept. For a clean database, use --expunge instead.")
 	}
 
 	ingestedAny := false
@@ -681,8 +731,9 @@ func runEmbedding(ctx context.Context, pool *pgxpool.Pool, ollamaURL string, mod
 	log.Printf("SUCCESS: Completed embedding %d foods in %v (%.1f foods/sec).", total, totalDuration.Round(time.Second), float64(total)/totalDuration.Seconds())
 }
 
-const usageText = `USDA database tool. Every command is safe to re-run: nothing is deleted,
-and work that is already done is skipped unless --force is given.
+const usageText = `USDA database tool. Every command is safe to re-run: nothing is deleted
+unless --expunge is given, and work that is already done is skipped unless
+--force is given.
 
 Usage: go run ./cmd/usda <command> [flags]
 
@@ -698,6 +749,8 @@ Flags:
   ingest, setup:  --data-dir DIR      folder with the USDA zip archives (default: raw_data)
                   --skip-branded      leave out the branded archive
                   --force             re-read archives that are already loaded
+                  --expunge           empty the USDA tables, then re-read every
+                                      archive (asks for confirmation)
   embed, setup:   --include-branded   embed branded foods too
                   --limit N           embed at most N foods
                   --batch N           foods per embedding request (default 64)
@@ -815,6 +868,7 @@ func main() {
 		skipBranded    = fs.Bool("skip-branded", false, "leave out the branded archive")
 		includeBranded = fs.Bool("include-branded", false, "embed branded foods too")
 		force          = fs.Bool("force", false, "redo work that is already done")
+		expunge        = fs.Bool("expunge", false, "empty the USDA tables before ingesting")
 		ollamaURL      = fs.String("ollama", "http://localhost:11435", "Ollama base URL")
 		model          = fs.String("model", analysis.EmbeddingModel, "embedding model name in Ollama")
 		batchSize      = fs.Int("batch", 64, "foods per embedding request")
@@ -836,6 +890,11 @@ func main() {
 		os.Exit(2)
 	}
 
+	if *expunge && command != "ingest" && command != "setup" {
+		fmt.Fprintf(os.Stderr, "--expunge works only with ingest and setup\n\n%s", usageText)
+		os.Exit(2)
+	}
+
 	ctx := context.Background()
 	cfg := config.Load()
 
@@ -848,6 +907,11 @@ func main() {
 	if err := pool.Ping(ctx); err != nil {
 		log.Fatalf("USDA database ping failed (is docker running?): %v", err)
 	}
+	if *expunge {
+		if err := confirmExpunge(cfg.UsdaDatabaseURL); err != nil {
+			log.Fatal(err)
+		}
+	}
 
 	switch command {
 	case "status":
@@ -855,13 +919,13 @@ func main() {
 	case "migrate":
 		err = runMigrations(ctx, pool)
 	case "ingest":
-		err = ingestRawData(ctx, pool, *dataDir, *skipBranded, *force)
+		err = ingestRawData(ctx, pool, *dataDir, *skipBranded, *force, *expunge)
 	case "embed":
 		runEmbedding(ctx, pool, *ollamaURL, *model, *batchSize, *limit, *force, *includeBranded)
 	case "setup":
 		// --force applies to ingest only here; forcing a full re-embed is asked
 		// for explicitly with "embed --force".
-		if err = ingestRawData(ctx, pool, *dataDir, *skipBranded, *force); err == nil {
+		if err = ingestRawData(ctx, pool, *dataDir, *skipBranded, *force, *expunge); err == nil {
 			runEmbedding(ctx, pool, *ollamaURL, *model, *batchSize, *limit, false, *includeBranded)
 			err = printStatus(ctx, pool)
 		}

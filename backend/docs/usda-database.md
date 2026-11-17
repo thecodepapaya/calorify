@@ -20,9 +20,10 @@ That creates the tables and indexes, loads the archives, applies data correction
 
 ## Safety rules
 
-- **No command deletes anything.** The tool has no drop, truncate or delete.
+- **Only `--expunge` deletes.** Without it, no command drops, truncates or deletes anything.
 - **Every command is safe to re-run.** Finished work is skipped.
-- **`--force` redoes work in place.** It re-reads archives or recomputes embeddings. Rows are updated, never removed, and indexes are left alone.
+- **`--force` redoes work in place.** It re-reads archives or recomputes embeddings. Rows are updated, never removed, and indexes are left alone. Rows missing from a newer archive are kept; it prints a reminder that `--expunge` gives a clean database.
+- **`--expunge` starts from empty.** It asks you to type `expunge`, then truncates the USDA tables (embeddings included) and re-reads every archive. Every food must then be embedded again.
 - **`status` only reads.**
 
 ## Commands
@@ -51,6 +52,7 @@ make usda-embed ARGS="--include-branded --limit 1000"
 | `--data-dir DIR` | `ingest`, `setup` | Folder with the zip archives. Default: `raw_data/` |
 | `--skip-branded` | `ingest`, `setup` | Leave out the Branded archive (3.3 GB unzipped) |
 | `--force` | `ingest`, `setup` | Re-read archives that are already loaded |
+| `--expunge` | `ingest`, `setup` | Empty the USDA tables, then re-read every archive. Asks for confirmation |
 | `--force` | `embed` | Recompute embeddings that already exist |
 | `--include-branded` | `embed`, `setup` | Embed branded foods too. Without it only non-branded foods are embedded |
 | `--limit N` | `embed`, `setup` | Embed at most N foods |
@@ -98,6 +100,7 @@ active dataset: usda-complete-2026-04-30
 | Apply new corrections after pulling the repo | `make usda-migrate` |
 | Reload after replacing an archive file | `make usda-ingest ARGS="--force"` |
 | Recompute all embeddings, for example after changing the model | `make usda-embed ARGS="--force"` |
+| Rebuild from scratch after new USDA releases | `make usda-setup ARGS="--expunge"` |
 
 ## How each step behaves
 

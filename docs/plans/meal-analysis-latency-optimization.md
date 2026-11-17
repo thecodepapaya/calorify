@@ -289,8 +289,7 @@ Intent: when a pass-1 component matches a known recipe, take its ingredients fro
 
 #### Decided (user, 2026-11-17)
 
-- A new table in the USDA database, similar in shape to `usda_foods`.
-- Each row has a description and its ingredients with portions.
+- A new table in the USDA database. Storage, linking and re-ingest are designed in the [USDA Survey Recipes plan](usda-survey-recipes.md): one row per ingredient line, linked to `usda_foods` by `ndbNumber`/`foodCode` (2026-11-17).
 - Lookup is by embedding similarity on the component name, the same way ingredients are matched today.
 - A component with no match goes through pass 2 as it does now.
 - Handling of incorrect matches is deferred, but must be settled before this ships (case M1).
@@ -312,7 +311,7 @@ The USDA Survey file already holds what the table needs, and ingestion drops it 
 | Hit rate | Measure offline by looking up stored pass-1 components in the table |
 | Storage | Table in the USDA database |
 | Staleness of cached pass-2 output | Gone: recipes are fixed data, not model output |
-| Invalidation | Tied to the USDA dataset version |
+| Invalidation | Rebuilt with the USDA data; stale lines cleared by `cmd/usda --expunge` |
 
 #### Missed cases
 
@@ -343,7 +342,7 @@ Recipe content:
 | Id | Case | Why it matters |
 |---|---|---|
 | C1 | Nested recipes | 23% of ingredient lines point to another Survey dish. Expand them, or treat them as single ingredients |
-| C2 | Ingredient links | Lines reference ingredients by `ndbNumber`, which ingestion drops. The import must resolve each to an `fdc_id` so hits also skip the USDA search |
+| C2 | Ingredient links | Lines reference ingredients by `ndbNumber`, which ingestion drops. Decided: store the codes on `usda_foods` and resolve Foundation-first ([recipes plan](usda-survey-recipes.md#4-linking-how-a-line-finds-its-ingredient)), so hits also skip the USDA search |
 | C3 | Unresolvable lines | 217 lines are fortification entries such as "Vitamin D as ingredient" |
 | C4 | Single-ingredient "recipes" | 1,602 dishes have one ingredient. Roti's only ingredient is commercial roti, with no flour and water split |
 | C5 | Generic ingredients | "Oil or table fat, NFS", "Milk, NFS" |
@@ -365,7 +364,7 @@ Operations:
 |---|---|---|
 | P1 | Extra embedding call | Component names must be embedded before pass 2. A meal with hits and misses makes two embedding calls |
 | P2 | Mixed meals | One miss still costs a full pass-2 wait |
-| P3 | Re-ingestion | The table must be rebuilt with the USDA data and recorded against the dataset version |
+| P3 | Re-ingestion | The table is rebuilt with the USDA data; each row carries its source release, and `--expunge` gives a clean rebuild |
 
 #### Open decisions, in the order they block work
 

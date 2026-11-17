@@ -1,6 +1,7 @@
 # Meal-Analysis Evals Plan
 
-Status: high-level plan, revised 2026-11-17; nothing built. Open decisions in section 12.
+Status: high-level plan, revised 2026-11-17; the harness is not built. Open decisions in section 12.
+First numbers: a standalone probe ran on 2026-11-17 ([baseline evaluation](../../backend/evals/pipeline-baseline-evaluation-2026-11-17.md)). It copies pipeline behaviour instead of calling it, which this plan's stage split would remove.
 Scope: measuring variance and accuracy of `backend/internal/analysis`, per stage and end to end.
 Related: [Meal-Analysis Pipeline](../../backend/docs/meal-analysis-pipeline.md), [eval datasets](../../backend/evals/README.md), [latency plan](meal-analysis-latency-optimization.md) (L4 depends on this harness).
 

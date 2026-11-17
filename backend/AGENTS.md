@@ -44,5 +44,5 @@
 10. **Standing rules:**
    - No live model calls without an explicit request each time.
    - Application migrations run in full on every server start, so every statement must be repeatable (`IF NOT EXISTS`, guarded updates).
-   - The USDA tool never deletes data; keep it that way (see [`docs/usda-database.md`](docs/usda-database.md)).
+   - The USDA tool deletes data only through `--expunge`, which asks for confirmation; nothing else may delete (see [`docs/usda-database.md`](docs/usda-database.md)). Deletes are done only on the user's express request.
 
