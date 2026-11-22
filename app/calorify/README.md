@@ -5,8 +5,8 @@ The primary Flutter mobile application for Android. Features AI-assisted meal lo
 ## Setup & Running
 
 ```bash
-cd app/calorify
-flutter pub get
+cd app && flutter pub get   # pub workspace root
+cd calorify
 flutter run
 ```
 

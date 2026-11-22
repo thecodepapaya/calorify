@@ -5,7 +5,7 @@ import 'package:calorify_watch/core/services/sync_service.dart';
 import 'package:calorify_watch/widgets/meal_list_item.dart';
 import 'package:calorify_watch/widgets/watch_scroll_view.dart';
 import 'package:calorify_watch/widgets/watch_ui.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:i18n/i18n.dart';
 import 'package:models/models.dart';

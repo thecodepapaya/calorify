@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -27,7 +27,7 @@ class Clarification extends $pb.GeneratedMessage {
     $core.Iterable<Option>? options,
     Clarification_Type? type,
   }) {
-    final result = create();
+    final result = Clarification._();
     if (id != null) result.id = id;
     if (question != null) result.question = question;
     if (options != null) result.options.addAll(options);
@@ -39,19 +39,19 @@ class Clarification extends $pb.GeneratedMessage {
 
   factory Clarification.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Clarification()..mergeFromBuffer(data, registry);
   factory Clarification.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Clarification()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Clarification',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Clarification.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'question')
     ..pPM<Option>(3, _omitFieldNames ? '' : 'options',
-        subBuilder: Option.create)
+        subBuilder: Option.$_createMessage)
     ..aE<Clarification_Type>(4, _omitFieldNames ? '' : 'type',
         enumValues: Clarification_Type.values)
     ..hasRequiredFields = false;
@@ -67,12 +67,15 @@ class Clarification extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Clarification() / Clarification.new instead')
   static Clarification create() => Clarification._();
+  static $pb.GeneratedMessage $_createMessage() => Clarification._();
   @$core.override
-  Clarification createEmptyInstance() => create();
+  Clarification createEmptyInstance() => Clarification._();
   @$core.pragma('dart2js:noInline')
-  static Clarification getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<Clarification>(create);
+  static Clarification getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Clarification>(
+          Clarification.$_createMessage);
   static Clarification? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -110,7 +113,7 @@ class Clarifications extends $pb.GeneratedMessage {
   factory Clarifications({
     $core.Iterable<Clarification>? clarification,
   }) {
-    final result = create();
+    final result = Clarifications._();
     if (clarification != null) result.clarification.addAll(clarification);
     return result;
   }
@@ -119,17 +122,17 @@ class Clarifications extends $pb.GeneratedMessage {
 
   factory Clarifications.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Clarifications()..mergeFromBuffer(data, registry);
   factory Clarifications.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Clarifications()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Clarifications',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Clarifications.$_createMessage)
     ..pPM<Clarification>(1, _omitFieldNames ? '' : 'clarification',
-        subBuilder: Clarification.create)
+        subBuilder: Clarification.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -143,12 +146,15 @@ class Clarifications extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Clarifications() / Clarifications.new instead')
   static Clarifications create() => Clarifications._();
+  static $pb.GeneratedMessage $_createMessage() => Clarifications._();
   @$core.override
-  Clarifications createEmptyInstance() => create();
+  Clarifications createEmptyInstance() => Clarifications._();
   @$core.pragma('dart2js:noInline')
-  static Clarifications getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<Clarifications>(create);
+  static Clarifications getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Clarifications>(
+          Clarifications.$_createMessage);
   static Clarifications? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -160,7 +166,7 @@ class Option extends $pb.GeneratedMessage {
     $core.String? text,
     MacroDelta? macroDelta,
   }) {
-    final result = create();
+    final result = Option._();
     if (text != null) result.text = text;
     if (macroDelta != null) result.macroDelta = macroDelta;
     return result;
@@ -170,18 +176,18 @@ class Option extends $pb.GeneratedMessage {
 
   factory Option.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Option()..mergeFromBuffer(data, registry);
   factory Option.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Option()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Option',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Option.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'text')
     ..aOM<MacroDelta>(2, _omitFieldNames ? '' : 'macroDelta',
-        subBuilder: MacroDelta.create)
+        subBuilder: MacroDelta.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -194,12 +200,14 @@ class Option extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Option() / Option.new instead')
   static Option create() => Option._();
+  static $pb.GeneratedMessage $_createMessage() => Option._();
   @$core.override
-  Option createEmptyInstance() => create();
+  Option createEmptyInstance() => Option._();
   @$core.pragma('dart2js:noInline')
-  static Option getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Option>(create);
+  static Option getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Option>(Option.$_createMessage);
   static Option? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -231,7 +239,7 @@ class MacroDelta extends $pb.GeneratedMessage {
     $core.int? fat,
     $core.int? fiber,
   }) {
-    final result = create();
+    final result = MacroDelta._();
     if (calorie != null) result.calorie = calorie;
     if (carb != null) result.carb = carb;
     if (protein != null) result.protein = protein;
@@ -244,15 +252,15 @@ class MacroDelta extends $pb.GeneratedMessage {
 
   factory MacroDelta.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MacroDelta()..mergeFromBuffer(data, registry);
   factory MacroDelta.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MacroDelta()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'MacroDelta',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: MacroDelta.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'calorie')
     ..aI(2, _omitFieldNames ? '' : 'carb')
     ..aI(3, _omitFieldNames ? '' : 'protein')
@@ -270,12 +278,14 @@ class MacroDelta extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MacroDelta() / MacroDelta.new instead')
   static MacroDelta create() => MacroDelta._();
+  static $pb.GeneratedMessage $_createMessage() => MacroDelta._();
   @$core.override
-  MacroDelta createEmptyInstance() => create();
+  MacroDelta createEmptyInstance() => MacroDelta._();
   @$core.pragma('dart2js:noInline')
   static MacroDelta getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MacroDelta>(create);
+      $pb.GeneratedMessage.$_defaultFor<MacroDelta>(MacroDelta.$_createMessage);
   static MacroDelta? _defaultInstance;
 
   @$pb.TagNumber(1)

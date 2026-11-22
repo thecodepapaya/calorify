@@ -23,7 +23,7 @@ import 'package:calorify/shared_widgets/easter_egg/cat_easter_egg_test_screen.da
 import 'package:calorify/shared_widgets/easter_egg/cat_overlay.dart';
 import 'package:calorify/shared_widgets/easter_egg/cat_trigger.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:widgets/widgets.dart';
 import 'package:models/models.dart';

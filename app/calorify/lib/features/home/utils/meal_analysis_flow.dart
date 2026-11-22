@@ -5,7 +5,7 @@ import 'package:calorify/core/network/network_request_cancellation.dart';
 import 'package:calorify/features/home/widgets/bottom_sheet/meal_analysis_sheet.dart';
 import 'package:calorify/features/home/widgets/bottom_sheet/meal_analysis_v3_loading_sheet.dart';
 import 'package:calorify/features/home/widgets/bottom_sheet/meal_clarification_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
 import 'package:i18n/i18n.dart';
 import 'package:models/models.dart';

@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 import 'package:calorify/core/services/meal_reminder_settings_store.dart';
 import 'package:i18n/i18n.dart';
@@ -70,6 +71,7 @@ class NotificationService {
   bool _isFirebaseMessagingInitialized = false;
   Future<void>? _firebaseMessagingInitialization;
   String? _fcmToken;
+  StreamSubscription<String>? _fcmTokenSubscription;
 
   // Notification channels
   static const String remindersChannel = 'reminders';
@@ -106,7 +108,7 @@ class NotificationService {
     );
 
     await _localNotifications.initialize(
-      settings,
+      settings: settings,
       onDidReceiveNotificationResponse: _onNotificationTapped,
     );
 
@@ -165,7 +167,7 @@ class NotificationService {
     // from requestPermissions after an explicit UI action.
     final settings = await _firebaseMessaging.getNotificationSettings();
     if (_isAuthorized(settings.authorizationStatus)) {
-      _fcmToken = await _firebaseMessaging.getToken();
+      await _registerForFcmToken();
     }
   }
 
@@ -210,9 +212,18 @@ class NotificationService {
     }
 
     if (granted) {
-      _fcmToken = await _firebaseMessaging.getToken();
+      await _registerForFcmToken();
     }
     return granted;
+  }
+
+  /// Registers with FCM; the token (and later refreshes) arrive on
+  /// [FirebaseMessaging.onRegistered].
+  Future<void> _registerForFcmToken() async {
+    _fcmTokenSubscription ??= _firebaseMessaging.onRegistered.listen(
+      (token) => _fcmToken = token,
+    );
+    await _firebaseMessaging.register();
   }
 
   bool _isAuthorized(AuthorizationStatus status) {
@@ -249,10 +260,10 @@ class NotificationService {
     );
 
     await _localNotifications.show(
-      DateTime.now().millisecondsSinceEpoch.remainder(100000),
-      title,
-      body,
-      details,
+      id: DateTime.now().millisecondsSinceEpoch.remainder(100000),
+      title: title,
+      body: body,
+      notificationDetails: details,
       payload: payload,
     );
   }
@@ -283,11 +294,11 @@ class NotificationService {
     );
 
     await _localNotifications.zonedSchedule(
-      id,
-      title,
-      body,
-      tz.TZDateTime.from(scheduledTime, tz.local),
-      details,
+      id: id,
+      title: title,
+      body: body,
+      scheduledDate: tz.TZDateTime.from(scheduledTime, tz.local),
+      notificationDetails: details,
       payload: payload,
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       matchDateTimeComponents: DateTimeComponents.time,
@@ -296,7 +307,7 @@ class NotificationService {
 
   /// Cancel a scheduled notification
   Future<void> cancelNotification(int id) async {
-    await _localNotifications.cancel(id);
+    await _localNotifications.cancel(id: id);
   }
 
   /// Cancel all notifications
@@ -432,10 +443,10 @@ class NotificationService {
     );
 
     await _localNotifications.show(
-      DateTime.now().millisecondsSinceEpoch.remainder(100000) + 100,
-      title,
-      body,
-      details,
+      id: DateTime.now().millisecondsSinceEpoch.remainder(100000) + 100,
+      title: title,
+      body: body,
+      notificationDetails: details,
       payload: payload,
     );
   }

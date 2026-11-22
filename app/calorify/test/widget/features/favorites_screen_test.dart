@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:calorify/core/db/database_interface.dart';
 import 'package:calorify/core/services/database_service.dart';
 import 'package:calorify/features/favorites/favorites_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:i18n/i18n.dart';
 import 'package:mocktail/mocktail.dart';

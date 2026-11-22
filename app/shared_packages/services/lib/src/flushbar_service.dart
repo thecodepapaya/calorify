@@ -1,5 +1,5 @@
 import 'package:flashy_flushbar/flashy_flushbar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Central configuration for all flushbar styles and behavior in the app.
 /// Adjust these values to change how flushbars look and behave globally.

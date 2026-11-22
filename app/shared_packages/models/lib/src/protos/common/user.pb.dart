@@ -8,13 +8,14 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
+import 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart'
+    as $0;
 
-import '../../google/protobuf/timestamp.pb.dart' as $0;
 import 'meal.pb.dart' as $1;
 import 'user.pbenum.dart';
 
@@ -27,7 +28,7 @@ class Height extends $pb.GeneratedMessage {
     $core.double? value,
     HeightUnit? unit,
   }) {
-    final result = create();
+    final result = Height._();
     if (value != null) result.value = value;
     if (unit != null) result.unit = unit;
     return result;
@@ -37,15 +38,15 @@ class Height extends $pb.GeneratedMessage {
 
   factory Height.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Height()..mergeFromBuffer(data, registry);
   factory Height.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Height()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Height',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Height.$_createMessage)
     ..aD(1, _omitFieldNames ? '' : 'value')
     ..aE<HeightUnit>(2, _omitFieldNames ? '' : 'unit',
         enumValues: HeightUnit.values)
@@ -61,12 +62,14 @@ class Height extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Height() / Height.new instead')
   static Height create() => Height._();
+  static $pb.GeneratedMessage $_createMessage() => Height._();
   @$core.override
-  Height createEmptyInstance() => create();
+  Height createEmptyInstance() => Height._();
   @$core.pragma('dart2js:noInline')
-  static Height getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Height>(create);
+  static Height getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Height>(Height.$_createMessage);
   static Height? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -93,7 +96,7 @@ class Weight extends $pb.GeneratedMessage {
     $core.double? value,
     WeightUnit? unit,
   }) {
-    final result = create();
+    final result = Weight._();
     if (value != null) result.value = value;
     if (unit != null) result.unit = unit;
     return result;
@@ -103,15 +106,15 @@ class Weight extends $pb.GeneratedMessage {
 
   factory Weight.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Weight()..mergeFromBuffer(data, registry);
   factory Weight.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Weight()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Weight',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Weight.$_createMessage)
     ..aD(1, _omitFieldNames ? '' : 'value')
     ..aE<WeightUnit>(2, _omitFieldNames ? '' : 'unit',
         enumValues: WeightUnit.values)
@@ -127,12 +130,14 @@ class Weight extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Weight() / Weight.new instead')
   static Weight create() => Weight._();
+  static $pb.GeneratedMessage $_createMessage() => Weight._();
   @$core.override
-  Weight createEmptyInstance() => create();
+  Weight createEmptyInstance() => Weight._();
   @$core.pragma('dart2js:noInline')
-  static Weight getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Weight>(create);
+  static Weight getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Weight>(Weight.$_createMessage);
   static Weight? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -161,7 +166,7 @@ class User extends $pb.GeneratedMessage {
     $0.Timestamp? createdAt,
     $0.Timestamp? lastActiveAt,
   }) {
-    final result = create();
+    final result = User._();
     if (name != null) result.name = name;
     if (email != null) result.email = email;
     if (createdAt != null) result.createdAt = createdAt;
@@ -173,21 +178,21 @@ class User extends $pb.GeneratedMessage {
 
   factory User.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      User()..mergeFromBuffer(data, registry);
   factory User.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      User()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'User',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: User.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'email')
     ..aOM<$0.Timestamp>(3, _omitFieldNames ? '' : 'createdAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOM<$0.Timestamp>(4, _omitFieldNames ? '' : 'lastActiveAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -200,12 +205,14 @@ class User extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use User() / User.new instead')
   static User create() => User._();
+  static $pb.GeneratedMessage $_createMessage() => User._();
   @$core.override
-  User createEmptyInstance() => create();
+  User createEmptyInstance() => User._();
   @$core.pragma('dart2js:noInline')
-  static User getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<User>(create);
+  static User getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<User>(User.$_createMessage);
   static User? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -260,7 +267,7 @@ class HealthData extends $pb.GeneratedMessage {
     ActivityLevel? activityLevel,
     $1.Macros? dailyMacroGoal,
   }) {
-    final result = create();
+    final result = HealthData._();
     if (height != null) result.height = height;
     if (weight != null) result.weight = weight;
     if (targetWeight != null) result.targetWeight = targetWeight;
@@ -276,19 +283,21 @@ class HealthData extends $pb.GeneratedMessage {
 
   factory HealthData.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HealthData()..mergeFromBuffer(data, registry);
   factory HealthData.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HealthData()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HealthData',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
-    ..aOM<Height>(1, _omitFieldNames ? '' : 'height', subBuilder: Height.create)
-    ..aOM<Weight>(2, _omitFieldNames ? '' : 'weight', subBuilder: Weight.create)
+      createEmptyInstance: HealthData.$_createMessage)
+    ..aOM<Height>(1, _omitFieldNames ? '' : 'height',
+        subBuilder: Height.$_createMessage)
+    ..aOM<Weight>(2, _omitFieldNames ? '' : 'weight',
+        subBuilder: Weight.$_createMessage)
     ..aOM<Weight>(3, _omitFieldNames ? '' : 'targetWeight',
-        subBuilder: Weight.create)
+        subBuilder: Weight.$_createMessage)
     ..aE<Gender>(4, _omitFieldNames ? '' : 'gender', enumValues: Gender.values)
     ..aOS(5, _omitFieldNames ? '' : 'dateOfBirth')
     ..aE<WeightGoal>(6, _omitFieldNames ? '' : 'weightGoal',
@@ -296,7 +305,7 @@ class HealthData extends $pb.GeneratedMessage {
     ..aE<ActivityLevel>(7, _omitFieldNames ? '' : 'activityLevel',
         enumValues: ActivityLevel.values)
     ..aOM<$1.Macros>(8, _omitFieldNames ? '' : 'dailyMacroGoal',
-        subBuilder: $1.Macros.create)
+        subBuilder: $1.Macros.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -309,12 +318,14 @@ class HealthData extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HealthData() / HealthData.new instead')
   static HealthData create() => HealthData._();
+  static $pb.GeneratedMessage $_createMessage() => HealthData._();
   @$core.override
-  HealthData createEmptyInstance() => create();
+  HealthData createEmptyInstance() => HealthData._();
   @$core.pragma('dart2js:noInline')
   static HealthData getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HealthData>(create);
+      $pb.GeneratedMessage.$_defaultFor<HealthData>(HealthData.$_createMessage);
   static HealthData? _defaultInstance;
 
   @$pb.TagNumber(1)

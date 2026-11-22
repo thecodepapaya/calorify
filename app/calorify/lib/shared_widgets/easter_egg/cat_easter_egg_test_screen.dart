@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:calorify/shared_widgets/easter_egg/cat_assets.dart';
 import 'package:calorify/shared_widgets/easter_egg/cat_overlay.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 /// Debug screen to simulate all cat animations. Pick a cat and trigger

@@ -54,7 +54,7 @@ for project in "${PROJECTS[@]}"; do
         fi
 
         # Capture both stdout and stderr
-        OUTPUT=$(run_command_silent flutter pub run build_runner build --delete-conflicting-outputs)
+        OUTPUT=$(run_command_silent dart run build_runner build)
         EXIT_CODE=$?
 
         if [ $EXIT_CODE -eq 0 ]; then

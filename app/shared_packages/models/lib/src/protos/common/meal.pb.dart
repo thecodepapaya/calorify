@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -27,7 +27,7 @@ class Measurement extends $pb.GeneratedMessage {
     $core.int? minValue,
     $core.int? maxValue,
   }) {
-    final result = create();
+    final result = Measurement._();
     if (value != null) result.value = value;
     if (minValue != null) result.minValue = minValue;
     if (maxValue != null) result.maxValue = maxValue;
@@ -38,15 +38,15 @@ class Measurement extends $pb.GeneratedMessage {
 
   factory Measurement.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Measurement()..mergeFromBuffer(data, registry);
   factory Measurement.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Measurement()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Measurement',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Measurement.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'value')
     ..aI(2, _omitFieldNames ? '' : 'minValue')
     ..aI(3, _omitFieldNames ? '' : 'maxValue')
@@ -63,12 +63,15 @@ class Measurement extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Measurement() / Measurement.new instead')
   static Measurement create() => Measurement._();
+  static $pb.GeneratedMessage $_createMessage() => Measurement._();
   @$core.override
-  Measurement createEmptyInstance() => create();
+  Measurement createEmptyInstance() => Measurement._();
   @$core.pragma('dart2js:noInline')
-  static Measurement getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<Measurement>(create);
+  static Measurement getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Measurement>(
+          Measurement.$_createMessage);
   static Measurement? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -107,7 +110,7 @@ class Portion extends $pb.GeneratedMessage {
     $core.double? maxValue,
     $core.String? origin,
   }) {
-    final result = create();
+    final result = Portion._();
     if (kind != null) result.kind = kind;
     if (value != null) result.value = value;
     if (minValue != null) result.minValue = minValue;
@@ -120,15 +123,15 @@ class Portion extends $pb.GeneratedMessage {
 
   factory Portion.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Portion()..mergeFromBuffer(data, registry);
   factory Portion.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Portion()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Portion',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Portion.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'kind')
     ..aD(2, _omitFieldNames ? '' : 'value')
     ..aD(3, _omitFieldNames ? '' : 'minValue')
@@ -146,12 +149,14 @@ class Portion extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Portion() / Portion.new instead')
   static Portion create() => Portion._();
+  static $pb.GeneratedMessage $_createMessage() => Portion._();
   @$core.override
-  Portion createEmptyInstance() => create();
+  Portion createEmptyInstance() => Portion._();
   @$core.pragma('dart2js:noInline')
-  static Portion getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Portion>(create);
+  static Portion getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Portion>(Portion.$_createMessage);
   static Portion? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -208,7 +213,7 @@ class Macros extends $pb.GeneratedMessage {
     Measurement? fat,
     Measurement? fiber,
   }) {
-    final result = create();
+    final result = Macros._();
     if (calorie != null) result.calorie = calorie;
     if (carb != null) result.carb = carb;
     if (protein != null) result.protein = protein;
@@ -221,25 +226,25 @@ class Macros extends $pb.GeneratedMessage {
 
   factory Macros.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Macros()..mergeFromBuffer(data, registry);
   factory Macros.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Macros()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Macros',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Macros.$_createMessage)
     ..aOM<Measurement>(1, _omitFieldNames ? '' : 'calorie',
-        subBuilder: Measurement.create)
+        subBuilder: Measurement.$_createMessage)
     ..aOM<Measurement>(2, _omitFieldNames ? '' : 'carb',
-        subBuilder: Measurement.create)
+        subBuilder: Measurement.$_createMessage)
     ..aOM<Measurement>(3, _omitFieldNames ? '' : 'protein',
-        subBuilder: Measurement.create)
+        subBuilder: Measurement.$_createMessage)
     ..aOM<Measurement>(4, _omitFieldNames ? '' : 'fat',
-        subBuilder: Measurement.create)
+        subBuilder: Measurement.$_createMessage)
     ..aOM<Measurement>(5, _omitFieldNames ? '' : 'fiber',
-        subBuilder: Measurement.create)
+        subBuilder: Measurement.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -252,12 +257,14 @@ class Macros extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Macros() / Macros.new instead')
   static Macros create() => Macros._();
+  static $pb.GeneratedMessage $_createMessage() => Macros._();
   @$core.override
-  Macros createEmptyInstance() => create();
+  Macros createEmptyInstance() => Macros._();
   @$core.pragma('dart2js:noInline')
-  static Macros getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Macros>(create);
+  static Macros getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Macros>(Macros.$_createMessage);
   static Macros? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -321,7 +328,7 @@ class MealHealth extends $pb.GeneratedMessage {
     HealthScore? healthScore,
     $core.String? healthScoreReason,
   }) {
-    final result = create();
+    final result = MealHealth._();
     if (healthScore != null) result.healthScore = healthScore;
     if (healthScoreReason != null) result.healthScoreReason = healthScoreReason;
     return result;
@@ -331,15 +338,15 @@ class MealHealth extends $pb.GeneratedMessage {
 
   factory MealHealth.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MealHealth()..mergeFromBuffer(data, registry);
   factory MealHealth.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MealHealth()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'MealHealth',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: MealHealth.$_createMessage)
     ..aE<HealthScore>(1, _omitFieldNames ? '' : 'healthScore',
         enumValues: HealthScore.values)
     ..aOS(2, _omitFieldNames ? '' : 'healthScoreReason')
@@ -355,12 +362,14 @@ class MealHealth extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MealHealth() / MealHealth.new instead')
   static MealHealth create() => MealHealth._();
+  static $pb.GeneratedMessage $_createMessage() => MealHealth._();
   @$core.override
-  MealHealth createEmptyInstance() => create();
+  MealHealth createEmptyInstance() => MealHealth._();
   @$core.pragma('dart2js:noInline')
   static MealHealth getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MealHealth>(create);
+      $pb.GeneratedMessage.$_defaultFor<MealHealth>(MealHealth.$_createMessage);
   static MealHealth? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -390,7 +399,7 @@ class MealMetadata extends $pb.GeneratedMessage {
     $core.String? tip,
     $core.String? imageUrl,
   }) {
-    final result = create();
+    final result = MealMetadata._();
     if (imageBase64 != null) result.imageBase64 = imageBase64;
     if (mealDescription != null) result.mealDescription = mealDescription;
     if (timestamp != null) result.timestamp = timestamp;
@@ -403,15 +412,15 @@ class MealMetadata extends $pb.GeneratedMessage {
 
   factory MealMetadata.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MealMetadata()..mergeFromBuffer(data, registry);
   factory MealMetadata.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MealMetadata()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'MealMetadata',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: MealMetadata.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'imageBase64')
     ..aOS(2, _omitFieldNames ? '' : 'mealDescription')
     ..aOS(3, _omitFieldNames ? '' : 'timestamp')
@@ -430,12 +439,15 @@ class MealMetadata extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MealMetadata() / MealMetadata.new instead')
   static MealMetadata create() => MealMetadata._();
+  static $pb.GeneratedMessage $_createMessage() => MealMetadata._();
   @$core.override
-  MealMetadata createEmptyInstance() => create();
+  MealMetadata createEmptyInstance() => MealMetadata._();
   @$core.pragma('dart2js:noInline')
-  static MealMetadata getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MealMetadata>(create);
+  static MealMetadata getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<MealMetadata>(
+          MealMetadata.$_createMessage);
   static MealMetadata? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -493,7 +505,7 @@ class Meal extends $pb.GeneratedMessage {
     MealHealth? health,
     MealMetadata? metadata,
   }) {
-    final result = create();
+    final result = Meal._();
     if (name != null) result.name = name;
     if (quantity != null) result.quantity = quantity;
     if (type != null) result.type = type;
@@ -507,24 +519,25 @@ class Meal extends $pb.GeneratedMessage {
 
   factory Meal.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Meal()..mergeFromBuffer(data, registry);
   factory Meal.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Meal()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Meal',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
+      createEmptyInstance: Meal.$_createMessage)
     ..aOS(2, _omitFieldNames ? '' : 'name')
     ..aOS(3, _omitFieldNames ? '' : 'quantity')
     ..aE<MealType>(4, _omitFieldNames ? '' : 'type',
         enumValues: MealType.values)
-    ..aOM<Macros>(5, _omitFieldNames ? '' : 'macros', subBuilder: Macros.create)
+    ..aOM<Macros>(5, _omitFieldNames ? '' : 'macros',
+        subBuilder: Macros.$_createMessage)
     ..aOM<MealHealth>(6, _omitFieldNames ? '' : 'health',
-        subBuilder: MealHealth.create)
+        subBuilder: MealHealth.$_createMessage)
     ..aOM<MealMetadata>(7, _omitFieldNames ? '' : 'metadata',
-        subBuilder: MealMetadata.create)
+        subBuilder: MealMetadata.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -537,12 +550,14 @@ class Meal extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Meal() / Meal.new instead')
   static Meal create() => Meal._();
+  static $pb.GeneratedMessage $_createMessage() => Meal._();
   @$core.override
-  Meal createEmptyInstance() => create();
+  Meal createEmptyInstance() => Meal._();
   @$core.pragma('dart2js:noInline')
-  static Meal getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Meal>(create);
+  static Meal getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Meal>(Meal.$_createMessage);
   static Meal? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -611,7 +626,7 @@ class MealPackage extends $pb.GeneratedMessage {
     Meal? meal,
     $0.Clarifications? clarifications,
   }) {
-    final result = create();
+    final result = MealPackage._();
     if (meal != null) result.meal = meal;
     if (clarifications != null) result.clarifications = clarifications;
     return result;
@@ -621,18 +636,19 @@ class MealPackage extends $pb.GeneratedMessage {
 
   factory MealPackage.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MealPackage()..mergeFromBuffer(data, registry);
   factory MealPackage.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MealPackage()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'MealPackage',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'common'),
-      createEmptyInstance: create)
-    ..aOM<Meal>(1, _omitFieldNames ? '' : 'meal', subBuilder: Meal.create)
+      createEmptyInstance: MealPackage.$_createMessage)
+    ..aOM<Meal>(1, _omitFieldNames ? '' : 'meal',
+        subBuilder: Meal.$_createMessage)
     ..aOM<$0.Clarifications>(2, _omitFieldNames ? '' : 'clarifications',
-        subBuilder: $0.Clarifications.create)
+        subBuilder: $0.Clarifications.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -646,12 +662,15 @@ class MealPackage extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MealPackage() / MealPackage.new instead')
   static MealPackage create() => MealPackage._();
+  static $pb.GeneratedMessage $_createMessage() => MealPackage._();
   @$core.override
-  MealPackage createEmptyInstance() => create();
+  MealPackage createEmptyInstance() => MealPackage._();
   @$core.pragma('dart2js:noInline')
-  static MealPackage getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MealPackage>(create);
+  static MealPackage getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<MealPackage>(
+          MealPackage.$_createMessage);
   static MealPackage? _defaultInstance;
 
   @$pb.TagNumber(1)

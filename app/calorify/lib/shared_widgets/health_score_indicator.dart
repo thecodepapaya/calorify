@@ -1,7 +1,7 @@
 import 'package:calorify/core/constants/colors.dart';
 import 'package:models/models.dart';
 import 'package:i18n/i18n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 /// Extension on HealthScore to provide UI properties

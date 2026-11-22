@@ -9,7 +9,7 @@ import 'package:calorify/features/home/utils/helper_methods.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
 import 'package:health/health.dart';
 import 'package:i18n/i18n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:widgets/widgets.dart';
 

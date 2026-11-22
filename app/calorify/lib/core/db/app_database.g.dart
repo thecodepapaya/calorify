@@ -5897,8 +5897,14 @@ class $$MealInfoTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<$MealInfoTableTable, MealInfoTableData>(
+                            table,
+                          ),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $MealInfoTableTable,
+                            MealInfoTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),
@@ -6403,8 +6409,15 @@ class $$HealthDataTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<
+                            $HealthDataTableTable,
+                            HealthDataTableData
+                          >(table),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $HealthDataTableTable,
+                            HealthDataTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),
@@ -6760,8 +6773,15 @@ class $$UserPreferencesTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<
+                            $UserPreferencesTableTable,
+                            UserPreferencesTableData
+                          >(table),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $UserPreferencesTableTable,
+                            UserPreferencesTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),
@@ -7346,8 +7366,15 @@ class $$FavoriteMealTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<
+                            $FavoriteMealTableTable,
+                            FavoriteMealTableData
+                          >(table),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $FavoriteMealTableTable,
+                            FavoriteMealTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),
@@ -7646,8 +7673,15 @@ class $$HealthConnectSyncQueueTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<
+                            $HealthConnectSyncQueueTableTable,
+                            HealthConnectSyncQueueTableData
+                          >(table),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $HealthConnectSyncQueueTableTable,
+                            HealthConnectSyncQueueTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),
@@ -7840,8 +7874,15 @@ class $$LocalAiSummaryTableTableTableManager
                   p0
                       .map(
                         (e) => (
-                          e.readTable(table),
-                          BaseReferences(db, table, e),
+                          e.readTable<
+                            $LocalAiSummaryTableTable,
+                            LocalAiSummaryTableData
+                          >(table),
+                          BaseReferences<
+                            _$AppDatabase,
+                            $LocalAiSummaryTableTable,
+                            LocalAiSummaryTableData
+                          >(db, table, e),
                         ),
                       )
                       .toList(),

@@ -2,7 +2,7 @@ import 'package:calorify/core/db/app_database.dart';
 import 'package:calorify/core/services/database_service.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
 import 'package:drift/drift.dart' show OrderingMode, OrderingTerm;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 import 'package:specs/specs.dart';
 

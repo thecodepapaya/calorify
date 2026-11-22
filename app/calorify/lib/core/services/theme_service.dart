@@ -1,5 +1,5 @@
 import 'package:calorify/core/db/database_interface.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ThemeService {
   const ThemeService({required DatabaseInterface database})

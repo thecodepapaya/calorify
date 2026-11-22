@@ -52,9 +52,8 @@ git clone <repository-url>
 cd calorify
 
 # Install dependencies
-cd app/calorify && flutter pub get
-cd ../watch && flutter pub get
-cd ../../backend && go mod download
+cd app && flutter pub get   # resolves the whole Flutter pub workspace
+cd ../backend && go mod download
 ```
 
 Follow the [Backend Setup Guide](backend/README.md) to start the databases, load the USDA data and run the server. Run either app from its directory using `flutter run`.

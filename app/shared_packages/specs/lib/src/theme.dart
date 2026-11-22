@@ -1,7 +1,7 @@
 import 'package:specs/src/light_colors.dart';
 import 'package:specs/src/dark_colors.dart';
 import 'package:specs/src/styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppThemes {
   static final ThemeData lightTheme = _buildTheme(

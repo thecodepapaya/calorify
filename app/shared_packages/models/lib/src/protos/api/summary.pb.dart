@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -29,7 +29,7 @@ class AiMealSummaryResponse extends $pb.GeneratedMessage {
     $core.int? macroBalanceScore,
     AiMealSummaryTrend? trend,
   }) {
-    final result = create();
+    final result = AiMealSummaryResponse._();
     if (summary != null) result.summary = summary;
     if (generatedAt != null) result.generatedAt = generatedAt;
     if (mealCount != null) result.mealCount = mealCount;
@@ -43,15 +43,15 @@ class AiMealSummaryResponse extends $pb.GeneratedMessage {
 
   factory AiMealSummaryResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AiMealSummaryResponse()..mergeFromBuffer(data, registry);
   factory AiMealSummaryResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AiMealSummaryResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AiMealSummaryResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'calorify'),
-      createEmptyInstance: create)
+      createEmptyInstance: AiMealSummaryResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'summary')
     ..aOS(2, _omitFieldNames ? '' : 'generatedAt')
     ..aI(3, _omitFieldNames ? '' : 'mealCount')
@@ -73,12 +73,16 @@ class AiMealSummaryResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AiMealSummaryResponse() / AiMealSummaryResponse.new instead')
   static AiMealSummaryResponse create() => AiMealSummaryResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AiMealSummaryResponse._();
   @$core.override
-  AiMealSummaryResponse createEmptyInstance() => create();
+  AiMealSummaryResponse createEmptyInstance() => AiMealSummaryResponse._();
   @$core.pragma('dart2js:noInline')
   static AiMealSummaryResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AiMealSummaryResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AiMealSummaryResponse>(
+          AiMealSummaryResponse.$_createMessage);
   static AiMealSummaryResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

@@ -343,7 +343,7 @@ class SyncService {
         final favorites =
             rawFavorites
                 .map(
-                  (value) => FavoriteMeal.create()
+                  (value) => FavoriteMeal()
                     ..mergeFromProto3Json(
                       Map<String, dynamic>.from(value as Map),
                     ),
@@ -377,7 +377,7 @@ class SyncService {
       }
       return meals
           .map(
-            (value) => LoggedMeal.create()
+            (value) => LoggedMeal()
               ..mergeFromProto3Json(
                 Map<String, dynamic>.from(value as Map),
               ),

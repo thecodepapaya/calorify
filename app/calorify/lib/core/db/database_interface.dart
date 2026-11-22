@@ -1,5 +1,5 @@
 import 'package:models/models.dart';
-import 'package:flutter/material.dart' show ThemeMode;
+import 'package:material_ui/material_ui.dart' show ThemeMode;
 import 'package:calorify/core/ai_summary/ai_summary_models.dart';
 
 enum DataSourceType { real, mock }

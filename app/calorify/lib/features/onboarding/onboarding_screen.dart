@@ -2,7 +2,7 @@ import 'package:auto_route/auto_route.dart';
 import 'package:calorify/core/router/app_router.dart';
 import 'package:calorify/core/providers/app_dependencies.dart';
 import 'package:calorify/shared_widgets/onboarding_progress_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:widgets/widgets.dart';
 import 'package:calorify/features/onboarding/activity_level_screen.dart';

@@ -4,7 +4,7 @@ import 'package:calorify/core/router/route_names.dart';
 import 'package:calorify/core/services/database_service.dart';
 import 'package:i18n/i18n.dart';
 import 'package:calorify/shared_widgets/base_bottom_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:widgets/widgets.dart';
 

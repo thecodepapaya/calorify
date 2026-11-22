@@ -1,5 +1,5 @@
 import 'package:specs/src/color_scheme_interface.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Light theme color constants implementing the common interface
 class LightColors implements ColorSchemeInterface {

@@ -8,13 +8,12 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
-
-import '../../google/protobuf/any.pb.dart' as $0;
+import 'package:protobuf/well_known_types/google/protobuf/any.pb.dart' as $0;
 
 export 'package:protobuf/protobuf.dart' show GeneratedMessageGenericExtensions;
 
@@ -23,7 +22,7 @@ class GenericError extends $pb.GeneratedMessage {
     $core.String? message,
     $0.Any? details,
   }) {
-    final result = create();
+    final result = GenericError._();
     if (message != null) result.message = message;
     if (details != null) result.details = details;
     return result;
@@ -33,18 +32,18 @@ class GenericError extends $pb.GeneratedMessage {
 
   factory GenericError.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      GenericError()..mergeFromBuffer(data, registry);
   factory GenericError.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      GenericError()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'GenericError',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: GenericError.$_createMessage)
     ..aOS(2, _omitFieldNames ? '' : 'message')
     ..aOM<$0.Any>(3, _omitFieldNames ? '' : 'details',
-        subBuilder: $0.Any.create)
+        subBuilder: $0.Any.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -58,12 +57,15 @@ class GenericError extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use GenericError() / GenericError.new instead')
   static GenericError create() => GenericError._();
+  static $pb.GeneratedMessage $_createMessage() => GenericError._();
   @$core.override
-  GenericError createEmptyInstance() => create();
+  GenericError createEmptyInstance() => GenericError._();
   @$core.pragma('dart2js:noInline')
-  static GenericError getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<GenericError>(create);
+  static GenericError getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<GenericError>(
+          GenericError.$_createMessage);
   static GenericError? _defaultInstance;
 
   @$pb.TagNumber(2)
@@ -88,21 +90,21 @@ class GenericError extends $pb.GeneratedMessage {
 }
 
 class Empty extends $pb.GeneratedMessage {
-  factory Empty() => create();
+  factory Empty() => Empty._();
 
   Empty._();
 
   factory Empty.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Empty()..mergeFromBuffer(data, registry);
   factory Empty.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Empty()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Empty',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: Empty.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -115,12 +117,14 @@ class Empty extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Empty() / Empty.new instead')
   static Empty create() => Empty._();
+  static $pb.GeneratedMessage $_createMessage() => Empty._();
   @$core.override
-  Empty createEmptyInstance() => create();
+  Empty createEmptyInstance() => Empty._();
   @$core.pragma('dart2js:noInline')
-  static Empty getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Empty>(create);
+  static Empty getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Empty>(Empty.$_createMessage);
   static Empty? _defaultInstance;
 }
 

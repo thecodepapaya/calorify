@@ -1,5 +1,5 @@
 import 'package:calorify/shared_widgets/scale_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:models/models.dart';
 import 'package:utils/utils.dart';
 

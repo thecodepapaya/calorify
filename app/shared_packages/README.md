@@ -10,7 +10,10 @@ Reusable code shared by the phone and Wear OS applications:
 - `utils` — dates, strings, image configuration, and common utilities.
 - `widgets` — presentation components suitable for both applications.
 
-Packages are referenced with local paths from each app's `pubspec.yaml`.
+All apps and shared packages are members of the pub workspace rooted at
+[`app/pubspec.yaml`](../pubspec.yaml). Apps reference shared packages with
+`path:` dependencies, and one `flutter pub get` in `app/` resolves every member
+into the single `app/pubspec.lock`.
 
 Regenerate protobuf models after changing `protos/`:
 

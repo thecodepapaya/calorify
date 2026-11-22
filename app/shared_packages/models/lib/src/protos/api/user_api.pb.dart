@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -20,21 +20,21 @@ import '../server/notifications.pb.dart' as $1;
 export 'package:protobuf/protobuf.dart' show GeneratedMessageGenericExtensions;
 
 class UserDetailsRequest extends $pb.GeneratedMessage {
-  factory UserDetailsRequest() => create();
+  factory UserDetailsRequest() => UserDetailsRequest._();
 
   UserDetailsRequest._();
 
   factory UserDetailsRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UserDetailsRequest()..mergeFromBuffer(data, registry);
   factory UserDetailsRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UserDetailsRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UserDetailsRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: UserDetailsRequest.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -48,12 +48,15 @@ class UserDetailsRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UserDetailsRequest() / UserDetailsRequest.new instead')
   static UserDetailsRequest create() => UserDetailsRequest._();
+  static $pb.GeneratedMessage $_createMessage() => UserDetailsRequest._();
   @$core.override
-  UserDetailsRequest createEmptyInstance() => create();
+  UserDetailsRequest createEmptyInstance() => UserDetailsRequest._();
   @$core.pragma('dart2js:noInline')
   static UserDetailsRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UserDetailsRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<UserDetailsRequest>(
+          UserDetailsRequest.$_createMessage);
   static UserDetailsRequest? _defaultInstance;
 }
 
@@ -61,7 +64,7 @@ class UpdateUserRequest extends $pb.GeneratedMessage {
   factory UpdateUserRequest({
     $0.User? user,
   }) {
-    final result = create();
+    final result = UpdateUserRequest._();
     if (user != null) result.user = user;
     return result;
   }
@@ -70,16 +73,17 @@ class UpdateUserRequest extends $pb.GeneratedMessage {
 
   factory UpdateUserRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UpdateUserRequest()..mergeFromBuffer(data, registry);
   factory UpdateUserRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UpdateUserRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UpdateUserRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
-    ..aOM<$0.User>(1, _omitFieldNames ? '' : 'user', subBuilder: $0.User.create)
+      createEmptyInstance: UpdateUserRequest.$_createMessage)
+    ..aOM<$0.User>(1, _omitFieldNames ? '' : 'user',
+        subBuilder: $0.User.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -93,12 +97,15 @@ class UpdateUserRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UpdateUserRequest() / UpdateUserRequest.new instead')
   static UpdateUserRequest create() => UpdateUserRequest._();
+  static $pb.GeneratedMessage $_createMessage() => UpdateUserRequest._();
   @$core.override
-  UpdateUserRequest createEmptyInstance() => create();
+  UpdateUserRequest createEmptyInstance() => UpdateUserRequest._();
   @$core.pragma('dart2js:noInline')
-  static UpdateUserRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UpdateUserRequest>(create);
+  static UpdateUserRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UpdateUserRequest>(
+          UpdateUserRequest.$_createMessage);
   static UpdateUserRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -117,7 +124,7 @@ class UserDetailsResponse extends $pb.GeneratedMessage {
   factory UserDetailsResponse({
     $0.User? user,
   }) {
-    final result = create();
+    final result = UserDetailsResponse._();
     if (user != null) result.user = user;
     return result;
   }
@@ -126,16 +133,17 @@ class UserDetailsResponse extends $pb.GeneratedMessage {
 
   factory UserDetailsResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UserDetailsResponse()..mergeFromBuffer(data, registry);
   factory UserDetailsResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UserDetailsResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UserDetailsResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
-    ..aOM<$0.User>(1, _omitFieldNames ? '' : 'user', subBuilder: $0.User.create)
+      createEmptyInstance: UserDetailsResponse.$_createMessage)
+    ..aOM<$0.User>(1, _omitFieldNames ? '' : 'user',
+        subBuilder: $0.User.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -149,12 +157,16 @@ class UserDetailsResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use UserDetailsResponse() / UserDetailsResponse.new instead')
   static UserDetailsResponse create() => UserDetailsResponse._();
+  static $pb.GeneratedMessage $_createMessage() => UserDetailsResponse._();
   @$core.override
-  UserDetailsResponse createEmptyInstance() => create();
+  UserDetailsResponse createEmptyInstance() => UserDetailsResponse._();
   @$core.pragma('dart2js:noInline')
   static UserDetailsResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UserDetailsResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<UserDetailsResponse>(
+          UserDetailsResponse.$_createMessage);
   static UserDetailsResponse? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -173,7 +185,7 @@ class UpdateFcmTokenRequest extends $pb.GeneratedMessage {
   factory UpdateFcmTokenRequest({
     $1.Fcm? fcm,
   }) {
-    final result = create();
+    final result = UpdateFcmTokenRequest._();
     if (fcm != null) result.fcm = fcm;
     return result;
   }
@@ -182,16 +194,17 @@ class UpdateFcmTokenRequest extends $pb.GeneratedMessage {
 
   factory UpdateFcmTokenRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UpdateFcmTokenRequest()..mergeFromBuffer(data, registry);
   factory UpdateFcmTokenRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UpdateFcmTokenRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UpdateFcmTokenRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
-    ..aOM<$1.Fcm>(1, _omitFieldNames ? '' : 'fcm', subBuilder: $1.Fcm.create)
+      createEmptyInstance: UpdateFcmTokenRequest.$_createMessage)
+    ..aOM<$1.Fcm>(1, _omitFieldNames ? '' : 'fcm',
+        subBuilder: $1.Fcm.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -206,12 +219,16 @@ class UpdateFcmTokenRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use UpdateFcmTokenRequest() / UpdateFcmTokenRequest.new instead')
   static UpdateFcmTokenRequest create() => UpdateFcmTokenRequest._();
+  static $pb.GeneratedMessage $_createMessage() => UpdateFcmTokenRequest._();
   @$core.override
-  UpdateFcmTokenRequest createEmptyInstance() => create();
+  UpdateFcmTokenRequest createEmptyInstance() => UpdateFcmTokenRequest._();
   @$core.pragma('dart2js:noInline')
   static UpdateFcmTokenRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UpdateFcmTokenRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<UpdateFcmTokenRequest>(
+          UpdateFcmTokenRequest.$_createMessage);
   static UpdateFcmTokenRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -230,7 +247,7 @@ class HealthDataRequest extends $pb.GeneratedMessage {
   factory HealthDataRequest({
     $0.HealthData? healthData,
   }) {
-    final result = create();
+    final result = HealthDataRequest._();
     if (healthData != null) result.healthData = healthData;
     return result;
   }
@@ -239,17 +256,17 @@ class HealthDataRequest extends $pb.GeneratedMessage {
 
   factory HealthDataRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HealthDataRequest()..mergeFromBuffer(data, registry);
   factory HealthDataRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HealthDataRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HealthDataRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: HealthDataRequest.$_createMessage)
     ..aOM<$0.HealthData>(1, _omitFieldNames ? '' : 'healthData',
-        subBuilder: $0.HealthData.create)
+        subBuilder: $0.HealthData.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -263,12 +280,15 @@ class HealthDataRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HealthDataRequest() / HealthDataRequest.new instead')
   static HealthDataRequest create() => HealthDataRequest._();
+  static $pb.GeneratedMessage $_createMessage() => HealthDataRequest._();
   @$core.override
-  HealthDataRequest createEmptyInstance() => create();
+  HealthDataRequest createEmptyInstance() => HealthDataRequest._();
   @$core.pragma('dart2js:noInline')
-  static HealthDataRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HealthDataRequest>(create);
+  static HealthDataRequest getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HealthDataRequest>(
+          HealthDataRequest.$_createMessage);
   static HealthDataRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -287,7 +307,7 @@ class HealthDataResponse extends $pb.GeneratedMessage {
   factory HealthDataResponse({
     $0.HealthData? healthData,
   }) {
-    final result = create();
+    final result = HealthDataResponse._();
     if (healthData != null) result.healthData = healthData;
     return result;
   }
@@ -296,17 +316,17 @@ class HealthDataResponse extends $pb.GeneratedMessage {
 
   factory HealthDataResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HealthDataResponse()..mergeFromBuffer(data, registry);
   factory HealthDataResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HealthDataResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HealthDataResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: HealthDataResponse.$_createMessage)
     ..aOM<$0.HealthData>(1, _omitFieldNames ? '' : 'healthData',
-        subBuilder: $0.HealthData.create)
+        subBuilder: $0.HealthData.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -320,12 +340,15 @@ class HealthDataResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HealthDataResponse() / HealthDataResponse.new instead')
   static HealthDataResponse create() => HealthDataResponse._();
+  static $pb.GeneratedMessage $_createMessage() => HealthDataResponse._();
   @$core.override
-  HealthDataResponse createEmptyInstance() => create();
+  HealthDataResponse createEmptyInstance() => HealthDataResponse._();
   @$core.pragma('dart2js:noInline')
   static HealthDataResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HealthDataResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<HealthDataResponse>(
+          HealthDataResponse.$_createMessage);
   static HealthDataResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

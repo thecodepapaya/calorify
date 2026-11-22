@@ -1,5 +1,5 @@
 import 'package:calorify/shared_widgets/app_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:specs/specs.dart';
 
 /// Shared header widget for reinforcement screens

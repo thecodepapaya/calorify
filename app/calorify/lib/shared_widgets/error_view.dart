@@ -2,7 +2,7 @@ import 'dart:developer';
 
 import 'package:calorify/core/errors/app_error.dart';
 import 'package:i18n/i18n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 /// Renders an inline error state for a failed async flow.

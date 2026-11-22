@@ -1,6 +1,6 @@
 import 'package:calorify/core/providers/app_dependencies.dart';
 import 'package:calorify/core/services/theme_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
 part 'theme_provider.g.dart';

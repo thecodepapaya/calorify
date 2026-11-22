@@ -1,5 +1,5 @@
 import 'package:calorify/core/constants/colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n/i18n.dart';
 
 /// Shared macro legend widget for displaying macro nutrient labels

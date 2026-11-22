@@ -2,7 +2,7 @@ import 'package:calorify/core/config/env_config.dart';
 import 'package:calorify/features/home/widgets/home_screen_menu.dart';
 import 'package:i18n/i18n.dart';
 import 'package:widgets/widgets.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppBarTitle extends StatelessWidget {
   const AppBarTitle({super.key});

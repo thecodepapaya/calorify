@@ -4,7 +4,7 @@ import 'package:calorify/core/providers/home_providers.dart';
 import 'package:calorify/features/home/widgets/home_skeletons.dart';
 import 'package:calorify/shared_widgets/app_card.dart';
 import 'package:calorify/shared_widgets/error_view.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:i18n/i18n.dart';
 import 'package:widgets/widgets.dart';

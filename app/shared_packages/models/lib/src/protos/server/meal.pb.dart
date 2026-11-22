@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -36,7 +36,7 @@ class EnrichedIngredient extends $pb.GeneratedMessage {
     $core.int? componentId,
     $core.int? ingredientId,
   }) {
-    final result = create();
+    final result = EnrichedIngredient._();
     if (name != null) result.name = name;
     if (fdcId != null) result.fdcId = fdcId;
     if (description != null) result.description = description;
@@ -55,26 +55,26 @@ class EnrichedIngredient extends $pb.GeneratedMessage {
 
   factory EnrichedIngredient.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EnrichedIngredient()..mergeFromBuffer(data, registry);
   factory EnrichedIngredient.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EnrichedIngredient()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EnrichedIngredient',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: EnrichedIngredient.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aInt64(2, _omitFieldNames ? '' : 'fdcId')
     ..aOS(3, _omitFieldNames ? '' : 'description')
     ..aD(4, _omitFieldNames ? '' : 'similarity', fieldType: $pb.PbFieldType.OF)
     ..aOM<$0.Measurement>(5, _omitFieldNames ? '' : 'grams',
-        subBuilder: $0.Measurement.create)
+        subBuilder: $0.Measurement.$_createMessage)
     ..aOM<$0.Macros>(6, _omitFieldNames ? '' : 'macros',
-        subBuilder: $0.Macros.create)
+        subBuilder: $0.Macros.$_createMessage)
     ..aOS(7, _omitFieldNames ? '' : 'canonicalName')
     ..aOM<$0.Portion>(8, _omitFieldNames ? '' : 'portion',
-        subBuilder: $0.Portion.create)
+        subBuilder: $0.Portion.$_createMessage)
     ..aE<IngredientType>(9, _omitFieldNames ? '' : 'ingredientType',
         enumValues: IngredientType.values)
     ..aI(10, _omitFieldNames ? '' : 'componentId')
@@ -92,12 +92,15 @@ class EnrichedIngredient extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EnrichedIngredient() / EnrichedIngredient.new instead')
   static EnrichedIngredient create() => EnrichedIngredient._();
+  static $pb.GeneratedMessage $_createMessage() => EnrichedIngredient._();
   @$core.override
-  EnrichedIngredient createEmptyInstance() => create();
+  EnrichedIngredient createEmptyInstance() => EnrichedIngredient._();
   @$core.pragma('dart2js:noInline')
   static EnrichedIngredient getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EnrichedIngredient>(create);
+      $pb.GeneratedMessage.$_defaultFor<EnrichedIngredient>(
+          EnrichedIngredient.$_createMessage);
   static EnrichedIngredient? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -214,7 +217,7 @@ class EnrichedComponent extends $pb.GeneratedMessage {
     $core.Iterable<EnrichedIngredient>? ingredients,
     $0.Macros? macros,
   }) {
-    final result = create();
+    final result = EnrichedComponent._();
     if (componentId != null) result.componentId = componentId;
     if (name != null) result.name = name;
     if (canonicalName != null) result.canonicalName = canonicalName;
@@ -227,22 +230,22 @@ class EnrichedComponent extends $pb.GeneratedMessage {
 
   factory EnrichedComponent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      EnrichedComponent()..mergeFromBuffer(data, registry);
   factory EnrichedComponent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      EnrichedComponent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'EnrichedComponent',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: EnrichedComponent.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'componentId')
     ..aOS(2, _omitFieldNames ? '' : 'name')
     ..aOS(3, _omitFieldNames ? '' : 'canonicalName')
     ..pPM<EnrichedIngredient>(4, _omitFieldNames ? '' : 'ingredients',
-        subBuilder: EnrichedIngredient.create)
+        subBuilder: EnrichedIngredient.$_createMessage)
     ..aOM<$0.Macros>(5, _omitFieldNames ? '' : 'macros',
-        subBuilder: $0.Macros.create)
+        subBuilder: $0.Macros.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -256,12 +259,15 @@ class EnrichedComponent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use EnrichedComponent() / EnrichedComponent.new instead')
   static EnrichedComponent create() => EnrichedComponent._();
+  static $pb.GeneratedMessage $_createMessage() => EnrichedComponent._();
   @$core.override
-  EnrichedComponent createEmptyInstance() => create();
+  EnrichedComponent createEmptyInstance() => EnrichedComponent._();
   @$core.pragma('dart2js:noInline')
-  static EnrichedComponent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<EnrichedComponent>(create);
+  static EnrichedComponent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<EnrichedComponent>(
+          EnrichedComponent.$_createMessage);
   static EnrichedComponent? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -311,7 +317,7 @@ class UsdaEnriched extends $pb.GeneratedMessage {
     $core.Iterable<EnrichedComponent>? components,
     $0.Macros? macros,
   }) {
-    final result = create();
+    final result = UsdaEnriched._();
     if (components != null) result.components.addAll(components);
     if (macros != null) result.macros = macros;
     return result;
@@ -321,19 +327,19 @@ class UsdaEnriched extends $pb.GeneratedMessage {
 
   factory UsdaEnriched.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      UsdaEnriched()..mergeFromBuffer(data, registry);
   factory UsdaEnriched.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      UsdaEnriched()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'UsdaEnriched',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: UsdaEnriched.$_createMessage)
     ..pPM<EnrichedComponent>(1, _omitFieldNames ? '' : 'components',
-        subBuilder: EnrichedComponent.create)
+        subBuilder: EnrichedComponent.$_createMessage)
     ..aOM<$0.Macros>(2, _omitFieldNames ? '' : 'macros',
-        subBuilder: $0.Macros.create)
+        subBuilder: $0.Macros.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -347,12 +353,15 @@ class UsdaEnriched extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use UsdaEnriched() / UsdaEnriched.new instead')
   static UsdaEnriched create() => UsdaEnriched._();
+  static $pb.GeneratedMessage $_createMessage() => UsdaEnriched._();
   @$core.override
-  UsdaEnriched createEmptyInstance() => create();
+  UsdaEnriched createEmptyInstance() => UsdaEnriched._();
   @$core.pragma('dart2js:noInline')
-  static UsdaEnriched getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<UsdaEnriched>(create);
+  static UsdaEnriched getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<UsdaEnriched>(
+          UsdaEnriched.$_createMessage);
   static UsdaEnriched? _defaultInstance;
 
   @$pb.TagNumber(1)

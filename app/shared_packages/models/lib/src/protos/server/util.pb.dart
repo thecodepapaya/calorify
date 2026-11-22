@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -20,7 +20,7 @@ class HealthResponse extends $pb.GeneratedMessage {
   factory HealthResponse({
     $core.String? status,
   }) {
-    final result = create();
+    final result = HealthResponse._();
     if (status != null) result.status = status;
     return result;
   }
@@ -29,15 +29,15 @@ class HealthResponse extends $pb.GeneratedMessage {
 
   factory HealthResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HealthResponse()..mergeFromBuffer(data, registry);
   factory HealthResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HealthResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HealthResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: HealthResponse.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'status')
     ..hasRequiredFields = false;
 
@@ -52,12 +52,15 @@ class HealthResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HealthResponse() / HealthResponse.new instead')
   static HealthResponse create() => HealthResponse._();
+  static $pb.GeneratedMessage $_createMessage() => HealthResponse._();
   @$core.override
-  HealthResponse createEmptyInstance() => create();
+  HealthResponse createEmptyInstance() => HealthResponse._();
   @$core.pragma('dart2js:noInline')
-  static HealthResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HealthResponse>(create);
+  static HealthResponse getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HealthResponse>(
+          HealthResponse.$_createMessage);
   static HealthResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

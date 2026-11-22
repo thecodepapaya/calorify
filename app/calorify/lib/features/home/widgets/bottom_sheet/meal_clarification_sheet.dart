@@ -4,7 +4,7 @@ import 'package:calorify/core/services/analytics.dart';
 import 'package:calorify/features/home/widgets/bottom_sheet/meal_question_flow_widgets.dart';
 import 'package:calorify/shared_widgets/app_button.dart';
 import 'package:calorify/shared_widgets/base_bottom_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n/i18n.dart';
 import 'package:widgets/widgets.dart';
 import 'package:models/models.dart';

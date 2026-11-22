@@ -5,7 +5,7 @@ import 'package:calorify/core/services/profile_metrics.dart';
 import 'package:calorify/features/onboarding/steps/bmi_scale.dart';
 import 'package:calorify/features/onboarding/steps/reinforcement_components.dart';
 import 'package:i18n/i18n.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:widgets/widgets.dart';
 

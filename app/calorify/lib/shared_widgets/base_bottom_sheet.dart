@@ -1,6 +1,6 @@
 import 'package:calorify/core/constants/styles.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BaseBottomSheet extends StatelessWidget {
   const BaseBottomSheet({

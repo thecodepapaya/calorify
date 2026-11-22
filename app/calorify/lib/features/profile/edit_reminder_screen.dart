@@ -1,7 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:calorify/features/onboarding/reminder_notifications_screen.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 @RoutePage()
 class EditReminderScreen extends StatelessWidget {

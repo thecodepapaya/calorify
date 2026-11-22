@@ -1,8 +1,8 @@
 library;
 
 export 'src/date_codec.dart';
-export 'src/google/protobuf/any.pb.dart';
-export 'src/google/protobuf/timestamp.pb.dart';
+export 'package:protobuf/well_known_types/google/protobuf/any.pb.dart';
+export 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart';
 export 'src/meal_analysis_v3.dart';
 export 'src/proto_extensions.dart';
 export 'src/protos/api/analysis_history.pb.dart';

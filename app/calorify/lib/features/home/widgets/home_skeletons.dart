@@ -1,6 +1,6 @@
 import 'package:calorify/core/constants/styles.dart';
 import 'package:calorify/shared_widgets/app_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 class HomeDashboardShimmer extends StatelessWidget {

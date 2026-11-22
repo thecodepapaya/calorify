@@ -1,6 +1,6 @@
 import 'package:calorify/core/providers/app_banner_providers.dart';
 import 'package:calorify/core/services/banner_selection.dart';
-import 'package:flutter/material.dart' hide Banner;
+import 'package:material_ui/material_ui.dart' hide Banner;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:i18n/i18n.dart';
 import 'package:models/models.dart';

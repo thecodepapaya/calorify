@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Standard minimum vertical size for primary / secondary action buttons (reduced from 50).
 const double appButtonMinHeight = 42;

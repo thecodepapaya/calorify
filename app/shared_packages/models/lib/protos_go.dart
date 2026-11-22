@@ -1,5 +1,5 @@
-export 'src/google/protobuf/any.pb.dart';
-export 'src/google/protobuf/timestamp.pb.dart';
+export 'package:protobuf/well_known_types/google/protobuf/any.pb.dart';
+export 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart';
 export 'src/protos/api/analysis_history.pb.dart';
 export 'src/protos/api/analysis_history.pbenum.dart';
 export 'src/protos/api/app_banner.pb.dart';

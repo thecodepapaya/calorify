@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:calorify_watch/app.dart';
 import 'package:calorify_watch/core/services/watch_speech_service.dart';
 import 'package:calorify_watch/features/log_meal/log_meal_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:i18n/i18n.dart';
 import 'package:specs/specs.dart';

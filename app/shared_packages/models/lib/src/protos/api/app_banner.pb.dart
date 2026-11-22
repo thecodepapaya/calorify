@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -33,7 +33,7 @@ class Banner extends $pb.GeneratedMessage {
     $fixnum.Int64? maximumBuildExclusive,
     $fixnum.Int64? createdAt,
   }) {
-    final result = create();
+    final result = Banner._();
     if (enabled != null) result.enabled = enabled;
     if (messagesByLocale != null)
       result.messagesByLocale.addEntries(messagesByLocale);
@@ -52,15 +52,15 @@ class Banner extends $pb.GeneratedMessage {
 
   factory Banner.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Banner()..mergeFromBuffer(data, registry);
   factory Banner.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Banner()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Banner',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'calorify'),
-      createEmptyInstance: create)
+      createEmptyInstance: Banner.$_createMessage)
     ..aOB(1, _omitFieldNames ? '' : 'enabled')
     ..m<$core.String, $core.String>(
         2, _omitFieldNames ? '' : 'messagesByLocale',
@@ -87,12 +87,14 @@ class Banner extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Banner() / Banner.new instead')
   static Banner create() => Banner._();
+  static $pb.GeneratedMessage $_createMessage() => Banner._();
   @$core.override
-  Banner createEmptyInstance() => create();
+  Banner createEmptyInstance() => Banner._();
   @$core.pragma('dart2js:noInline')
-  static Banner getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Banner>(create);
+  static Banner getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Banner>(Banner.$_createMessage);
   static Banner? _defaultInstance;
 
   @$pb.TagNumber(1)

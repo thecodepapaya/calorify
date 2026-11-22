@@ -11,7 +11,7 @@ import 'package:calorify/features/home/widgets/bottom_sheet/disclaimer_sheet.dar
     show getSnapDisclaimer;
 import 'package:calorify/features/home/utils/meal_analysis_flow.dart';
 import 'package:calorify/features/home/widgets/disclaimer_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:i18n/i18n.dart';
 import 'package:services/services.dart';

@@ -1,6 +1,6 @@
 import 'package:specs/src/light_colors.dart';
 import 'package:specs/src/dark_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Extension on ColorScheme to provide success/green colors
 /// These colors are defined in the color scheme implementations

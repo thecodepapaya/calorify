@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -25,7 +25,7 @@ class LoggedMeal extends $pb.GeneratedMessage {
     $core.String? createdAt,
     $0.MealMetadata? metadata,
   }) {
-    final result = create();
+    final result = LoggedMeal._();
     if (clientId != null) result.clientId = clientId;
     if (meal != null) result.meal = meal;
     if (createdAt != null) result.createdAt = createdAt;
@@ -37,20 +37,21 @@ class LoggedMeal extends $pb.GeneratedMessage {
 
   factory LoggedMeal.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LoggedMeal()..mergeFromBuffer(data, registry);
   factory LoggedMeal.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LoggedMeal()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LoggedMeal',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'app'),
-      createEmptyInstance: create)
+      createEmptyInstance: LoggedMeal.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'clientId')
-    ..aOM<$0.Meal>(2, _omitFieldNames ? '' : 'meal', subBuilder: $0.Meal.create)
+    ..aOM<$0.Meal>(2, _omitFieldNames ? '' : 'meal',
+        subBuilder: $0.Meal.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'createdAt')
     ..aOM<$0.MealMetadata>(4, _omitFieldNames ? '' : 'metadata',
-        subBuilder: $0.MealMetadata.create)
+        subBuilder: $0.MealMetadata.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -63,12 +64,14 @@ class LoggedMeal extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LoggedMeal() / LoggedMeal.new instead')
   static LoggedMeal create() => LoggedMeal._();
+  static $pb.GeneratedMessage $_createMessage() => LoggedMeal._();
   @$core.override
-  LoggedMeal createEmptyInstance() => create();
+  LoggedMeal createEmptyInstance() => LoggedMeal._();
   @$core.pragma('dart2js:noInline')
   static LoggedMeal getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LoggedMeal>(create);
+      $pb.GeneratedMessage.$_defaultFor<LoggedMeal>(LoggedMeal.$_createMessage);
   static LoggedMeal? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -119,7 +122,7 @@ class FavoriteMeal extends $pb.GeneratedMessage {
     $core.String? favoriteAt,
     $core.String? lastUsedAt,
   }) {
-    final result = create();
+    final result = FavoriteMeal._();
     if (clientId != null) result.clientId = clientId;
     if (loggedMeal != null) result.loggedMeal = loggedMeal;
     if (favoriteAt != null) result.favoriteAt = favoriteAt;
@@ -131,18 +134,18 @@ class FavoriteMeal extends $pb.GeneratedMessage {
 
   factory FavoriteMeal.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      FavoriteMeal()..mergeFromBuffer(data, registry);
   factory FavoriteMeal.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      FavoriteMeal()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'FavoriteMeal',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'app'),
-      createEmptyInstance: create)
+      createEmptyInstance: FavoriteMeal.$_createMessage)
     ..aI(1, _omitFieldNames ? '' : 'clientId')
     ..aOM<LoggedMeal>(2, _omitFieldNames ? '' : 'loggedMeal',
-        subBuilder: LoggedMeal.create)
+        subBuilder: LoggedMeal.$_createMessage)
     ..aOS(3, _omitFieldNames ? '' : 'favoriteAt')
     ..aOS(4, _omitFieldNames ? '' : 'lastUsedAt')
     ..hasRequiredFields = false;
@@ -158,12 +161,15 @@ class FavoriteMeal extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use FavoriteMeal() / FavoriteMeal.new instead')
   static FavoriteMeal create() => FavoriteMeal._();
+  static $pb.GeneratedMessage $_createMessage() => FavoriteMeal._();
   @$core.override
-  FavoriteMeal createEmptyInstance() => create();
+  FavoriteMeal createEmptyInstance() => FavoriteMeal._();
   @$core.pragma('dart2js:noInline')
-  static FavoriteMeal getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<FavoriteMeal>(create);
+  static FavoriteMeal getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<FavoriteMeal>(
+          FavoriteMeal.$_createMessage);
   static FavoriteMeal? _defaultInstance;
 
   @$pb.TagNumber(1)

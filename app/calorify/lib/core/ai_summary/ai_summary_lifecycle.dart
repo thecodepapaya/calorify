@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:calorify/core/providers/app_dependencies.dart';
 import 'package:calorify/core/providers/home_providers.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 class AiSummaryLifecycle extends ConsumerStatefulWidget {

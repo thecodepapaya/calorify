@@ -7,7 +7,7 @@ import 'package:calorify/shared_widgets/app_button.dart';
 import 'package:utils/utils.dart';
 import 'package:i18n/i18n.dart';
 import 'package:calorify/shared_widgets/weight_scale_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:calorify/features/home/utils/helper_methods.dart';
 

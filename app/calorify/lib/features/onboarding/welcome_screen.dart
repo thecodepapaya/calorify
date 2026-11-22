@@ -1,7 +1,7 @@
 import 'package:calorify/core/config/env_config.dart';
 import 'package:calorify/shared_widgets/app_button.dart';
 import 'package:calorify/shared_widgets/language_picker_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n/i18n.dart';
 import 'package:specs/specs.dart';
 import 'package:widgets/widgets.dart';

@@ -1,5 +1,5 @@
 import 'package:specs/src/color_scheme_interface.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Dark theme color constants implementing the common interface
 class DarkColors implements ColorSchemeInterface {

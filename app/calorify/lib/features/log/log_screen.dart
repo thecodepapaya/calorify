@@ -3,7 +3,7 @@ import 'package:calorify/core/constants/styles.dart';
 import 'package:calorify/features/home/widgets/favorite_meals.dart';
 import 'package:calorify/features/home/widgets/meal_description.dart';
 import 'package:calorify/features/home/widgets/meal_snap.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n/i18n.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
 

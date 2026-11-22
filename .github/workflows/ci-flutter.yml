@@ -37,9 +37,12 @@ jobs:
       - name: Set up Flutter
         uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
         with:
-          flutter-version: "3.47.7"
+          flutter-version: "3.50.1"
           channel: stable
           cache: true
+      - name: Install workspace dependencies
+        run: flutter pub get
+        working-directory: app
       - name: Verify shared packages
         shell: bash
         run: |
@@ -48,7 +51,6 @@ jobs:
             printf '::group::app/shared_packages/%s\n' "$package"
             (
               cd "app/shared_packages/$package"
-              flutter pub get
               flutter analyze --no-pub
               if [ -d test ]; then
                 flutter test --no-pub --concurrency=1
@@ -79,7 +81,7 @@ jobs:
       - name: Set up Flutter
         uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
         with:
-          flutter-version: "3.47.7"
+          flutter-version: "3.50.1"
           channel: stable
           cache: true
       - name: Validate translation catalogs

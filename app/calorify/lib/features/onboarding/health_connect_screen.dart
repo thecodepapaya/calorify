@@ -6,7 +6,7 @@ import 'package:calorify/core/providers/app_dependencies.dart';
 import 'package:calorify/core/services/health_service.dart';
 import 'package:i18n/i18n.dart';
 import 'package:calorify/shared_widgets/app_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:health/health.dart';
 import 'package:widgets/widgets.dart';

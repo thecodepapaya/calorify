@@ -11,7 +11,7 @@ import 'package:calorify/core/services/analytics.dart';
 import 'package:calorify/core/services/database_service.dart';
 import 'package:calorify/core/utilities/app_version.dart';
 import 'package:calorify/shared_widgets/base_bottom_sheet.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:i18n/i18n.dart';
 import 'package:services/services.dart';
 import 'package:url_launcher/url_launcher.dart';

@@ -8,13 +8,14 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
 import 'package:protobuf/protobuf.dart' as $pb;
+import 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart'
+    as $0;
 
-import '../../google/protobuf/timestamp.pb.dart' as $0;
 import 'analysis.pbenum.dart';
 
 export 'package:protobuf/protobuf.dart' show GeneratedMessageGenericExtensions;
@@ -42,7 +43,7 @@ class MealAnalysisStatus extends $pb.GeneratedMessage {
     $0.Timestamp? updatedAt,
     $core.String? failureReason,
   }) {
-    final result = create();
+    final result = MealAnalysisStatus._();
     if (id != null) result.id = id;
     if (userUid != null) result.userUid = userUid;
     if (text != null) result.text = text;
@@ -74,40 +75,40 @@ class MealAnalysisStatus extends $pb.GeneratedMessage {
 
   factory MealAnalysisStatus.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      MealAnalysisStatus()..mergeFromBuffer(data, registry);
   factory MealAnalysisStatus.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      MealAnalysisStatus()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'MealAnalysisStatus',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: MealAnalysisStatus.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userUid')
     ..aOS(3, _omitFieldNames ? '' : 'text')
     ..aOS(4, _omitFieldNames ? '' : 'imageUrl')
     ..aOM<$0.Timestamp>(5, _omitFieldNames ? '' : 'createdAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(6, _omitFieldNames ? '' : 'decomposedComponent')
     ..aOM<$0.Timestamp>(7, _omitFieldNames ? '' : 'decomposedComponentAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(8, _omitFieldNames ? '' : 'decomposedIngredient')
     ..aOM<$0.Timestamp>(9, _omitFieldNames ? '' : 'decomposedIngredientAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(10, _omitFieldNames ? '' : 'usdaEnriched')
     ..aOM<$0.Timestamp>(11, _omitFieldNames ? '' : 'usdaEnrichedAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(12, _omitFieldNames ? '' : 'generatedClarification')
     ..aOM<$0.Timestamp>(13, _omitFieldNames ? '' : 'generatedClarificationAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(14, _omitFieldNames ? '' : 'finalResponse')
     ..aOM<$0.Timestamp>(15, _omitFieldNames ? '' : 'finalResponseAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aE<MealAnalysisStatus_AnalysisStatus>(16, _omitFieldNames ? '' : 'status',
         enumValues: MealAnalysisStatus_AnalysisStatus.values)
     ..aOM<$0.Timestamp>(17, _omitFieldNames ? '' : 'updatedAt',
-        subBuilder: $0.Timestamp.create)
+        subBuilder: $0.Timestamp.$_createMessage)
     ..aOS(18, _omitFieldNames ? '' : 'failureReason')
     ..hasRequiredFields = false;
 
@@ -122,12 +123,15 @@ class MealAnalysisStatus extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use MealAnalysisStatus() / MealAnalysisStatus.new instead')
   static MealAnalysisStatus create() => MealAnalysisStatus._();
+  static $pb.GeneratedMessage $_createMessage() => MealAnalysisStatus._();
   @$core.override
-  MealAnalysisStatus createEmptyInstance() => create();
+  MealAnalysisStatus createEmptyInstance() => MealAnalysisStatus._();
   @$core.pragma('dart2js:noInline')
   static MealAnalysisStatus getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<MealAnalysisStatus>(create);
+      $pb.GeneratedMessage.$_defaultFor<MealAnalysisStatus>(
+          MealAnalysisStatus.$_createMessage);
   static MealAnalysisStatus? _defaultInstance;
 
   @$pb.TagNumber(1)

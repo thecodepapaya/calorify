@@ -66,7 +66,7 @@ void main() {
     // Default stubs
     when(
       () => mockLocalNotifications.initialize(
-        any(),
+        settings: any(named: 'settings'),
         onDidReceiveNotificationResponse: any(
           named: 'onDidReceiveNotificationResponse',
         ),
@@ -77,11 +77,11 @@ void main() {
     // but zonedSchedule returns Future<void>.
     when(
       () => mockLocalNotifications.zonedSchedule(
-        any(),
-        any(),
-        any(),
-        any(),
-        any(),
+        id: any(named: 'id'),
+        title: any(named: 'title'),
+        body: any(named: 'body'),
+        scheduledDate: any(named: 'scheduledDate'),
+        notificationDetails: any(named: 'notificationDetails'),
         androidScheduleMode: any(named: 'androidScheduleMode'),
         matchDateTimeComponents: any(named: 'matchDateTimeComponents'),
         payload: any(named: 'payload'),

@@ -8,7 +8,7 @@ import 'package:calorify/features/home/widgets/bottom_sheet/disclaimer_sheet.dar
 import 'package:calorify/features/home/widgets/disclaimer_button.dart';
 import 'package:calorify/shared_widgets/error_view.dart';
 import 'package:calorify/shared_widgets/responsive_layout.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:i18n/i18n.dart';
 import 'package:models/models.dart';

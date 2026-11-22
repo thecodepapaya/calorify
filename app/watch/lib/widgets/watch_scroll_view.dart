@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Predictable, edge-to-edge watch list without per-item transforms.
 ///

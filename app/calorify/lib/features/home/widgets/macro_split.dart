@@ -7,7 +7,7 @@ import 'package:calorify/shared_widgets/section_header.dart';
 import 'package:i18n/i18n.dart';
 import 'package:calorify/shared_widgets/macro_legend.dart';
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:widgets/widgets.dart';
 import 'package:models/models.dart';

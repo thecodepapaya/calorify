@@ -92,7 +92,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("sh.measure:measure-android:0.14.0")
+    implementation("sh.measure:measure-android:0.22.0")
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
     
     // Wear OS Data Layer API (for communication with watch app)

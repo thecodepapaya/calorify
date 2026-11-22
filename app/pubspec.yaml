@@ -1,0 +1,21 @@
+# Pub workspace root for the Flutter apps and shared packages. One
+# `flutter pub get` here resolves every member into a single pubspec.lock.
+# Also hosts flutter_lints for the shared analysis_options.yaml.
+name: calorify_workspace
+publish_to: 'none'
+
+environment:
+  sdk: ^3.7.2
+
+workspace:
+  - calorify
+  - watch
+  - shared_packages/i18n
+  - shared_packages/models
+  - shared_packages/services
+  - shared_packages/specs
+  - shared_packages/utils
+  - shared_packages/widgets
+
+dev_dependencies:
+  flutter_lints: ^6.0.0

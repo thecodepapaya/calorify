@@ -1,5 +1,5 @@
 import 'package:calorify/core/constants/styles.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 /// Tappable option control used by the V3 meal question flow.

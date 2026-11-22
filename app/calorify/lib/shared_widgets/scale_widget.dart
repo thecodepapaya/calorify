@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A reusable horizontal scale widget for selecting numeric values.
 /// Supports both metric and imperial units.

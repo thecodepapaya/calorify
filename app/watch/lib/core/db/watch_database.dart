@@ -333,7 +333,7 @@ class WatchDatabase extends _$WatchDatabase implements WatchSyncDatabase {
           meal =
               encodedProto is String
                   ? LoggedMeal.fromBuffer(base64Decode(encodedProto))
-                  : (LoggedMeal.create()..mergeFromProto3Json(payload));
+                  : (LoggedMeal()..mergeFromProto3Json(payload));
         }
       }
     } catch (_) {

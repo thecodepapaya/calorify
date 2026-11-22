@@ -16,7 +16,7 @@ Banner _banner({
   Int64? maximumBuildExclusive,
   Int64? createdAt,
 }) {
-  final b = Banner.create()
+  final b = Banner()
     ..enabled = enabled
     ..priority = priority
     ..dismissible = dismissible
@@ -78,7 +78,7 @@ void main() {
     });
 
     test('ignores banners without an explicit priority', () {
-      final missingPriority = Banner.create()
+      final missingPriority = Banner()
         ..enabled = true
         ..messagesByLocale['en'] = 'malformed';
       final valid = _banner(

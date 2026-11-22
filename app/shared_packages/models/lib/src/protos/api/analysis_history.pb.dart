@@ -8,14 +8,15 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
 import 'package:fixnum/fixnum.dart' as $fixnum;
 import 'package:protobuf/protobuf.dart' as $pb;
+import 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart'
+    as $1;
 
-import '../../google/protobuf/timestamp.pb.dart' as $1;
 import '../common/clarification.pb.dart' as $3;
 import '../common/meal.pb.dart' as $0;
 import '../server/meal.pb.dart' as $2;
@@ -32,7 +33,7 @@ class StepTiming extends $pb.GeneratedMessage {
     $core.String? status,
     $core.String? completedAt,
   }) {
-    final result = create();
+    final result = StepTiming._();
     if (name != null) result.name = name;
     if (durationSec != null) result.durationSec = durationSec;
     if (status != null) result.status = status;
@@ -44,15 +45,15 @@ class StepTiming extends $pb.GeneratedMessage {
 
   factory StepTiming.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      StepTiming()..mergeFromBuffer(data, registry);
   factory StepTiming.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      StepTiming()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'StepTiming',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: StepTiming.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aD(2, _omitFieldNames ? '' : 'durationSec')
     ..aOS(3, _omitFieldNames ? '' : 'status')
@@ -69,12 +70,14 @@ class StepTiming extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use StepTiming() / StepTiming.new instead')
   static StepTiming create() => StepTiming._();
+  static $pb.GeneratedMessage $_createMessage() => StepTiming._();
   @$core.override
-  StepTiming createEmptyInstance() => create();
+  StepTiming createEmptyInstance() => StepTiming._();
   @$core.pragma('dart2js:noInline')
   static StepTiming getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<StepTiming>(create);
+      $pb.GeneratedMessage.$_defaultFor<StepTiming>(StepTiming.$_createMessage);
   static StepTiming? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -122,7 +125,7 @@ class HistoryMetadata extends $pb.GeneratedMessage {
     $core.String? healthScore,
     $core.int? componentCount,
   }) {
-    final result = create();
+    final result = HistoryMetadata._();
     if (name != null) result.name = name;
     if (quantity != null) result.quantity = quantity;
     if (mealType != null) result.mealType = mealType;
@@ -135,15 +138,15 @@ class HistoryMetadata extends $pb.GeneratedMessage {
 
   factory HistoryMetadata.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HistoryMetadata()..mergeFromBuffer(data, registry);
   factory HistoryMetadata.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HistoryMetadata()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HistoryMetadata',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: HistoryMetadata.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'quantity')
     ..aOS(3, _omitFieldNames ? '' : 'mealType')
@@ -162,12 +165,15 @@ class HistoryMetadata extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HistoryMetadata() / HistoryMetadata.new instead')
   static HistoryMetadata create() => HistoryMetadata._();
+  static $pb.GeneratedMessage $_createMessage() => HistoryMetadata._();
   @$core.override
-  HistoryMetadata createEmptyInstance() => create();
+  HistoryMetadata createEmptyInstance() => HistoryMetadata._();
   @$core.pragma('dart2js:noInline')
-  static HistoryMetadata getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HistoryMetadata>(create);
+  static HistoryMetadata getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HistoryMetadata>(
+          HistoryMetadata.$_createMessage);
   static HistoryMetadata? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -223,7 +229,7 @@ class HistoryComponent extends $pb.GeneratedMessage {
     $core.String? preparationMethod,
     $0.Portion? portion,
   }) {
-    final result = create();
+    final result = HistoryComponent._();
     if (name != null) result.name = name;
     if (canonicalName != null) result.canonicalName = canonicalName;
     if (preparationMethod != null) result.preparationMethod = preparationMethod;
@@ -235,20 +241,20 @@ class HistoryComponent extends $pb.GeneratedMessage {
 
   factory HistoryComponent.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      HistoryComponent()..mergeFromBuffer(data, registry);
   factory HistoryComponent.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      HistoryComponent()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'HistoryComponent',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: HistoryComponent.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'name')
     ..aOS(2, _omitFieldNames ? '' : 'canonicalName')
     ..aOS(3, _omitFieldNames ? '' : 'preparationMethod')
     ..aOM<$0.Portion>(4, _omitFieldNames ? '' : 'portion',
-        subBuilder: $0.Portion.create)
+        subBuilder: $0.Portion.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -262,12 +268,15 @@ class HistoryComponent extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use HistoryComponent() / HistoryComponent.new instead')
   static HistoryComponent create() => HistoryComponent._();
+  static $pb.GeneratedMessage $_createMessage() => HistoryComponent._();
   @$core.override
-  HistoryComponent createEmptyInstance() => create();
+  HistoryComponent createEmptyInstance() => HistoryComponent._();
   @$core.pragma('dart2js:noInline')
-  static HistoryComponent getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<HistoryComponent>(create);
+  static HistoryComponent getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<HistoryComponent>(
+          HistoryComponent.$_createMessage);
   static HistoryComponent? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -319,7 +328,7 @@ class LlmCallSummary extends $pb.GeneratedMessage {
     $core.double? avgCachedTokens,
     $core.double? avgCompletionTokens,
   }) {
-    final result = create();
+    final result = LlmCallSummary._();
     if (stage != null) result.stage = stage;
     if (analysisCount != null) result.analysisCount = analysisCount;
     if (avgDurationMs != null) result.avgDurationMs = avgDurationMs;
@@ -334,15 +343,15 @@ class LlmCallSummary extends $pb.GeneratedMessage {
 
   factory LlmCallSummary.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LlmCallSummary()..mergeFromBuffer(data, registry);
   factory LlmCallSummary.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LlmCallSummary()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LlmCallSummary',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: LlmCallSummary.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'stage')
     ..aI(2, _omitFieldNames ? '' : 'analysisCount')
     ..aD(3, _omitFieldNames ? '' : 'avgDurationMs')
@@ -362,12 +371,15 @@ class LlmCallSummary extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LlmCallSummary() / LlmCallSummary.new instead')
   static LlmCallSummary create() => LlmCallSummary._();
+  static $pb.GeneratedMessage $_createMessage() => LlmCallSummary._();
   @$core.override
-  LlmCallSummary createEmptyInstance() => create();
+  LlmCallSummary createEmptyInstance() => LlmCallSummary._();
   @$core.pragma('dart2js:noInline')
-  static LlmCallSummary getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LlmCallSummary>(create);
+  static LlmCallSummary getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LlmCallSummary>(
+          LlmCallSummary.$_createMessage);
   static LlmCallSummary? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -445,7 +457,7 @@ class LlmCallRecord extends $pb.GeneratedMessage {
     $core.String? responseModel,
     $core.String? serviceTier,
   }) {
-    final result = create();
+    final result = LlmCallRecord._();
     if (id != null) result.id = id;
     if (analysisId != null) result.analysisId = analysisId;
     if (createdAt != null) result.createdAt = createdAt;
@@ -469,19 +481,19 @@ class LlmCallRecord extends $pb.GeneratedMessage {
 
   factory LlmCallRecord.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LlmCallRecord()..mergeFromBuffer(data, registry);
   factory LlmCallRecord.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LlmCallRecord()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LlmCallRecord',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: LlmCallRecord.$_createMessage)
     ..aInt64(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'analysisId')
     ..aOM<$1.Timestamp>(3, _omitFieldNames ? '' : 'createdAt',
-        subBuilder: $1.Timestamp.create)
+        subBuilder: $1.Timestamp.$_createMessage)
     ..aE<LlmCallRecord_Stage>(4, _omitFieldNames ? '' : 'stage',
         enumValues: LlmCallRecord_Stage.values)
     ..aOS(5, _omitFieldNames ? '' : 'model')
@@ -509,12 +521,15 @@ class LlmCallRecord extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LlmCallRecord() / LlmCallRecord.new instead')
   static LlmCallRecord create() => LlmCallRecord._();
+  static $pb.GeneratedMessage $_createMessage() => LlmCallRecord._();
   @$core.override
-  LlmCallRecord createEmptyInstance() => create();
+  LlmCallRecord createEmptyInstance() => LlmCallRecord._();
   @$core.pragma('dart2js:noInline')
-  static LlmCallRecord getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LlmCallRecord>(create);
+  static LlmCallRecord getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LlmCallRecord>(
+          LlmCallRecord.$_createMessage);
   static LlmCallRecord? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -669,7 +684,7 @@ class LlmCallPoint extends $pb.GeneratedMessage {
     $1.Timestamp? at,
     $core.double? durationSec,
   }) {
-    final result = create();
+    final result = LlmCallPoint._();
     if (at != null) result.at = at;
     if (durationSec != null) result.durationSec = durationSec;
     return result;
@@ -679,17 +694,17 @@ class LlmCallPoint extends $pb.GeneratedMessage {
 
   factory LlmCallPoint.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      LlmCallPoint()..mergeFromBuffer(data, registry);
   factory LlmCallPoint.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      LlmCallPoint()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'LlmCallPoint',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: LlmCallPoint.$_createMessage)
     ..aOM<$1.Timestamp>(1, _omitFieldNames ? '' : 'at',
-        subBuilder: $1.Timestamp.create)
+        subBuilder: $1.Timestamp.$_createMessage)
     ..aD(2, _omitFieldNames ? '' : 'durationSec')
     ..hasRequiredFields = false;
 
@@ -704,12 +719,15 @@ class LlmCallPoint extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use LlmCallPoint() / LlmCallPoint.new instead')
   static LlmCallPoint create() => LlmCallPoint._();
+  static $pb.GeneratedMessage $_createMessage() => LlmCallPoint._();
   @$core.override
-  LlmCallPoint createEmptyInstance() => create();
+  LlmCallPoint createEmptyInstance() => LlmCallPoint._();
   @$core.pragma('dart2js:noInline')
-  static LlmCallPoint getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<LlmCallPoint>(create);
+  static LlmCallPoint getDefault() =>
+      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<LlmCallPoint>(
+          LlmCallPoint.$_createMessage);
   static LlmCallPoint? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -758,7 +776,7 @@ class AnalysisHistoryItem extends $pb.GeneratedMessage {
     $0.Meal? final_21,
     $core.Iterable<LlmCallRecord>? llmCalls,
   }) {
-    final result = create();
+    final result = AnalysisHistoryItem._();
     if (id != null) result.id = id;
     if (userUid != null) result.userUid = userUid;
     if (createdAt != null) result.createdAt = createdAt;
@@ -789,19 +807,19 @@ class AnalysisHistoryItem extends $pb.GeneratedMessage {
 
   factory AnalysisHistoryItem.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AnalysisHistoryItem()..mergeFromBuffer(data, registry);
   factory AnalysisHistoryItem.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AnalysisHistoryItem()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AnalysisHistoryItem',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: AnalysisHistoryItem.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'id')
     ..aOS(2, _omitFieldNames ? '' : 'userUid')
     ..aOM<$1.Timestamp>(3, _omitFieldNames ? '' : 'createdAt',
-        subBuilder: $1.Timestamp.create)
+        subBuilder: $1.Timestamp.$_createMessage)
     ..aOS(4, _omitFieldNames ? '' : 'status')
     ..aOS(5, _omitFieldNames ? '' : 'text')
     ..aOB(6, _omitFieldNames ? '' : 'hasImage')
@@ -809,27 +827,27 @@ class AnalysisHistoryItem extends $pb.GeneratedMessage {
     ..aOS(8, _omitFieldNames ? '' : 'failedAtStep')
     ..aD(9, _omitFieldNames ? '' : 'totalDurationSec')
     ..aOM<HistoryMetadata>(10, _omitFieldNames ? '' : 'metadata',
-        subBuilder: HistoryMetadata.create)
+        subBuilder: HistoryMetadata.$_createMessage)
     ..pPM<StepTiming>(11, _omitFieldNames ? '' : 'steps',
-        subBuilder: StepTiming.create)
+        subBuilder: StepTiming.$_createMessage)
     ..aOS(12, _omitFieldNames ? '' : 'locale')
     ..aOS(13, _omitFieldNames ? '' : 'countryCode')
     ..aOS(14, _omitFieldNames ? '' : 'timezone')
     ..aOM<$1.Timestamp>(15, _omitFieldNames ? '' : 'localCapturedAt',
-        subBuilder: $1.Timestamp.create)
+        subBuilder: $1.Timestamp.$_createMessage)
     ..aOB(16, _omitFieldNames ? '' : 'isLiked')
     ..aOM<$1.Timestamp>(17, _omitFieldNames ? '' : 'updatedAt',
-        subBuilder: $1.Timestamp.create)
+        subBuilder: $1.Timestamp.$_createMessage)
     ..pPM<HistoryComponent>(18, _omitFieldNames ? '' : 'components',
-        subBuilder: HistoryComponent.create)
+        subBuilder: HistoryComponent.$_createMessage)
     ..pPM<$2.EnrichedComponent>(19, _omitFieldNames ? '' : 'enrichedComponents',
-        subBuilder: $2.EnrichedComponent.create)
+        subBuilder: $2.EnrichedComponent.$_createMessage)
     ..pPM<$3.Clarification>(20, _omitFieldNames ? '' : 'clarifications',
-        subBuilder: $3.Clarification.create)
+        subBuilder: $3.Clarification.$_createMessage)
     ..aOM<$0.Meal>(21, _omitFieldNames ? '' : 'final',
-        subBuilder: $0.Meal.create)
+        subBuilder: $0.Meal.$_createMessage)
     ..pPM<LlmCallRecord>(22, _omitFieldNames ? '' : 'llmCalls',
-        subBuilder: LlmCallRecord.create)
+        subBuilder: LlmCallRecord.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -843,12 +861,16 @@ class AnalysisHistoryItem extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core
+      .Deprecated('Use AnalysisHistoryItem() / AnalysisHistoryItem.new instead')
   static AnalysisHistoryItem create() => AnalysisHistoryItem._();
+  static $pb.GeneratedMessage $_createMessage() => AnalysisHistoryItem._();
   @$core.override
-  AnalysisHistoryItem createEmptyInstance() => create();
+  AnalysisHistoryItem createEmptyInstance() => AnalysisHistoryItem._();
   @$core.pragma('dart2js:noInline')
   static AnalysisHistoryItem getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryItem>(create);
+      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryItem>(
+          AnalysisHistoryItem.$_createMessage);
   static AnalysisHistoryItem? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1044,7 +1066,7 @@ class AnalysisHistorySummary extends $pb.GeneratedMessage {
     $core.Iterable<LlmCallSummary>? llmCalls,
     $core.Iterable<LlmCallPoint>? p2WallTimeSeries,
   }) {
-    final result = create();
+    final result = AnalysisHistorySummary._();
     if (timeRange != null) result.timeRange = timeRange;
     if (totalRequests != null) result.totalRequests = totalRequests;
     if (successCount != null) result.successCount = successCount;
@@ -1066,15 +1088,15 @@ class AnalysisHistorySummary extends $pb.GeneratedMessage {
 
   factory AnalysisHistorySummary.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AnalysisHistorySummary()..mergeFromBuffer(data, registry);
   factory AnalysisHistorySummary.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AnalysisHistorySummary()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AnalysisHistorySummary',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: AnalysisHistorySummary.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'timeRange')
     ..aI(2, _omitFieldNames ? '' : 'totalRequests')
     ..aI(3, _omitFieldNames ? '' : 'successCount')
@@ -1093,9 +1115,9 @@ class AnalysisHistorySummary extends $pb.GeneratedMessage {
         valueFieldType: $pb.PbFieldType.O3,
         packageName: const $pb.PackageName('api'))
     ..pPM<LlmCallSummary>(9, _omitFieldNames ? '' : 'llmCalls',
-        subBuilder: LlmCallSummary.create)
+        subBuilder: LlmCallSummary.$_createMessage)
     ..pPM<LlmCallPoint>(10, _omitFieldNames ? '' : 'p2WallTimeSeries',
-        subBuilder: LlmCallPoint.create)
+        subBuilder: LlmCallPoint.$_createMessage)
     ..hasRequiredFields = false;
 
   @$core.Deprecated('See https://github.com/google/protobuf.dart/issues/998.')
@@ -1110,12 +1132,16 @@ class AnalysisHistorySummary extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AnalysisHistorySummary() / AnalysisHistorySummary.new instead')
   static AnalysisHistorySummary create() => AnalysisHistorySummary._();
+  static $pb.GeneratedMessage $_createMessage() => AnalysisHistorySummary._();
   @$core.override
-  AnalysisHistorySummary createEmptyInstance() => create();
+  AnalysisHistorySummary createEmptyInstance() => AnalysisHistorySummary._();
   @$core.pragma('dart2js:noInline')
   static AnalysisHistorySummary getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AnalysisHistorySummary>(create);
+      $pb.GeneratedMessage.$_defaultFor<AnalysisHistorySummary>(
+          AnalysisHistorySummary.$_createMessage);
   static AnalysisHistorySummary? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1192,7 +1218,7 @@ class AnalysisHistoryRequest extends $pb.GeneratedMessage {
     $core.int? page,
     $core.int? pageSize,
   }) {
-    final result = create();
+    final result = AnalysisHistoryRequest._();
     if (timeRange != null) result.timeRange = timeRange;
     if (status != null) result.status = status;
     if (page != null) result.page = page;
@@ -1204,15 +1230,15 @@ class AnalysisHistoryRequest extends $pb.GeneratedMessage {
 
   factory AnalysisHistoryRequest.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AnalysisHistoryRequest()..mergeFromBuffer(data, registry);
   factory AnalysisHistoryRequest.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AnalysisHistoryRequest()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AnalysisHistoryRequest',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: AnalysisHistoryRequest.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'timeRange')
     ..aOS(2, _omitFieldNames ? '' : 'status')
     ..aI(3, _omitFieldNames ? '' : 'page')
@@ -1231,12 +1257,16 @@ class AnalysisHistoryRequest extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AnalysisHistoryRequest() / AnalysisHistoryRequest.new instead')
   static AnalysisHistoryRequest create() => AnalysisHistoryRequest._();
+  static $pb.GeneratedMessage $_createMessage() => AnalysisHistoryRequest._();
   @$core.override
-  AnalysisHistoryRequest createEmptyInstance() => create();
+  AnalysisHistoryRequest createEmptyInstance() => AnalysisHistoryRequest._();
   @$core.pragma('dart2js:noInline')
   static AnalysisHistoryRequest getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryRequest>(create);
+      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryRequest>(
+          AnalysisHistoryRequest.$_createMessage);
   static AnalysisHistoryRequest? _defaultInstance;
 
   @$pb.TagNumber(1)
@@ -1287,7 +1317,7 @@ class AnalysisHistoryResponse extends $pb.GeneratedMessage {
     $core.String? filterRange,
     $core.String? filterStatus,
   }) {
-    final result = create();
+    final result = AnalysisHistoryResponse._();
     if (summary != null) result.summary = summary;
     if (items != null) result.items.addAll(items);
     if (page != null) result.page = page;
@@ -1303,19 +1333,19 @@ class AnalysisHistoryResponse extends $pb.GeneratedMessage {
 
   factory AnalysisHistoryResponse.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      AnalysisHistoryResponse()..mergeFromBuffer(data, registry);
   factory AnalysisHistoryResponse.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      AnalysisHistoryResponse()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'AnalysisHistoryResponse',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'api'),
-      createEmptyInstance: create)
+      createEmptyInstance: AnalysisHistoryResponse.$_createMessage)
     ..aOM<AnalysisHistorySummary>(1, _omitFieldNames ? '' : 'summary',
-        subBuilder: AnalysisHistorySummary.create)
+        subBuilder: AnalysisHistorySummary.$_createMessage)
     ..pPM<AnalysisHistoryItem>(2, _omitFieldNames ? '' : 'items',
-        subBuilder: AnalysisHistoryItem.create)
+        subBuilder: AnalysisHistoryItem.$_createMessage)
     ..aI(3, _omitFieldNames ? '' : 'page')
     ..aI(4, _omitFieldNames ? '' : 'pageSize')
     ..aI(5, _omitFieldNames ? '' : 'totalItems')
@@ -1336,12 +1366,16 @@ class AnalysisHistoryResponse extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated(
+      'Use AnalysisHistoryResponse() / AnalysisHistoryResponse.new instead')
   static AnalysisHistoryResponse create() => AnalysisHistoryResponse._();
+  static $pb.GeneratedMessage $_createMessage() => AnalysisHistoryResponse._();
   @$core.override
-  AnalysisHistoryResponse createEmptyInstance() => create();
+  AnalysisHistoryResponse createEmptyInstance() => AnalysisHistoryResponse._();
   @$core.pragma('dart2js:noInline')
   static AnalysisHistoryResponse getDefault() => _defaultInstance ??=
-      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryResponse>(create);
+      $pb.GeneratedMessage.$_defaultFor<AnalysisHistoryResponse>(
+          AnalysisHistoryResponse.$_createMessage);
   static AnalysisHistoryResponse? _defaultInstance;
 
   @$pb.TagNumber(1)

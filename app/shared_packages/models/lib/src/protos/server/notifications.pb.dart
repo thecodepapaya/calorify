@@ -8,7 +8,7 @@
 // ignore_for_file: constant_identifier_names
 // ignore_for_file: curly_braces_in_flow_control_structures
 // ignore_for_file: deprecated_member_use_from_same_package, library_prefixes
-// ignore_for_file: non_constant_identifier_names
+// ignore_for_file: non_constant_identifier_names, prefer_relative_imports
 
 import 'dart:core' as $core;
 
@@ -25,7 +25,7 @@ class Fcm extends $pb.GeneratedMessage {
     $core.String? token,
     DeviceType? deviceType,
   }) {
-    final result = create();
+    final result = Fcm._();
     if (token != null) result.token = token;
     if (deviceType != null) result.deviceType = deviceType;
     return result;
@@ -35,15 +35,15 @@ class Fcm extends $pb.GeneratedMessage {
 
   factory Fcm.fromBuffer($core.List<$core.int> data,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromBuffer(data, registry);
+      Fcm()..mergeFromBuffer(data, registry);
   factory Fcm.fromJson($core.String json,
           [$pb.ExtensionRegistry registry = $pb.ExtensionRegistry.EMPTY]) =>
-      create()..mergeFromJson(json, registry);
+      Fcm()..mergeFromJson(json, registry);
 
   static final $pb.BuilderInfo _i = $pb.BuilderInfo(
       _omitMessageNames ? '' : 'Fcm',
       package: const $pb.PackageName(_omitMessageNames ? '' : 'server'),
-      createEmptyInstance: create)
+      createEmptyInstance: Fcm.$_createMessage)
     ..aOS(1, _omitFieldNames ? '' : 'token')
     ..aE<DeviceType>(2, _omitFieldNames ? '' : 'deviceType',
         enumValues: DeviceType.values)
@@ -59,12 +59,14 @@ class Fcm extends $pb.GeneratedMessage {
   $pb.BuilderInfo get info_ => _i;
 
   @$core.pragma('dart2js:noInline')
+  @$core.Deprecated('Use Fcm() / Fcm.new instead')
   static Fcm create() => Fcm._();
+  static $pb.GeneratedMessage $_createMessage() => Fcm._();
   @$core.override
-  Fcm createEmptyInstance() => create();
+  Fcm createEmptyInstance() => Fcm._();
   @$core.pragma('dart2js:noInline')
-  static Fcm getDefault() =>
-      _defaultInstance ??= $pb.GeneratedMessage.$_defaultFor<Fcm>(create);
+  static Fcm getDefault() => _defaultInstance ??=
+      $pb.GeneratedMessage.$_defaultFor<Fcm>(Fcm.$_createMessage);
   static Fcm? _defaultInstance;
 
   @$pb.TagNumber(1)

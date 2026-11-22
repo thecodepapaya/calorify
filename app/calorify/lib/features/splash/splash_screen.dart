@@ -3,7 +3,7 @@ import 'package:calorify/core/router/app_router.dart';
 import 'package:calorify/core/providers/app_dependencies.dart';
 import 'package:calorify/core/services/app_initialization.dart';
 import 'package:widgets/widgets.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 @RoutePage()

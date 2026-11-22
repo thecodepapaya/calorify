@@ -12,8 +12,8 @@ The Wear OS companion app for Calorify. Designed for round watch displays with A
 ## Setup & Running
 
 ```bash
-cd app/watch
-flutter pub get
+cd app && flutter pub get   # pub workspace root
+cd watch
 flutter analyze
 flutter test
 flutter run

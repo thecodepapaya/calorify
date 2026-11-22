@@ -28,7 +28,7 @@ BannerSelection? selectBannerFromDocuments(
 ) {
   final parsed = <BannerSelection>[];
   for (final doc in snapshot.docs) {
-    final b = Banner.create();
+    final b = Banner();
     try {
       b.mergeFromProto3Json(_toProto3Json(doc.data()));
     } catch (_) {

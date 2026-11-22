@@ -5,6 +5,7 @@ publish_to: 'none'
 
 environment:
   sdk: ^3.7.2
+resolution: workspace
 
 dependencies:
   flutter:
@@ -25,12 +26,12 @@ dependencies:
   speech_to_text: ^7.0.0
   
   # UI
-  auto_route: ^11.1.0
+  auto_route: ^11.2.0
   intl: ^0.20.2
   path_provider: ^2.1.5
   path: ^1.9.1
   drift: ^2.26.1
-  sqlite3_flutter_libs: ^0.5.33
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:

@@ -16,7 +16,7 @@ import 'package:calorify/features/profile/health_connect_permissions_screen.dart
 import 'package:calorify/features/profile/profile_screen.dart';
 import 'package:calorify/features/profile/settings_screen.dart';
 import 'package:calorify/features/splash/splash_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 part 'app_router.gr.dart';
 

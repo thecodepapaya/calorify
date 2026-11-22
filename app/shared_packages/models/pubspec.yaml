@@ -5,13 +5,14 @@ publish_to: 'none'
 
 environment:
   sdk: ^3.7.2
+resolution: workspace
 
 dependencies:
-  protobuf: ^5.1.0
+  protobuf: ^6.1.0
   fixnum: ^1.1.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  protoc_plugin: 24.0.0
+  protoc_plugin: ^25.1.0

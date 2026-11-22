@@ -30,7 +30,7 @@ void main() {
     test('toProto3Json and mergeFromProto3Json are symmetric', () {
       final json = loggedMeal.toProto3Json();
       final fromJson =
-          LoggedMeal.create()
+          LoggedMeal()
             ..mergeFromProto3Json(Map<String, dynamic>.from(json as Map));
 
       expect(fromJson.meal.name, loggedMeal.meal.name);

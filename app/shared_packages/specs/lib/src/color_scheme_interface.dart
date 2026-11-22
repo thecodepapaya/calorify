@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Common interface for theme color schemes
 abstract class ColorSchemeInterface {

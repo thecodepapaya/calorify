@@ -24,8 +24,8 @@ ROOT_DIR="$PWD"
 
 PROTO_DIR="${ROOT_DIR}/protos"
 DART_OUT="${ROOT_DIR}/app/shared_packages/models/lib/src"
-PROTOC_VERSION="34.1"
-PROTOC_PLUGIN_VERSION="24.0.0"
+PROTOC_VERSION="36.2"
+PROTOC_PLUGIN_VERSION="25.1.0"
 STAGING_DIR=""
 INSTALL_DIR=""
 PRESERVE_INSTALL_DIR=false
@@ -160,22 +160,14 @@ generate_dart_code() {
   print_step "6" "Generating Dart code"
   build_include_flags
 
-  local well_known_protos=()
-  for candidate in /opt/homebrew/include /usr/local/include /usr/include; do
-    if [ -f "${candidate}/google/protobuf/timestamp.proto" ]; then
-      well_known_protos=(
-        "${candidate}/google/protobuf/timestamp.proto"
-        "${candidate}/google/protobuf/any.proto"
-      )
-      break
-    fi
-  done
+  # Well-known types (Timestamp, Any, ...) are not generated: protoc_plugin
+  # >= 25 imports them from package:protobuf/well_known_types.
   
   # Run protoc and filter out dependency resolution messages that appear in stdout
   # when the snapshot is being regenerated
   local protoc_output
   local protoc_exit=0
-  protoc_output=$(protoc "${INCLUDE_FLAGS[@]}" --dart_out="${DART_STAGE}" "${PROTO_FILES[@]}" "${well_known_protos[@]}" 2>&1) || protoc_exit=$?
+  protoc_output=$(protoc "${INCLUDE_FLAGS[@]}" --dart_out="${DART_STAGE}" "${PROTO_FILES[@]}" 2>&1) || protoc_exit=$?
   
   # Filter out known dependency messages that appear in the output
   local filtered_output=$(echo "${protoc_output}" | grep -v -E "^(Resolving dependencies|Downloading packages|No dependencies would change|Writing.*to text file|MSG.*Logs written)" || true)
@@ -244,11 +236,6 @@ install_generated_code() {
     exit 1
   fi
   installed=$((installed + 1))
-
-  if [ -d "${DART_STAGE}/google" ]; then
-    rm -rf "${DART_OUT}/google"
-    cp -R "${DART_STAGE}/google" "${DART_OUT}/google"
-  fi
 
   print_success "Generated code installed"
 }

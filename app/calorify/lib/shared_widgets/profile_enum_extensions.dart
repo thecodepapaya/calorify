@@ -1,6 +1,6 @@
 import 'package:calorify/core/constants/colors.dart';
 import 'package:models/models.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:widgets/widgets.dart';
 
 extension WeightGoalExtension on WeightGoal {
