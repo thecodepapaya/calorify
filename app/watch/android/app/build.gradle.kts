@@ -17,7 +17,7 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "dev.thecodepapaya.calorify"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37  // AndroidX core 1.19+ requires 37; targetSdk stays on Flutter's default
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

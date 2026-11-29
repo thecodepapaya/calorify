@@ -26,7 +26,7 @@ val measureApiKey = providers.gradleProperty("MEASURE_API_KEY")
 
 android {
     namespace = "dev.thecodepapaya.calorify"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37  // AndroidX core 1.19+ requires 37; targetSdk stays on Flutter's default
     ndkVersion = "28.2.13676358"
 
     compileOptions {
