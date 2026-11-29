@@ -141,9 +141,11 @@ To do, after the DDL:
 2. **Migration changes** (user): `ALTER TABLE ... ADD COLUMN IF NOT EXISTS` for the new `usda_foods` columns and `DROP TABLE IF EXISTS` for the two dropped tables, so the migration stays repeatable.
 3. **Unresolved lines**: keep them with a null link, or skip them.
 4. **Source of the totals** (L3 Q4): when a dish is expanded, do calories come from the dish's per-100 g value, or from the ingredient sum scaled against a cooked weight?
-5. **Cooked weight**: if the ingredient sum is used, compute the implied cooked weight at ingest and store it, or derive it at query time.
+5. **Cooked weight**: USDA records it per dish in `foodAttributes` as "Moisture change: -10%" (sambar; beef stew -47.1%; 976 dishes non-zero). Cooked weight = raw recipe total × (1 + change). Decide whether to keep it as a column.
 6. **Foundation versus SR Legacy values**: where a linked row's value differs from the one USDA used, the ingredient sum drifts from the dish total (section 6). Decide whether that is acceptable or whether totals always come from the dish.
 7. **Nested recipes** (L3 C1): one level covers 730 dishes fully; 1,848 nest two or more levels (section 2). Decide whether to expand one level and treat deeper sub-recipes as single ingredients, or expand fully.
+
+8. **Dish hits before pass 2** (latency L3): pass 1 → match the component to a dish → on a hit use the dish's macros, else pass 2. Undecided: how a match is accepted (L3 M1) and how user modifications are handled. Additions can be split into their own components; removals, substitutions, preparation changes and partial amounts cannot, and "any modification forces pass 2" is the only rule that covers all of them. Before deciding, measure offline on stored analyses: the hit rate, and how often components are modified. Parked until the evals are done.
 
 Settled after review (2026-11-17):
 
