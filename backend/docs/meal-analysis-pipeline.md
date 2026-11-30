@@ -89,11 +89,11 @@ Rows stored before the per-component split have a flat ingredient list and do no
 
 ## Open Questions
 
-1. **Preparation-state trap:** embeddings score `"raw white rice"` and `"cooked white rice"` above 0.9, but their calories per 100 g differ about 2.8x. The search does not filter by preparation state.
+1. **Preparation-state trap:** embeddings score `"raw white rice"` and `"cooked white rice"` above 0.9, but their calories per 100 g differ about 2.8x. The search does not filter by preparation state. Branded rows carry no preparation state at all: in the 2026-11-30 golden baseline, 525 g of cooked instant noodles matched a dry branded noodle row (478 kcal per 100 g).
 2. **No similarity floor:** the top candidate is accepted whatever its score, so a poor match gives silently wrong macros.
 3. **No fallback for unresolvable ingredients:** a missing candidate fails the whole analysis.
 
 4. **Rows without an energy value:** the search does not filter them, so a match on one adds 0 kcal. 18 such non-branded rows remain (see [USDA Database Tool](usda-database.md)).
-5. **Run-to-run variance:** the same input gives different totals, mostly from pass-1 unit weights and unstated counts. Measuring this is the purpose of the [evals plan](../../docs/plans/meal-analysis-evals.md).
+5. **Run-to-run variance:** the same input gives different totals, mostly from pass-1 unit weights and unstated counts. Measuring this is the purpose of the [evals plan](../../docs/plans/meal-analysis-evals.md). The [golden set](../evals/cases/golden-cases.md) measures it on fixed inputs; its [2026-11-30 baseline](../evals/records/2026-11-30-golden-baseline.md) had a median spread of 17%, mostly from pass-2 ingredient grams, which are not tied to the component's weight.
 
 These are tracked in `TODO.md` section 3 ("LLM Nutrition Fallback", "Preparation State Filtering", "Ingredient Match & Portion Accuracy", "Evals").

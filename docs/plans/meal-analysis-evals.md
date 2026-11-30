@@ -1,7 +1,7 @@
 # Meal-Analysis Evals Plan
 
 Status: high-level plan, revised 2026-11-17; the harness is not built. Open decisions in section 12.
-First numbers: a standalone probe ran on 2026-11-17 ([baseline evaluation](../../backend/evals/pipeline-baseline-evaluation-2026-11-17.md)). It copies pipeline behaviour instead of calling it, which this plan's stage split would remove.
+First numbers: a standalone probe ran on 2026-11-17 ([baseline evaluation](../../backend/evals/records/2026-11-17-pipeline-baseline.md)). It copies pipeline behaviour instead of calling it, which this plan's stage split would remove.
 Scope: measuring variance and accuracy of `backend/internal/analysis`, per stage and end to end.
 Related: [Meal-Analysis Pipeline](../../backend/docs/meal-analysis-pipeline.md), [eval datasets](../../backend/evals/README.md), [latency plan](meal-analysis-latency-optimization.md) (L4 depends on this harness).
 
@@ -97,7 +97,7 @@ Model and reasoning effort become settings on `Service` that default to today's 
 
 | Part | Where | Notes |
 |---|---|---|
-| Cases | `backend/evals/*.json` | Versioned inputs and expectations (section 6) |
+| Cases | `backend/evals/cases/*.json` | Versioned inputs and expectations (section 6) |
 | Runner | `backend/internal/evals` | Loads cases, calls the cores, writes a run directory |
 | Scorer | `backend/internal/evals` | Pure Go; unit-tested with fixtures; reuses `ParsePass1`, `ParsePass2` and `PortionDTO.Grams` |
 | CLI | `backend/cmd/meal_eval` | Subcommands, in the style of `cmd/usda` |

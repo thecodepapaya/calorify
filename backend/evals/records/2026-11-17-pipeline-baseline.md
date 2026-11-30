@@ -2,7 +2,7 @@
 
 A first measurement of the meal-analysis pipeline as it is today: how much results vary on identical input, which stage causes it, and how good the USDA matches are.
 
-Run with the standalone scripts in [`quick/`](quick/). Raw results and the full generated tables are in [`quick/runs/2026-11-17-baseline/`](quick/runs/2026-11-17-baseline/report.md).
+Run with the standalone scripts in [`quick/`](../quick/). Raw results and the full generated tables are in [`quick/runs/2026-11-17-baseline/`](../quick/runs/2026-11-17-baseline/report.md).
 
 ## Summary
 
@@ -20,7 +20,7 @@ Run with the standalone scripts in [`quick/`](quick/). Raw results and the full 
 |---|---|
 | Model, reasoning effort | `gpt-6-luna`, `none` |
 | Embedding model | `embeddinggemma-2` |
-| Cases | 13 text inputs, context `en-IN`, `IN`, `Asia/Kolkata` ([`quick/cases.json`](quick/cases.json)) |
+| Cases | 13 text inputs, context `en-IN`, `IN`, `Asia/Kolkata` ([`cases/baseline-2026-11-17.cases.json`](../cases/baseline-2026-11-17.cases.json)) |
 | Repeats | 5 per case |
 | Model calls | 305 (65 pass 1, 240 pass 2); 274,202 input and 75,500 output tokens |
 | USDA database | Local; non-branded rows fully embedded, branded rows partly |
@@ -164,7 +164,7 @@ End-to-end wall time had a median of 5.5 s and a maximum of 14.4 s. Six runs wer
 In order of effect on variance:
 
 1. **Make pass 2 account for the component's weight.** Either state in the prompt that ingredient grams describe the dish as eaten and must sum to the component, or scale the ingredients to the component's grams after the call. This addresses the omelette and the 1.2 to 1.4 ratios.
-2. **Stop pass 2 from choosing between "keep whole" and "split".** Idli was one ingredient three times and a recipe twice. A dish that has its own USDA row could be matched directly; this is the recipe-table idea in the [latency plan](../../docs/plans/meal-analysis-latency-optimization.md).
+2. **Stop pass 2 from choosing between "keep whole" and "split".** Idli was one ingredient three times and a recipe twice. A dish that has its own USDA row could be matched directly; this is the recipe-table idea in the [latency plan](../../../docs/plans/meal-analysis-latency-optimization.md).
 3. **Fix unit weights for countable foods.** Omelette at 60 or 100 g and idli at 40 or 50 g are pass-1 guesses for foods that have USDA portion weights.
 4. **Use the count range**, or drop it from the schema. Today an unstated count's uncertainty is not in the reported range.
 5. **Add a similarity floor near 0.80 as a flag.** It would have caught coconut and idli here. What to do on a flagged match is a separate decision.

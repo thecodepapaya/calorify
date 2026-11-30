@@ -5,7 +5,7 @@
 > that the Go rewrite (`backend/`) replaced in 2026-11; those `src/` links are
 > kept as era markers and do not resolve. The result still stands: it is the
 > recorded evidence behind the "no pass-1/pass-2 merge" constraint in
-> [the latency optimization plan](../../docs/plans/meal-analysis-latency-optimization.md).
+> [the latency optimization plan](../../../docs/plans/meal-analysis-latency-optimization.md).
 
 ## Status
 
@@ -22,7 +22,7 @@ of the current two-call flow?
 ## Methodology
 
 The experiment used the 12 fixed text fixtures in
-[the meal-analysis eval set](meal-analysis.cases.json).
+[the meal-analysis eval set](../cases/meal-analysis.cases.json).
 Each fixture supplied its normal locale, country, time zone, timestamp, and
 meal text. The evaluator and its assertions were unchanged and ran only after
 each response was generated.

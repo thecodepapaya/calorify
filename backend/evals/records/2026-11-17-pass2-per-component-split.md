@@ -2,7 +2,7 @@
 
 Record of what changed when pass 2 moved from one call per meal to one call per component, why, and what three meals showed before and after. Completed 2026-11-17.
 
-The current behaviour is described in [the pipeline doc](../docs/meal-analysis-pipeline.md).
+The current behaviour is described in [the pipeline doc](../../docs/meal-analysis-pipeline.md).
 
 ## Summary
 
@@ -155,7 +155,7 @@ Pass 1 was not changed by the split, so these differences are its run-to-run var
 1. The split cuts pass-2 time for multi-component meals and does nothing for single-component ones.
 2. Wall time now depends on the most detailed component, so trimming that component's output is the next pass-2 lever.
 3. Per-component calls write more in total. Seasonings are a visible part of that.
-4. Calorie changes between the two runs are dominated by pass-1 portion variance. Judging output quality needs repeated runs, which the [evals plan](../../docs/plans/meal-analysis-evals.md) covers.
+4. Calorie changes between the two runs are dominated by pass-1 portion variance. Judging output quality needs repeated runs, which the [evals plan](../../../docs/plans/meal-analysis-evals.md) covers.
 
 ## Open questions raised
 

@@ -11,7 +11,7 @@ Commands (each writes into runs/<label>/):
   e2e    <label> [repeats]   pass 1 -> pass 2 -> USDA for every case
   pass2  <label> [repeats]   pass 2 -> USDA on frozen components from the e2e run
   usda   <label>             resolve every distinct ingredient name seen, plus
-                             the name groups in ../usda-resolver.cases.json
+                             the name groups in ../cases/usda-resolver.cases.json
   report <label>             print the numbers as Markdown
 
 Needs: OPENAI_API_KEY (env or ../../.env), Ollama on :11435, the usda_db container.
@@ -21,7 +21,7 @@ import subprocess, sys, time, urllib.error, urllib.request, zoneinfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SNAP = json.load(open(os.path.join(HERE, "snapshot.json")))
-CASES = json.load(open(os.path.join(HERE, "cases.json")))
+CASES = json.load(open(os.path.join(HERE, "../cases/baseline-2026-11-17.cases.json")))
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11435")
 WORKERS = 6
 
@@ -257,7 +257,7 @@ def cmd_usda(d):
     rows = resolve(names)
     out = {"names": [{"name": n, "type": t, "uses": seen[(n, t)], **row} for (n, t), row in zip(names, rows)]}
     groups = []
-    for case in json.load(open(os.path.join(HERE, "../usda-resolver.cases.json")))["cases"]:
+    for case in json.load(open(os.path.join(HERE, "../cases/usda-resolver.cases.json")))["cases"]:
         for g in case["groups"]:
             rs = resolve([(t, "BASE") for t in g["terms"]])
             groups.append({"case": case["id"], "terms": [

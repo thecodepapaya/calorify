@@ -1,6 +1,6 @@
 # Dish Catalog Plan
 
-Status: idea, from a brainstorm on 2026-11-30. Nothing built, no decisions final. Paused before the Goldfish review.
+Status: idea, from a brainstorm on 2026-11-30, reviewed the same day by seven independent reviewers (section 7). Nothing built, no decisions final. Not ready to build until the decisions in section 8 are made.
 Scope: matching pass-1 components to known dishes without similarity judgement at request time.
 Related: [latency plan L3](meal-analysis-latency-optimization.md#l3-pass-2-recipe-table) (recipe table, which this would replace or narrow), [USDA Survey Recipes](usda-survey-recipes.md), [USDA raw data guide](../../backend/docs/usda-raw-data-guide.md).
 
@@ -33,19 +33,7 @@ Menu calorie values are for accuracy references in evals (a band per dish across
 
 ## 4. Evidence: name probe, 2026-11-30
 
-[`backend/evals/quick/name_probe.py`](../../backend/evals/quick/name_probe.py), no OpenAI calls. 12 dishes, 3 to 4 names each, written by hand, not by pass 1. Non-branded rows were fully embedded. Results: [`runs/2026-11-30-name-probe/results.json`](../../backend/evals/quick/runs/2026-11-30-name-probe/results.json).
-
-| Rule, 10 dishes with a Survey row | Right |
-|---|---|
-| Plain dish name only | 9 (miss: omelette, an L3 M2 variant) |
-| Highest score across all names | 8 |
-| Most names agreeing | 5 |
-
-- Descriptive alternatives find US look-alikes or raw ingredients: "Steamed white rice cake" to "Rice cake" (392 kcal per 100 g against idli's 128), "Savory semolina porridge" to raw semolina.
-- Embedding "description; alternative name" lifts the right row but not past the wrong one (idli 0.692 to 0.765 against "Rice cake" at 0.814).
-- Dishes with no Survey row scored up to 0.830; right matches from 0.782. No cutoff separates them.
-- Survey alternative names are not clean names: about 1,693 of 9,647 are scope notes ("NS as to fat added"), and some are single ingredients ("cheese" on 81 dishes, "dried beans" on Idli).
-- A word-overlap accept rule (dish name shares a word with the row) accepted 8 right rows, rejected both no-row dishes, rejected rajma chawal (safe), and accepted the omelette variant. Weak: biryani passed on "chicken", not "biryani".
+Full record: [dish name probe](../../backend/evals/records/2026-11-30-name-probe.md). The plain dish name found the right Survey row for 9 of 10 dishes; adding alternative names did worse (8 by highest score, 5 by vote), because descriptive alternatives find US look-alikes or raw ingredients. Indexing Survey alternative names does not fix it, and no similarity cutoff separates right matches from dishes with no row.
 
 ## 5. Rejected
 
@@ -94,10 +82,55 @@ None matches USDA Survey's combination of cooked dishes, ingredient recipes, por
 
 Each source has its own codes and energy definitions; use one source per dish and record it, rather than mixing values. Expanding to a region means a source and catalog entries for that region. INDB and IFCT were declined on 2026-11-16.
 
-## 7. Open questions
+## 7. Review findings, 2026-11-30
 
-1. Accept the catalog trade-off (user review time for deterministic matching), or keep L3's similarity matching?
-2. Seed with Survey dishes and basics only, or require recipes for missing home staples before it is useful?
-3. Add CoFID as a second source?
-4. Alias coverage: aliases must cover what pass 1 actually writes, which only stored analyses show.
-5. Whether the catalog's reviewed mappings become the gold set for the `usda` eval.
+Seven reviewers (design, codebase accuracy, scope, naive reader, implementation readiness, structure, inventive) read this plan independently. Verdict: the direction holds, but exact lookup is not yet shown to be deterministic. Golden cases for measuring this: [`backend/evals/cases/golden-cases.md`](../../backend/evals/cases/golden-cases.md).
+
+Blockers:
+
+| Id | Finding |
+|---|---|
+| B1 | **The lookup key drifts.** Pass 1 wrote roti under 5 canonical names in 5 runs. Exact lookup can hit on one run and miss on the next, flipping the component between the catalog value and a pass-2 value: new variance. The probe used hand-written names, so it does not measure this. The only normaliser (`normalizeName` in `cmd/usda`) is in `package main` and drops non-Latin characters |
+| B2 | **No modification detector.** `ComponentDTO` has no field for "extra ghee" or "no peanuts"; `origin` describes quantity. Pass 1 may write "Dal with ghee" (a miss), "Dal" (a hit that drops the change), or split the ghee out. Options: a pass-1 field, keyword rules, or let a modifier kept in the name cause a natural miss (check on stored outputs) |
+| B3 | **Hit output undefined.** `Pass2DTO`, `UsdaEnriched`, tier-2 clarifications and the dashboard expect ingredients and one `PASS_2` row per component; `origin` has no catalog value. Suggested: a hit is one ingredient pointing at the dish row (what pass 2 returns when it keeps idli whole), plus a per-component source marker |
+| B4 | **No success targets.** No target for spread (baseline: 11% median, 68% worst), hit rate per component and per meal, hit/miss consistency across repeats, or an accuracy guard |
+
+Major findings:
+
+- **Cheaper fixes first.** Rescaling pass-2 ingredient grams to the component's grams was the baseline's first recommendation and was never tried; it alone explains the omelette's 63% spread, and it helps misses too. Then prompt rules (keep single foods whole; oil and sugar only when stated), median of 3 pass-2 runs, and whether `seed` or `temperature` is accepted. Without these numbers, question 1 in section 8 cannot be answered. The [golden set baseline](../../backend/evals/records/2026-11-30-golden-baseline.md) (2026-11-30) supports this: the largest spreads came from pass-2 grams on single components (idli 58%, chutney 41%, roti 23%) and a raw-versus-cooked branded match (ramyun), not from stated modifications.
+- **Storage.** A catalog table in the USDA database is wiped by `--expunge` or blocks it; the app database cannot reference the USDA database; `fdc_id` can change between releases. Suggested: a reviewed file in git, loaded into memory at start (like `clarifications_i18n.json`), failing start on unresolved references. An empty file switches it off.
+- **Portion precedence.** A single default weight makes min equal max, so clarifications never fire for hits. Suggested: user-stated wins; otherwise, for text, the catalog's min/typical/max replaces the model's guess; for images, keep pass-1 grams. Separately, `PortionDTO.Grams()` ignores the count range (a small fix needing no catalog).
+- **Expected gain not estimated.** A hit removes only pass-2 variance; pass-1 grams varied in 15 of 24 baseline components. Replaying stored pass-1 outputs against a draft catalog, with stored pass-2 results for misses, estimates the gain with no live calls.
+- **Scope.** 50 to 100 hand recipes is 12 to 50 hours. Version 1 can cover only the eval-case dishes; the worst offenders (idli 95%, omelette 63%, sambar 51%, chutney 40%) all have Survey rows.
+- **Hand recipes** repeat the raw-versus-cooked trap ([recipes plan](usda-survey-recipes.md) section 6); each needs a recorded cooked yield.
+- **Consistent bias replaces noise.** A wrong entry is a systematic error that a variance metric reports as success. Check each entry's kcal per 100 g against the baseline's pass-2 median before approval.
+- **Alias integrity.** Aliases unique across entries (checked at load); a never-alias list for generic words (curry, sabzi, rice); brand names are misses; the normaliser is versioned with the catalog; each entry has a default variant (omelette "NS as to fat").
+- **Review queue.** Missed names are already in `meal_analysis.decomposed_component`, so a query or `cmd/` tool is enough. LLM drafting is a live call and needs approval each time; drafts stay apart from approved entries.
+- **Observability.** Span attributes for hits and misses, and a catalog version stamped on each analysis.
+- **Docs.** L3 still lists embedding-similarity lookup as decided. If the catalog is adopted, this plan becomes canonical for dish matching and L3 shrinks to a lever entry.
+
+Ideas raised by reviewers, undecided: a folding key for spellings (aa to a, dh to d, doubled letters, plurals) applied to aliases and lookups; aliases harvested from what pass 1 actually wrote; family templates (sabzi = vegetable + oil fraction, raita = curd + addition); a pass-1 enum of catalog keys if flip rates stay high (revisits a rejected idea). All reviewers: defer CoFID; if used, never load it into `usda_foods`, where it would enter every embedding search.
+
+Suggested staging, each stage measurable:
+
+| Stage | Work | Live calls |
+|---|---|---|
+| 0 | Replay stored pass-1 outputs (65 baseline, 33 dev) against a throwaway alias list: hit rate, hit/miss consistency, whether modifiers survive in names, projected spread. Decides go or no-go | No |
+| 1 | Gram rescale and prompt sum rules, measured on the golden set | Yes, approved |
+| 2 | Catalog file, loader, normaliser, alias checks; Survey-row entries for eval dishes only | No |
+| 3 | Lookup between pass 1 and pass 2; hit as one ingredient; source marker; telemetry | No |
+| 4 | Golden-set run, catalog against baseline | Yes, approved |
+| 5 | Miss-queue tool; hand recipes with cooked yields | Drafting needs approval |
+
+## 8. Open questions and decisions
+
+1. Accept the catalog trade-off (review time for deterministic matching), or first measure the cheaper fixes (stages 0 and 1)?
+2. Lookup key and normaliser: `name`, `canonical_name` or both; folding rules; where the shared helper lives.
+3. Modification signal: pass-1 field, name as detector, or keyword rules; whether a `preparation_method` conflict or a brand forces a miss.
+4. Hit contract: one ingredient, source marker, `origin` and `similarity` values, display name from pass 1.
+5. Portion precedence by origin and input type, with a per-entry min/typical/max band.
+6. Storage: git file, reference key (`fdc_id` now, USDA codes later).
+7. Acceptance targets: spread, hit rate, hit/miss consistency, accuracy guard.
+8. Version 1 scope: eval-case dishes only, or the full seed list; whether single-ingredient Survey rows (roti) count as hits.
+9. Alias coverage must match what pass 1 actually writes, which only stored analyses show.
+10. Using the catalog as the `usda` eval gold set would let it grade itself; that eval is also ingredient-to-row, not dish-to-row.

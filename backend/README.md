@@ -20,7 +20,7 @@ High-performance, idiomatic Go API service for user health tracking, USDA-ground
 - `internal/dashboard/`: Analysis-history operator dashboard.
 - `internal/telemetry/`: OpenTelemetry initialization and tracing spans.
 - `migrations/`: Versioned SQL migrations for both application (`migrations/calorify`) and USDA databases (`migrations/usda`).
-- `evals/`: Eval case files (`meal-analysis.cases.json`, `usda-resolver.cases.json`) and dated evaluation records. No harness exists yet; see the [evals plan](../docs/plans/meal-analysis-evals.md).
+- `evals/`: Eval case files (`cases/`), dated evaluation records (`records/`) and standalone eval scripts (`quick/`). No harness exists yet; see the [evals plan](../docs/plans/meal-analysis-evals.md).
 
 ## Quickstart
 

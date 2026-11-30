@@ -45,4 +45,4 @@ The method is stored and sent to pass 2. It is not used to filter the USDA searc
 | `llm_call.stage` | `PASS_1`, `PASS_2` | |
 | `Clarification.type` | `QUANTITY`, `INGREDIENT_ALTERNATIVE`, `PREPARATION_METHOD` | Only `QUANTITY` is generated |
 
-Retired values that may appear in old rows or in `evals/meal-analysis.cases.json` v3: portion kinds `COUNT` and `AMOUNT`, and lowercase origins `user_text` and `model_inferred`.
+Retired values that may appear in old rows or in `evals/cases/meal-analysis.cases.json` v3: portion kinds `COUNT` and `AMOUNT`, and lowercase origins `user_text` and `model_inferred`.

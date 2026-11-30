@@ -18,7 +18,7 @@ Scope: `backend/internal/analysis/` pipeline latency. No pass-1/pass-2 merge; tw
 | L4 model split, L5 output trim | Not started; both need the evals first |
 | Production re-measure | Not done since the split and the effort change |
 
-Before-and-after records: [pass-2 split evaluation](../../backend/evals/pass2-per-component-split-evaluation.md). The 5 s target applies to cache or recipe hits and is not a hard limit.
+Before-and-after records: [pass-2 split evaluation](../../backend/evals/records/2026-11-17-pass2-per-component-split.md). The 5 s target applies to cache or recipe hits and is not a hard limit.
 
 ## 1. Objective
 
@@ -41,7 +41,7 @@ The two LLM calls are 96% of wall clock. USDA hydration is already sub-second af
 
 ## 2. Constraints and standing rules
 
-- **No pass merge.** Two-pass decomposition stays. (User decision, 2026-11-14; backed by the recorded one-call experiment: 28/36 vs 36/36 fixture reliability, see [backend/evals/luna-one-call-meal-analysis-evaluation.md](../../backend/evals/luna-one-call-meal-analysis-evaluation.md).)
+- **No pass merge.** Two-pass decomposition stays. (User decision, 2026-11-14; backed by the recorded one-call experiment: 28/36 vs 36/36 fixture reliability, see [backend/evals/records/2026-09-02-luna-one-call.md](../../backend/evals/records/2026-09-02-luna-one-call.md).)
 - **No live model calls without an explicit request.** The evals make direct provider calls, but each live recording is approved by the user; scoring is offline.
 - **Eval harness is absent.** The design is in the [Meal-Analysis Evals plan](meal-analysis-evals.md): four independent evals (`pass1`, `pass2`, `usda`, `e2e`). Historical baselines from the removed harness (2026-11-01): meal eval 20/36 runs passing, 89.1% hard assertions; USDA resolver top-1 89/115. Any output-affecting change (L3, L4, L5, reasoning effort) is judged with that harness.
 - **Mentorship split (backend/AGENTS.md).** The user writes core logic: DDL, DTOs, pipeline code, cache design decisions. The agent handles mechanical work when asked: instrumentation plumbing, dashboards, eval-harness tooling, docs.

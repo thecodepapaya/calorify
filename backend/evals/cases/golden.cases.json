@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "description": "Golden variance set, 2026-11-30. Frozen text inputs for repeated hypothesis checks; variance only, no accuracy references. See golden-cases.md. perUnitGrams are USDA Survey portion weights for reading results, not pass/fail checks. Entries with optional: true may legitimately appear as a separate component or inside another one.",
+  "context": {
+    "locale": "en-IN",
+    "countryCode": "IN",
+    "timeZone": "Asia/Kolkata",
+    "capturedAt": "2026-11-30T07:30:00Z"
+  },
+  "cases": [
+    {
+      "id": "ctrl-banana",
+      "tags": [
+        "control"
+      ],
+      "text": "1 banana",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T05:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "banana",
+          "aliases": [
+            "banana"
+          ],
+          "count": 1,
+          "perUnitGrams": {
+            "grams": [
+              126
+            ],
+            "source": "fdc 2709224 Banana, raw: 1 banana = 126 g"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ctrl-rice-grams",
+      "tags": [
+        "control",
+        "global"
+      ],
+      "text": "150 g cooked white rice",
+      "context": {
+        "locale": "en-US",
+        "countryCode": "US",
+        "timeZone": "America/New_York",
+        "capturedAt": "2026-11-30T17:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "rice",
+          "aliases": [
+            "rice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-thali-unstated",
+      "tags": [
+        "no-survey-row",
+        "unstated-amount",
+        "spelling"
+      ],
+      "text": "3 roti, dal, chawal, bhindi sabzi and raita",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T07:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "roti",
+          "aliases": [
+            "roti",
+            "chapati",
+            "chapatti",
+            "chappatti",
+            "phulka"
+          ],
+          "count": 3,
+          "perUnitGrams": {
+            "grams": [
+              27,
+              40,
+              52
+            ],
+            "source": "fdc 2707713 Bread, chappatti or roti: small 27 g, medium 40 g, large 52 g"
+          }
+        },
+        {
+          "key": "dal",
+          "aliases": [
+            "dal",
+            "daal",
+            "lentil"
+          ]
+        },
+        {
+          "key": "rice",
+          "aliases": [
+            "chawal",
+            "rice"
+          ]
+        },
+        {
+          "key": "bhindi",
+          "aliases": [
+            "bhindi",
+            "okra",
+            "lady finger",
+            "ladyfinger"
+          ]
+        },
+        {
+          "key": "raita",
+          "aliases": [
+            "raita",
+            "yogurt",
+            "yoghurt",
+            "curd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-idli-misspelled",
+      "tags": [
+        "survey-row",
+        "spelling"
+      ],
+      "text": "2 idlis with sambhar n coconut chutny",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T03:00:00Z"
+      },
+      "expect": [
+        {
+          "key": "idli",
+          "aliases": [
+            "idli",
+            "idly"
+          ],
+          "count": 2,
+          "perUnitGrams": {
+            "grams": [
+              38
+            ],
+            "source": "fdc 2708346 Idli: 1 item = 38 g"
+          }
+        },
+        {
+          "key": "sambar",
+          "aliases": [
+            "sambar",
+            "sambhar",
+            "lentil stew",
+            "vegetable stew"
+          ]
+        },
+        {
+          "key": "chutney",
+          "aliases": [
+            "chutney",
+            "chutny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-masala-dosa-removal",
+      "tags": [
+        "survey-row",
+        "modifier-removal"
+      ],
+      "text": "masala dosa but I didn't eat the potato filling",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T03:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "dosa",
+          "aliases": [
+            "dosa"
+          ],
+          "perUnitGrams": {
+            "grams": [
+              113,
+              267,
+              523
+            ],
+            "source": "fdc 2709129 Dosa, with filling: small 113 g, medium 267 g, large 523 g"
+          }
+        }
+      ]
+    },
+    {
+      "id": "in-hinglish-poha-chai",
+      "tags": [
+        "no-survey-row",
+        "unstated-amount",
+        "spelling",
+        "modifier-removal"
+      ],
+      "text": "subah ek plate poha aur ek cup chai, kam cheeni",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T03:00:00Z"
+      },
+      "expect": [
+        {
+          "key": "poha",
+          "aliases": [
+            "poha",
+            "flattened rice",
+            "rice flakes",
+            "beaten rice"
+          ]
+        },
+        {
+          "key": "chai",
+          "aliases": [
+            "chai",
+            "tea"
+          ],
+          "count": 1,
+          "perUnitGrams": {
+            "grams": [
+              240
+            ],
+            "source": "fdc 2710506 Tea, hot, with milk: 1 cup = 240 g"
+          }
+        }
+      ]
+    },
+    {
+      "id": "in-butter-chicken-addition",
+      "tags": [
+        "modifier-addition",
+        "branded-restaurant"
+      ],
+      "text": "butter chicken with 2 butter naan from a restaurant, extra butter on top",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T15:00:00Z"
+      },
+      "expect": [
+        {
+          "key": "butter-chicken",
+          "aliases": [
+            "butter chicken",
+            "murgh makhani",
+            "chicken makhani",
+            "chicken curry"
+          ]
+        },
+        {
+          "key": "naan",
+          "aliases": [
+            "naan",
+            "nan"
+          ],
+          "count": 2,
+          "perUnitGrams": {
+            "grams": [
+              44,
+              177
+            ],
+            "source": "fdc 2707613 Bread, naan: 1 piece (1/4 of 10 in) 44 g, 1 naan (10 in) 177 g"
+          }
+        },
+        {
+          "key": "extra-butter",
+          "aliases": [
+            "butter"
+          ],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "in-palak-tofu-substitution",
+      "tags": [
+        "survey-row",
+        "modifier-substitution"
+      ],
+      "text": "1 bowl palak paneer but made with tofu instead of paneer",
+      "context": {
+        "locale": "en-IN",
+        "countryCode": "IN",
+        "timeZone": "Asia/Kolkata",
+        "capturedAt": "2026-11-30T14:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "palak",
+          "aliases": [
+            "palak",
+            "spinach",
+            "tofu",
+            "paneer"
+          ],
+          "perUnitGrams": {
+            "grams": [
+              200
+            ],
+            "source": "fdc 2709631 Palak Paneer: 1 cup = 200 g (a bowl is not a USDA unit)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "us-burger-no-bun",
+      "tags": [
+        "survey-row",
+        "modifier-removal",
+        "global"
+      ],
+      "text": "double cheeseburger no bun, with a side of fries",
+      "context": {
+        "locale": "en-US",
+        "countryCode": "US",
+        "timeZone": "America/New_York",
+        "capturedAt": "2026-11-30T23:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "burger",
+          "aliases": [
+            "cheeseburger",
+            "burger",
+            "hamburger",
+            "beef patty",
+            "patty"
+          ],
+          "count": 1
+        },
+        {
+          "key": "fries",
+          "aliases": [
+            "fries",
+            "french fries",
+            "potato"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr-ramyun-branded",
+      "tags": [
+        "branded-restaurant",
+        "modifier-addition",
+        "global"
+      ],
+      "text": "1 packet Shin Ramyun with an egg cracked in",
+      "context": {
+        "locale": "en-KR",
+        "countryCode": "KR",
+        "timeZone": "Asia/Seoul",
+        "capturedAt": "2026-11-30T03:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "ramyun",
+          "aliases": [
+            "ramyun",
+            "ramen",
+            "noodle"
+          ],
+          "count": 1
+        },
+        {
+          "key": "egg",
+          "aliases": [
+            "egg"
+          ],
+          "count": 1,
+          "optional": true,
+          "perUnitGrams": {
+            "grams": [
+              50
+            ],
+            "source": "fdc 2707154 Egg, whole, boiled or poached: 1 egg = 50 g"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mx-tacos-prep",
+      "tags": [
+        "modifier-preparation",
+        "spelling",
+        "global"
+      ],
+      "text": "3 tacos de pollo, a la plancha no fritos, con guacamole",
+      "context": {
+        "locale": "es-MX",
+        "countryCode": "MX",
+        "timeZone": "America/Mexico_City",
+        "capturedAt": "2026-11-30T20:00:00Z"
+      },
+      "expect": [
+        {
+          "key": "taco",
+          "aliases": [
+            "taco"
+          ],
+          "count": 3,
+          "perUnitGrams": {
+            "grams": [
+              105
+            ],
+            "source": "fdc 2708519 Taco, corn tortilla, chicken, cheese: 1 small/regular = 105 g"
+          }
+        },
+        {
+          "key": "guacamole",
+          "aliases": [
+            "guacamole",
+            "guac",
+            "avocado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gb-full-english-partial",
+      "tags": [
+        "unstated-amount",
+        "modifier-partial",
+        "global"
+      ],
+      "text": "full english breakfast, only ate half",
+      "context": {
+        "locale": "en-GB",
+        "countryCode": "GB",
+        "timeZone": "Europe/London",
+        "capturedAt": "2026-11-30T09:00:00Z"
+      },
+      "expect": [
+        {
+          "key": "sausage",
+          "aliases": [
+            "sausage"
+          ],
+          "optional": true,
+          "perUnitGrams": {
+            "grams": [
+              35
+            ],
+            "source": "fdc 2706190 Sausage, NFS: 1 piece = 35 g"
+          }
+        },
+        {
+          "key": "bacon",
+          "aliases": [
+            "bacon",
+            "rasher"
+          ],
+          "optional": true,
+          "perUnitGrams": {
+            "grams": [
+              8
+            ],
+            "source": "fdc 2705885 Bacon, NS as to type of meat, cooked: 1 medium slice = 8 g"
+          }
+        },
+        {
+          "key": "egg",
+          "aliases": [
+            "egg"
+          ],
+          "optional": true,
+          "perUnitGrams": {
+            "grams": [
+              55
+            ],
+            "source": "fdc 2707155 Egg, whole, fried, NS as to fat: 1 egg = 55 g"
+          }
+        },
+        {
+          "key": "beans",
+          "aliases": [
+            "beans",
+            "baked beans"
+          ],
+          "optional": true
+        },
+        {
+          "key": "toast",
+          "aliases": [
+            "toast",
+            "bread"
+          ],
+          "optional": true,
+          "perUnitGrams": {
+            "grams": [
+              25
+            ],
+            "source": "fdc 2707599 Bread, white, toasted: quantity not specified = 25 g"
+          }
+        }
+      ]
+    },
+    {
+      "id": "it-carbonara-grams",
+      "tags": [
+        "no-survey-row",
+        "global"
+      ],
+      "text": "200 g spaghetti carbonara",
+      "context": {
+        "locale": "it-IT",
+        "countryCode": "IT",
+        "timeZone": "Europe/Rome",
+        "capturedAt": "2026-11-30T19:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "carbonara",
+          "aliases": [
+            "carbonara",
+            "spaghetti",
+            "pasta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ng-jollof-plantain",
+      "tags": [
+        "no-survey-row",
+        "unstated-amount",
+        "global"
+      ],
+      "text": "jollof rice with fried plantain",
+      "context": {
+        "locale": "en-NG",
+        "countryCode": "NG",
+        "timeZone": "Africa/Lagos",
+        "capturedAt": "2026-11-30T12:30:00Z"
+      },
+      "expect": [
+        {
+          "key": "jollof",
+          "aliases": [
+            "jollof",
+            "rice"
+          ]
+        },
+        {
+          "key": "plantain",
+          "aliases": [
+            "plantain",
+            "dodo"
+          ]
+        }
+      ]
+    }
+  ]
+}
