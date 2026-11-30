@@ -58,7 +58,7 @@ Menu calorie values are for accuracy references in evals (a band per dish across
 | Splitting additions into components; signed components | Recorded in [L3](meal-analysis-latency-optimization.md#decided-user-2026-11-17) |
 | Restaurant menu calories as catalog values | Section 3 |
 
-## 6. Other sources
+## 6. Other food composition sources
 
 European food composition databases, as alternatives or second sources for dishes USDA lacks (not checked for current versions or licences):
 
@@ -72,7 +72,27 @@ European food composition databases, as alternatives or second sources for dishe
 | Frida | Denmark | Limited | Free |
 | Open Food Facts | Global | Label ingredients only (branded) | ODbL |
 
-Each has its own codes and energy definitions; use one source per dish and record it, rather than mixing values. INDB and IFCT were declined on 2026-11-16.
+Asian and African databases (same caveat). Most are small, cover raw ingredients rather than dishes, and ship as PDF or Excel. The FAO/INFOODS site links to most national tables.
+
+| Database | Region | Size | Dishes | Licence |
+|---|---|---|---|---|
+| IFCT 2017 (NIN) | India | about 530 foods | No, raw foods only | Paid; declined |
+| INDB | India | about 1,000 recipes | Yes | No licence file; declined |
+| Bangladesh FCT 2013 (FAO/INFOODS) | Bangladesh | about 380 foods | A few | Free |
+| Pakistan, Sri Lanka tables | South Asia | Small | Few | Pakistan's dates from 2001 |
+| Standard Tables of Food Composition, 8th edition (MEXT) | Japan | about 2,500 foods | Some prepared dishes | Free |
+| Korean Food Composition Table (RDA) | Korea | about 3,000 foods | Yes, Korean dishes | Free |
+| China Food Composition Tables (China CDC) | China | Large | Some | Paid book |
+| HPB nutrient database | Singapore | A few thousand items | Yes, hawker dishes including Indian ones (prata, briyani, thosai) | Free to search; reuse terms unclear |
+| ASEAN, MyFCD, INMU | Southeast Asia | Medium | Some | Mixed formats |
+| West African FCT 2019 (FAO/INFOODS) | West Africa | about 1,000 foods | Some mixed dishes | Free |
+| Kenya FCT 2018 (FAO) | Kenya | about 800 foods | Some recipes | Free |
+| Tanzania FCT | Tanzania | about 400 foods | Few | Free |
+| SAFOODS (SAMRC) | South Africa | Large | Yes, recipes | Paid licence |
+
+None matches USDA Survey's combination of cooked dishes, ingredient recipes, portion weights and structured download. For Indian home food, the outside options are CoFID's South Asian dishes and Singapore's hawker dishes; otherwise recipes written from USDA base foods.
+
+Each source has its own codes and energy definitions; use one source per dish and record it, rather than mixing values. Expanding to a region means a source and catalog entries for that region. INDB and IFCT were declined on 2026-11-16.
 
 ## 7. Open questions
 
