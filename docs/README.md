@@ -29,6 +29,7 @@ Central index for Calorify system architecture, component documentation, technic
 - [Backend Documentation Index](../backend/docs/README.md) — Index of backend-specific guides and references.
 - [Model & Resolver Evals](../backend/evals/README.md) — Eval case files and dated evaluation records.
 - [USDA Database Tool](../backend/docs/usda-database.md) — Commands for loading, embedding and correcting the USDA reference database.
+- [USDA Raw Data Guide](../backend/docs/usda-raw-data-guide.md) — What the FoodData Central source files contain and how their records link.
 - [Meal-Analysis Enum Reference](../backend/docs/meal-analysis-enums.md) — Enum values in the model schemas and stored records.
 - [Observability & Telemetry](../backend/docs/observability.md) — OpenTelemetry tracing, the `llm_call` table, and the analysis-history dashboard.
 - [Translation Regeneration](../app/shared_packages/i18n/README.md) — Localization management and safe `slang` update procedures.

@@ -2,7 +2,7 @@
 
 Status: design agreed 2026-11-17; DDL not written. Open points in section 8.
 Scope: storing the recipes of USDA Survey (FNDDS) dishes in the USDA database, and the `cmd/usda` changes that load them.
-Related: [latency plan L3](meal-analysis-latency-optimization.md#l3-pass-2-recipe-table) (the feature that reads this table), [USDA Database Tool](../../backend/docs/usda-database.md), [USDA raw data guide](../../backend/raw_data/usda-raw-data-guide.md).
+Related: [latency plan L3](meal-analysis-latency-optimization.md#l3-pass-2-recipe-table) (the feature that reads this table), [USDA Database Tool](../../backend/docs/usda-database.md), [USDA raw data guide](../../backend/docs/usda-raw-data-guide.md).
 
 ## 1. Purpose
 

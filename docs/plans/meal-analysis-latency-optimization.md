@@ -333,7 +333,7 @@ Quantities:
 |---|---|---|
 | Q1 | Which unit weight wins | Pass 1 guessed 70 g and 100 g per omelette on identical input. The recipe says 55 g per egg and 110 g by default. Taking the recipe's weight removes that variance; taking pass 1's keeps it |
 | Q2 | Unit names do not line up | Pass 1 says "2 omelettes"; the recipe's units are "1 egg" and "1 cup". Matching a stated unit to a recipe portion is free-text matching |
-| Q3 | Raw recipe weight is not dish weight | Recipe lines are raw inputs. 816 dishes record a moisture change, so ingredient grams do not sum to the cooked weight pass 1 estimates |
+| Q3 | Raw recipe weight is not dish weight | Recipe lines are raw inputs. 976 dishes record a non-zero moisture change, so ingredient grams do not sum to the cooked weight pass 1 estimates |
 | Q4 | Source of the totals | The finished dish has its own per-100 g nutrients. Using those avoids Q3; summing scaled ingredients does not |
 | Q5 | Ranges | Pass 2 gives min and max per ingredient, and clarifications depend on them. A recipe gives single values, so ranges must come from the pass-1 portion range |
 

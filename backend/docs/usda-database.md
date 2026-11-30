@@ -2,7 +2,7 @@
 
 How to build and maintain the USDA reference database (`usda_foods`) with `cmd/usda`.
 
-The meal-analysis pipeline matches every ingredient against this database, so it must be loaded and embedded before analyses can run.
+The meal-analysis pipeline matches every ingredient against this database, so it must be loaded and embedded before analyses can run. The source files are described in the [USDA Raw Data Guide](usda-raw-data-guide.md).
 
 ## Quick start
 
