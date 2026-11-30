@@ -145,7 +145,7 @@ To do, after the DDL:
 6. **Foundation versus SR Legacy values**: where a linked row's value differs from the one USDA used, the ingredient sum drifts from the dish total (section 6). Decide whether that is acceptable or whether totals always come from the dish.
 7. **Nested recipes** (L3 C1): one level covers 730 dishes fully; 1,848 nest two or more levels (section 2). Decide whether to expand one level and treat deeper sub-recipes as single ingredients, or expand fully.
 
-8. **Dish hits before pass 2** (latency L3): pass 1 → match the component to a dish → on a hit use the dish's macros, else pass 2. Undecided: how a match is accepted (L3 M1) and how user modifications are handled. Additions can be split into their own components; removals, substitutions, preparation changes and partial amounts cannot, and "any modification forces pass 2" is the only rule that covers all of them. Before deciding, measure offline on stored analyses: the hit rate, and how often components are modified. Parked until the evals are done.
+8. **Dish hits before pass 2** (latency L3): pass 1 → match the component to a dish → on a hit use the dish's macros, else pass 2. Undecided: how a match is accepted (L3 M1) and how user modifications are handled. "Any modification forces pass 2" is the remaining candidate; two alternatives were rejected (L3 M7). Before deciding, measure offline on stored analyses: the hit rate, and how often components are modified. Parked until the evals are done.
 
 Settled after review (2026-11-17):
 

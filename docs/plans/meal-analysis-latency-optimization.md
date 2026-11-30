@@ -283,7 +283,7 @@ Closed 2026-11-14: both prompts are under the cache floor, so there is nothing t
 
 ### L3. Pass-2 recipe table
 
-Status: draft for discussion (2026-11-17). Replaces the earlier "pass-2 recipe cache" idea: a fixed table of known recipes, not a cache of past pass-2 outputs.
+Status: draft for discussion (2026-11-17). An alternative to similarity matching, a reviewed dish catalog with exact alias lookup, is in the [dish catalog plan](dish-catalog.md) (2026-11-30). Replaces the earlier "pass-2 recipe cache" idea: a fixed table of known recipes, not a cache of past pass-2 outputs.
 
 Intent: when a pass-1 component matches a known recipe, take its ingredients from the table and skip that component's pass-2 call. This saves the call's cost on every hit. It saves wall time only when every component of the meal hits, because pass-2 calls run in parallel and the slowest one sets the time.
 
@@ -293,6 +293,9 @@ Intent: when a pass-1 component matches a known recipe, take its ingredients fro
 - Lookup is by embedding similarity on the component name, the same way ingredients are matched today.
 - A component with no match goes through pass 2 as it does now.
 - Handling of incorrect matches is deferred, but must be settled before this ships (case M1).
+- Rejected for M7 (2026-11-30), as too tricky to get right:
+  - Splitting additions into their own pass-1 components ("roti with extra ghee" to roti + ghee). Pass 1 must tell an extra from a dish's own ingredient (USDA dal already has 4 g of butter oil), and must not start splitting dish names such as "butter chicken", which would move the idli whole-or-split variance into pass 1.
+  - Signed components ("roti without butter" to roti + negative butter). The amount removed must come from the dish's recipe line, not a pass-1 guess, so it needs line matching and raw-to-cooked scaling; it also flips ranges and clarifications, and preparation changes are still not covered.
 
 #### Source data
 

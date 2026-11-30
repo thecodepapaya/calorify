@@ -9,7 +9,7 @@ Eval case files and dated evaluation records for meal analysis and USDA matching
 
 ## Quick Evals
 
-[`quick/`](quick/) holds a small standalone script that replays the pipeline's model calls and USDA matching without running the backend: end to end, pass 2 on frozen components, and USDA matching. It is a probe of the current state, not the planned harness. Usage is at the end of the [baseline evaluation](pipeline-baseline-evaluation-2026-11-17.md).
+[`quick/`](quick/) holds a small standalone script that replays the pipeline's model calls and USDA matching without running the backend: end to end, pass 2 on frozen components, and USDA matching. It is a probe of the current state, not the planned harness. `quick/name_probe.py` tests dish-name matching against USDA rows without model calls; see the [dish catalog plan](../../docs/plans/dish-catalog.md). Usage is at the end of the [baseline evaluation](pipeline-baseline-evaluation-2026-11-17.md).
 
 ## Historical Evaluation Records
 

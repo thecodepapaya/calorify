@@ -1,0 +1,2186 @@
+[
+ {
+  "case": {
+   "dish": "idli",
+   "expect": 2708346,
+   "names": [
+    "Idli",
+    "Steamed white rice cake",
+    "Rice and lentil cake, steamed",
+    "Idli, rice and black gram, steamed"
+   ]
+  },
+  "names": [
+   {
+    "name": "Idli",
+    "top": [
+     {
+      "fdc_id": 2708346,
+      "description": "Idli",
+      "kcal_per_100g": 128,
+      "sim": 0.8748387395951376
+     },
+     {
+      "fdc_id": 2709128,
+      "description": "Upma",
+      "kcal_per_100g": 87,
+      "sim": 0.7458547495344164
+     },
+     {
+      "fdc_id": 2709130,
+      "description": "Vada",
+      "kcal_per_100g": 266,
+      "sim": 0.7143008964483791
+     },
+     {
+      "fdc_id": 2709553,
+      "description": "Lefse",
+      "kcal_per_100g": 218,
+      "sim": 0.7108953171435832
+     },
+     {
+      "fdc_id": 2708162,
+      "description": "Rice cake",
+      "kcal_per_100g": 392,
+      "sim": 0.7096763349352899
+     }
+    ],
+    "right": {
+     "description": "Idli",
+     "sim": 0.8748387395951376,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8748386810390643,
+    "right_best_alt": {
+     "sim": 0.8748386810390643,
+     "text": "Idli"
+    }
+   },
+   {
+    "name": "Steamed white rice cake",
+    "top": [
+     {
+      "fdc_id": 2708162,
+      "description": "Rice cake",
+      "kcal_per_100g": 392,
+      "sim": 0.8137047381423238
+     },
+     {
+      "fdc_id": 169712,
+      "description": "Rice, white, steamed, Chinese restaurant",
+      "kcal_per_100g": 151,
+      "sim": 0.8104308652910709
+     },
+     {
+      "fdc_id": 2708422,
+      "description": "Rice, white, cooked, glutinous",
+      "kcal_per_100g": 96,
+      "sim": 0.7886296023694114
+     },
+     {
+      "fdc_id": 2708345,
+      "description": "Cake made with glutinous rice",
+      "kcal_per_100g": 279,
+      "sim": 0.7717288314671924
+     },
+     {
+      "fdc_id": 2707874,
+      "description": "Snack cake, white",
+      "kcal_per_100g": 374,
+      "sim": 0.7703833906804816
+     }
+    ],
+    "right": {
+     "description": "Idli",
+     "sim": 0.6919209428813852,
+     "rank": 230
+    },
+    "right_desc_only_local": 0.6919209487309815,
+    "right_best_alt": {
+     "sim": 0.7645722576283136,
+     "text": "Idli; Indian steamed rice cake"
+    }
+   },
+   {
+    "name": "Rice and lentil cake, steamed",
+    "top": [
+     {
+      "fdc_id": 2708162,
+      "description": "Rice cake",
+      "kcal_per_100g": 392,
+      "sim": 0.7913263740589552
+     },
+     {
+      "fdc_id": 2708348,
+      "description": "Cake made with glutinous rice and dried beans",
+      "kcal_per_100g": 185,
+      "sim": 0.7602873967022659
+     },
+     {
+      "fdc_id": 2705685,
+      "description": "Pudding, rice",
+      "kcal_per_100g": 108,
+      "sim": 0.7593465093693136
+     },
+     {
+      "fdc_id": 168783,
+      "description": "Puddings, rice, dry mix",
+      "kcal_per_100g": 376,
+      "sim": 0.7581904448697142
+     },
+     {
+      "fdc_id": 2708345,
+      "description": "Cake made with glutinous rice",
+      "kcal_per_100g": 279,
+      "sim": 0.7534149860751943
+     }
+    ],
+    "right": {
+     "description": "Idli",
+     "sim": 0.6894893790508994,
+     "rank": 245
+    },
+    "right_desc_only_local": 0.6894890710711784,
+    "right_best_alt": {
+     "sim": 0.7526368231940954,
+     "text": "Idli; Indian steamed rice cake"
+    }
+   },
+   {
+    "name": "Idli, rice and black gram, steamed",
+    "top": [
+     {
+      "fdc_id": 2708994,
+      "description": "Black beans and white rice",
+      "kcal_per_100g": 160,
+      "sim": 0.73645676129242
+     },
+     {
+      "fdc_id": 2709035,
+      "description": "Black beans and brown rice",
+      "kcal_per_100g": 158,
+      "sim": 0.7309606807513603
+     },
+     {
+      "fdc_id": 169712,
+      "description": "Rice, white, steamed, Chinese restaurant",
+      "kcal_per_100g": 151,
+      "sim": 0.7264286183885098
+     },
+     {
+      "fdc_id": 2708990,
+      "description": "Beans and white rice",
+      "kcal_per_100g": 164,
+      "sim": 0.721749784373018
+     },
+     {
+      "fdc_id": 2705685,
+      "description": "Pudding, rice",
+      "kcal_per_100g": 108,
+      "sim": 0.7145881224380943
+     }
+    ],
+    "right": {
+     "description": "Idli",
+     "sim": 0.783101973061808,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.7831022641048048,
+    "right_best_alt": {
+     "sim": 0.7987304852335877,
+     "text": "Idli; Indian steamed rice cake"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2708346,
+     "description": "Idli",
+     "kcal_per_100g": 128,
+     "sim": 0.8748387395951376
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2708346,
+     "description": "Idli",
+     "kcal_per_100g": 128,
+     "sim": 0.8748387395951376
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2708162,
+     "description": "Rice cake",
+     "kcal_per_100g": 392,
+     "sim": 0.8137047381423238
+    },
+    "verdict": "wrong"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "dal",
+   "expect": 2707427,
+   "names": [
+    "Dal",
+    "Lentils, cooked, Indian style",
+    "Yellow lentil curry",
+    "Dal, yellow lentils, cooked"
+   ]
+  },
+  "names": [
+   {
+    "name": "Dal",
+    "top": [
+     {
+      "fdc_id": 2707427,
+      "description": "Dal",
+      "kcal_per_100g": 145,
+      "sim": 0.8916886915800183
+     },
+     {
+      "fdc_id": 2707423,
+      "description": "Lentils, NFS",
+      "kcal_per_100g": 166,
+      "sim": 0.7360658173686959
+     },
+     {
+      "fdc_id": 172420,
+      "description": "Lentils, raw",
+      "kcal_per_100g": 352,
+      "sim": 0.7340286938278052
+     },
+     {
+      "fdc_id": 2708377,
+      "description": "Millet",
+      "kcal_per_100g": 118,
+      "sim": 0.7324275996159123
+     },
+     {
+      "fdc_id": 2707431,
+      "description": "Lentil curry",
+      "kcal_per_100g": 111,
+      "sim": 0.7286157625643943
+     }
+    ],
+    "right": {
+     "description": "Dal",
+     "sim": 0.8916886915800183,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8916886129680335,
+    "right_best_alt": {
+     "sim": 0.8916886129680335,
+     "text": "Dal"
+    }
+   },
+   {
+    "name": "Lentils, cooked, Indian style",
+    "top": [
+     {
+      "fdc_id": 172421,
+      "description": "Lentils, mature seeds, cooked, boiled, without salt",
+      "kcal_per_100g": 116,
+      "sim": 0.8417424778326466
+     },
+     {
+      "fdc_id": 175254,
+      "description": "Lentils, mature seeds, cooked, boiled, with salt",
+      "kcal_per_100g": 114,
+      "sim": 0.8394503571568702
+     },
+     {
+      "fdc_id": 2707426,
+      "description": "Lentils, from canned",
+      "kcal_per_100g": 166,
+      "sim": 0.8184041976929641
+     },
+     {
+      "fdc_id": 172420,
+      "description": "Lentils, raw",
+      "kcal_per_100g": 352,
+      "sim": 0.818056691769282
+     },
+     {
+      "fdc_id": 168551,
+      "description": "Lentils, sprouted, cooked, stir-fried, with salt",
+      "kcal_per_100g": 101,
+      "sim": 0.8179110044864338
+     }
+    ],
+    "right": {
+     "description": "Dal",
+     "sim": 0.677517721636161,
+     "rank": 770
+    },
+    "right_desc_only_local": 0.6775176436109578,
+    "right_best_alt": {
+     "sim": 0.7734334893867788,
+     "text": "Dal; lentils, peas or beans"
+    }
+   },
+   {
+    "name": "Yellow lentil curry",
+    "top": [
+     {
+      "fdc_id": 2707431,
+      "description": "Lentil curry",
+      "kcal_per_100g": 111,
+      "sim": 0.8498430221619133
+     },
+     {
+      "fdc_id": 2707432,
+      "description": "Lentil curry with rice",
+      "kcal_per_100g": 118,
+      "sim": 0.816603254282282
+     },
+     {
+      "fdc_id": 2707462,
+      "description": "Soup, lentil",
+      "kcal_per_100g": 60,
+      "sim": 0.7789290340455719
+     },
+     {
+      "fdc_id": 2710067,
+      "description": "Vegetable curry",
+      "kcal_per_100g": 86,
+      "sim": 0.7609514024142281
+     },
+     {
+      "fdc_id": 2644283,
+      "description": "Lentils, dry",
+      "kcal_per_100g": 351,
+      "sim": 0.7528270124812174
+     }
+    ],
+    "right": {
+     "description": "Dal",
+     "sim": 0.6991164631538689,
+     "rank": 49
+    },
+    "right_desc_only_local": 0.6991166252744038,
+    "right_best_alt": {
+     "sim": 0.752597730885078,
+     "text": "Dal; lentils, peas or beans"
+    }
+   },
+   {
+    "name": "Dal, yellow lentils, cooked",
+    "top": [
+     {
+      "fdc_id": 172421,
+      "description": "Lentils, mature seeds, cooked, boiled, without salt",
+      "kcal_per_100g": 116,
+      "sim": 0.7947517602156672
+     },
+     {
+      "fdc_id": 175254,
+      "description": "Lentils, mature seeds, cooked, boiled, with salt",
+      "kcal_per_100g": 114,
+      "sim": 0.7938640117645489
+     },
+     {
+      "fdc_id": 2709870,
+      "description": "Yellow string beans, cooked",
+      "kcal_per_100g": 50,
+      "sim": 0.7812154032248795
+     },
+     {
+      "fdc_id": 2707389,
+      "description": "Mung beans, cooked",
+      "kcal_per_100g": 156,
+      "sim": 0.7795142198188542
+     },
+     {
+      "fdc_id": 2708420,
+      "description": "Yellow rice, cooked, no added fat",
+      "kcal_per_100g": 88,
+      "sim": 0.7736957939034249
+     }
+    ],
+    "right": {
+     "description": "Dal",
+     "sim": 0.7720142173685035,
+     "rank": 8
+    },
+    "right_desc_only_local": 0.7720143938128133,
+    "right_best_alt": {
+     "sim": 0.8025871169653496,
+     "text": "Dal; lentils, peas or beans"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2707427,
+     "description": "Dal",
+     "kcal_per_100g": 145,
+     "sim": 0.8916886915800183
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2707427,
+     "description": "Dal",
+     "kcal_per_100g": 145,
+     "sim": 0.8916886915800183
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 172421,
+     "description": "Lentils, mature seeds, cooked, boiled, without salt",
+     "kcal_per_100g": 116,
+     "sim": 0.8417424778326466
+    },
+    "verdict": "wrong"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "roti",
+   "expect": 2707713,
+   "names": [
+    "Roti",
+    "Chapati",
+    "Whole wheat flatbread",
+    "Bread, roti, whole wheat, cooked"
+   ]
+  },
+  "names": [
+   {
+    "name": "Roti",
+    "top": [
+     {
+      "fdc_id": 2707713,
+      "description": "Bread, chappatti or roti",
+      "kcal_per_100g": 299,
+      "sim": 0.8360730429218657
+     },
+     {
+      "fdc_id": 2707715,
+      "description": "Bread, paratha",
+      "kcal_per_100g": 326,
+      "sim": 0.7879822904968754
+     },
+     {
+      "fdc_id": 171844,
+      "description": "Bread, chapati or roti, plain, commercially prepared",
+      "kcal_per_100g": 297,
+      "sim": 0.7876697272467019
+     },
+     {
+      "fdc_id": 2707613,
+      "description": "Bread, naan",
+      "kcal_per_100g": 311,
+      "sim": 0.7820387792095279
+     },
+     {
+      "fdc_id": 2707714,
+      "description": "Bread, puri",
+      "kcal_per_100g": 409,
+      "sim": 0.7816717679288375
+     }
+    ],
+    "right": {
+     "description": "Bread, chappatti or roti",
+     "sim": 0.8360730429218657,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8360732827762737,
+    "right_best_alt": {
+     "sim": 0.8360732827762737,
+     "text": "Bread, chappatti or roti"
+    }
+   },
+   {
+    "name": "Chapati",
+    "top": [
+     {
+      "fdc_id": 2707713,
+      "description": "Bread, chappatti or roti",
+      "kcal_per_100g": 299,
+      "sim": 0.8467970629924285
+     },
+     {
+      "fdc_id": 171844,
+      "description": "Bread, chapati or roti, plain, commercially prepared",
+      "kcal_per_100g": 297,
+      "sim": 0.7984325650157272
+     },
+     {
+      "fdc_id": 174075,
+      "description": "Bread, chapati or roti, whole wheat, commercially prepared, frozen",
+      "kcal_per_100g": 299,
+      "sim": 0.7775388824754321
+     },
+     {
+      "fdc_id": 2707715,
+      "description": "Bread, paratha",
+      "kcal_per_100g": 326,
+      "sim": 0.7732582418035738
+     },
+     {
+      "fdc_id": 2707613,
+      "description": "Bread, naan",
+      "kcal_per_100g": 311,
+      "sim": 0.7499079778928001
+     }
+    ],
+    "right": {
+     "description": "Bread, chappatti or roti",
+     "sim": 0.8467970629924285,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8467974917473746,
+    "right_best_alt": {
+     "sim": 0.8467974917473746,
+     "text": "Bread, chappatti or roti"
+    }
+   },
+   {
+    "name": "Whole wheat flatbread",
+    "top": [
+     {
+      "fdc_id": 174916,
+      "description": "Bread, pita, whole-wheat",
+      "kcal_per_100g": 262,
+      "sim": 0.840933543689834
+     },
+     {
+      "fdc_id": 2707730,
+      "description": "Bread, pita, whole wheat",
+      "kcal_per_100g": 262,
+      "sim": 0.8368891409900517
+     },
+     {
+      "fdc_id": 2707709,
+      "description": "Bread, whole wheat",
+      "kcal_per_100g": 254,
+      "sim": 0.8152098587708912
+     },
+     {
+      "fdc_id": 2707825,
+      "description": "Tortilla, whole wheat",
+      "kcal_per_100g": 310,
+      "sim": 0.80933694895182
+     }
+    ],
+    "right": {
+     "description": "Bread, chappatti or roti",
+     "sim": 0.7364608049396939,
+     "rank": 127
+    },
+    "right_desc_only_local": 0.7364605608582133,
+    "right_best_alt": {
+     "sim": 0.7364605608582133,
+     "text": "Bread, chappatti or roti"
+    }
+   },
+   {
+    "name": "Bread, roti, whole wheat, cooked",
+    "top": [
+     {
+      "fdc_id": 2707710,
+      "description": "Bread, whole wheat, toasted",
+      "kcal_per_100g": 279,
+      "sim": 0.8409797766162583
+     },
+     {
+      "fdc_id": 2707709,
+      "description": "Bread, whole wheat",
+      "kcal_per_100g": 254,
+      "sim": 0.8345338054696464
+     },
+     {
+      "fdc_id": 172690,
+      "description": "Bread, whole-wheat, prepared from recipe",
+      "kcal_per_100g": 278,
+      "sim": 0.8327609003614139
+     },
+     {
+      "fdc_id": 172691,
+      "description": "Bread, whole-wheat, prepared from recipe, toasted",
+      "kcal_per_100g": 305,
+      "sim": 0.8253037087529617
+     },
+     {
+      "fdc_id": 174075,
+      "description": "Bread, chapati or roti, whole wheat, commercially prepared, frozen",
+      "kcal_per_100g": 299,
+      "sim": 0.8196580673894561
+     }
+    ],
+    "right": {
+     "description": "Bread, chappatti or roti",
+     "sim": 0.809111240241544,
+     "rank": 11
+    },
+    "right_desc_only_local": 0.8091112534751971,
+    "right_best_alt": {
+     "sim": 0.8091112534751971,
+     "text": "Bread, chappatti or roti"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2707713,
+     "description": "Bread, chappatti or roti",
+     "kcal_per_100g": 299,
+     "sim": 0.8360730429218657
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2707713,
+     "description": "Bread, chappatti or roti",
+     "kcal_per_100g": 299,
+     "sim": 0.8467970629924285
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2707713,
+     "description": "Bread, chappatti or roti",
+     "kcal_per_100g": 299,
+     "sim": 0.8360730429218657
+    },
+    "verdict": "right"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "rajma chawal",
+   "expect": 2708993,
+   "names": [
+    "Rajma chawal",
+    "Kidney beans and rice",
+    "Red kidney bean curry with rice"
+   ]
+  },
+  "names": [
+   {
+    "name": "Rajma chawal",
+    "top": [
+     {
+      "fdc_id": 2708993,
+      "description": "Kidney beans and white rice",
+      "kcal_per_100g": 158,
+      "sim": 0.7884597434449557
+     },
+     {
+      "fdc_id": 2708990,
+      "description": "Beans and white rice",
+      "kcal_per_100g": 164,
+      "sim": 0.775964150664027
+     },
+     {
+      "fdc_id": 2709034,
+      "description": "Kidney beans and brown rice",
+      "kcal_per_100g": 155,
+      "sim": 0.7711621285596673
+     },
+     {
+      "fdc_id": 2708987,
+      "description": "Kidney beans and rice, from fast food / restaurant",
+      "kcal_per_100g": 179,
+      "sim": 0.7665661454920599
+     },
+     {
+      "fdc_id": 2709033,
+      "description": "Beans and brown rice",
+      "kcal_per_100g": 162,
+      "sim": 0.759935379028342
+     }
+    ],
+    "right": {
+     "description": "Kidney beans and white rice",
+     "sim": 0.7884597434449557,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.7884603915645794,
+    "right_best_alt": {
+     "sim": 0.7884603915645794,
+     "text": "Kidney beans and white rice"
+    }
+   },
+   {
+    "name": "Kidney beans and rice",
+    "top": [
+     {
+      "fdc_id": 2708993,
+      "description": "Kidney beans and white rice",
+      "kcal_per_100g": 158,
+      "sim": 0.9162741799681466
+     },
+     {
+      "fdc_id": 2709034,
+      "description": "Kidney beans and brown rice",
+      "kcal_per_100g": 155,
+      "sim": 0.9081081912324876
+     },
+     {
+      "fdc_id": 2708987,
+      "description": "Kidney beans and rice, from fast food / restaurant",
+      "kcal_per_100g": 179,
+      "sim": 0.8852362583943446
+     },
+     {
+      "fdc_id": 2708990,
+      "description": "Beans and white rice",
+      "kcal_per_100g": 164,
+      "sim": 0.8705732696147586
+     },
+     {
+      "fdc_id": 2709033,
+      "description": "Beans and brown rice",
+      "kcal_per_100g": 162,
+      "sim": 0.8603095675252836
+     }
+    ],
+    "right": {
+     "description": "Kidney beans and white rice",
+     "sim": 0.9162741799681466,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.9162738964278588,
+    "right_best_alt": {
+     "sim": 0.9162738964278588,
+     "text": "Kidney beans and white rice"
+    }
+   },
+   {
+    "name": "Red kidney bean curry with rice",
+    "top": [
+     {
+      "fdc_id": 2708993,
+      "description": "Kidney beans and white rice",
+      "kcal_per_100g": 158,
+      "sim": 0.8517027408899526
+     },
+     {
+      "fdc_id": 2709034,
+      "description": "Kidney beans and brown rice",
+      "kcal_per_100g": 155,
+      "sim": 0.844749249279732
+     },
+     {
+      "fdc_id": 2708987,
+      "description": "Kidney beans and rice, from fast food / restaurant",
+      "kcal_per_100g": 179,
+      "sim": 0.8205685982039914
+     },
+     {
+      "fdc_id": 2707386,
+      "description": "Kidney beans with meat",
+      "kcal_per_100g": 173,
+      "sim": 0.8034396884775475
+     },
+     {
+      "fdc_id": 2708990,
+      "description": "Beans and white rice",
+      "kcal_per_100g": 164,
+      "sim": 0.80039337884011
+     }
+    ],
+    "right": {
+     "description": "Kidney beans and white rice",
+     "sim": 0.8517027408899526,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8517026069910778,
+    "right_best_alt": {
+     "sim": 0.8737565153129077,
+     "text": "Kidney beans and white rice; red"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2708993,
+     "description": "Kidney beans and white rice",
+     "kcal_per_100g": 158,
+     "sim": 0.7884597434449557
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2708993,
+     "description": "Kidney beans and white rice",
+     "kcal_per_100g": 158,
+     "sim": 0.9162741799681466
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2708993,
+     "description": "Kidney beans and white rice",
+     "kcal_per_100g": 158,
+     "sim": 0.7884597434449557
+    },
+    "verdict": "right"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "sambar",
+   "expect": 2707430,
+   "names": [
+    "Sambar",
+    "Lentil vegetable stew",
+    "Sambar, lentil and vegetable stew"
+   ]
+  },
+  "names": [
+   {
+    "name": "Sambar",
+    "top": [
+     {
+      "fdc_id": 2707430,
+      "description": "Sambar, vegetable stew",
+      "kcal_per_100g": 86,
+      "sim": 0.8431977407460831
+     },
+     {
+      "fdc_id": 2708730,
+      "description": "Samosa",
+      "kcal_per_100g": 310,
+      "sim": 0.737403145045566
+     },
+     {
+      "fdc_id": 2710067,
+      "description": "Vegetable curry",
+      "kcal_per_100g": 86,
+      "sim": 0.725914727315023
+     },
+     {
+      "fdc_id": 2709309,
+      "description": "Chutney",
+      "kcal_per_100g": 246,
+      "sim": 0.7205550648602721
+     },
+     {
+      "fdc_id": 2709130,
+      "description": "Vada",
+      "kcal_per_100g": 266,
+      "sim": 0.7165290206425254
+     }
+    ],
+    "right": {
+     "description": "Sambar, vegetable stew",
+     "sim": 0.8431977407460831,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8431973213021858,
+    "right_best_alt": {
+     "sim": 0.8431973213021858,
+     "text": "Sambar, vegetable stew"
+    }
+   },
+   {
+    "name": "Lentil vegetable stew",
+    "top": [
+     {
+      "fdc_id": 2707431,
+      "description": "Lentil curry",
+      "kcal_per_100g": 111,
+      "sim": 0.8342137594792072
+     },
+     {
+      "fdc_id": 2707462,
+      "description": "Soup, lentil",
+      "kcal_per_100g": 60,
+      "sim": 0.8185505623064039
+     },
+     {
+      "fdc_id": 2710063,
+      "description": "Stew, vegetable",
+      "kcal_per_100g": 47,
+      "sim": 0.8175831189528368
+     },
+     {
+      "fdc_id": 2707479,
+      "description": "Vegetarian stew",
+      "kcal_per_100g": 33,
+      "sim": 0.8156386637154209
+     },
+     {
+      "fdc_id": 2707463,
+      "description": "Soup, lentil, with meat",
+      "kcal_per_100g": 78,
+      "sim": 0.8034715189081375
+     }
+    ],
+    "right": {
+     "description": "Sambar, vegetable stew",
+     "sim": 0.7612069529451516,
+     "rank": 25
+    },
+    "right_desc_only_local": 0.7612071789504686,
+    "right_best_alt": {
+     "sim": 0.7612071789504686,
+     "text": "Sambar, vegetable stew"
+    }
+   },
+   {
+    "name": "Sambar, lentil and vegetable stew",
+    "top": [
+     {
+      "fdc_id": 2707430,
+      "description": "Sambar, vegetable stew",
+      "kcal_per_100g": 86,
+      "sim": 0.8734835989553705
+     },
+     {
+      "fdc_id": 2707431,
+      "description": "Lentil curry",
+      "kcal_per_100g": 111,
+      "sim": 0.8001613378719896
+     },
+     {
+      "fdc_id": 2710067,
+      "description": "Vegetable curry",
+      "kcal_per_100g": 86,
+      "sim": 0.7964832308006072
+     },
+     {
+      "fdc_id": 2707462,
+      "description": "Soup, lentil",
+      "kcal_per_100g": 60,
+      "sim": 0.7874395020919472
+     },
+     {
+      "fdc_id": 2707479,
+      "description": "Vegetarian stew",
+      "kcal_per_100g": 33,
+      "sim": 0.7856064439719843
+     }
+    ],
+    "right": {
+     "description": "Sambar, vegetable stew",
+     "sim": 0.8734835989553705,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8734832651867469,
+    "right_best_alt": {
+     "sim": 0.8734832651867469,
+     "text": "Sambar, vegetable stew"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2707430,
+     "description": "Sambar, vegetable stew",
+     "kcal_per_100g": 86,
+     "sim": 0.8431977407460831
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2707430,
+     "description": "Sambar, vegetable stew",
+     "kcal_per_100g": 86,
+     "sim": 0.8734835989553705
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2707430,
+     "description": "Sambar, vegetable stew",
+     "kcal_per_100g": 86,
+     "sim": 0.8431977407460831
+    },
+    "verdict": "right"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "dosa",
+   "expect": 2708347,
+   "names": [
+    "Dosa",
+    "Rice and lentil crepe",
+    "Dosa, plain"
+   ]
+  },
+  "names": [
+   {
+    "name": "Dosa",
+    "top": [
+     {
+      "fdc_id": 2708347,
+      "description": "Dosa, plain",
+      "kcal_per_100g": 210,
+      "sim": 0.8478626194164075
+     },
+     {
+      "fdc_id": 2709129,
+      "description": "Dosa, with filling",
+      "kcal_per_100g": 184,
+      "sim": 0.8337236642837524
+     },
+     {
+      "fdc_id": 2708730,
+      "description": "Samosa",
+      "kcal_per_100g": 310,
+      "sim": 0.7421989047465037
+     },
+     {
+      "fdc_id": 2708346,
+      "description": "Idli",
+      "kcal_per_100g": 128,
+      "sim": 0.728805422782898
+     },
+     {
+      "fdc_id": 2709553,
+      "description": "Lefse",
+      "kcal_per_100g": 218,
+      "sim": 0.7284612868841951
+     }
+    ],
+    "right": {
+     "description": "Dosa, plain",
+     "sim": 0.8478626194164075,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8478628046613876,
+    "right_best_alt": {
+     "sim": 0.8478628046613876,
+     "text": "Dosa, plain"
+    }
+   },
+   {
+    "name": "Rice and lentil crepe",
+    "top": [
+     {
+      "fdc_id": 2708719,
+      "description": "Crepe, with meat",
+      "kcal_per_100g": 173,
+      "sim": 0.7824055501440308
+     },
+     {
+      "fdc_id": 2708037,
+      "description": "Crepe, fruit filled",
+      "kcal_per_100g": 188,
+      "sim": 0.7712821041011275
+     },
+     {
+      "fdc_id": 2708036,
+      "description": "Crepe, chocolate filled",
+      "kcal_per_100g": 170,
+      "sim": 0.7701143478529404
+     },
+     {
+      "fdc_id": 2708342,
+      "description": "Crepe, plain",
+      "kcal_per_100g": 224,
+      "sim": 0.768201021968406
+     },
+     {
+      "fdc_id": 2708341,
+      "description": "Crepe, NFS",
+      "kcal_per_100g": 224,
+      "sim": 0.761913549335787
+     }
+    ],
+    "right": {
+     "description": "Dosa, plain",
+     "sim": 0.7082635537164536,
+     "rank": 93
+    },
+    "right_desc_only_local": 0.7082645238439339,
+    "right_best_alt": {
+     "sim": 0.7609690320492878,
+     "text": "Dosa, plain; Indian pancake or crepe"
+    }
+   },
+   {
+    "name": "Dosa, plain",
+    "top": [
+     {
+      "fdc_id": 2708347,
+      "description": "Dosa, plain",
+      "kcal_per_100g": 210,
+      "sim": 0.9179490052735589
+     },
+     {
+      "fdc_id": 2708342,
+      "description": "Crepe, plain",
+      "kcal_per_100g": 224,
+      "sim": 0.7873274201207591
+     },
+     {
+      "fdc_id": 2708304,
+      "description": "Pancakes, plain",
+      "kcal_per_100g": 282,
+      "sim": 0.7865676176638744
+     },
+     {
+      "fdc_id": 2708325,
+      "description": "Waffle, plain",
+      "kcal_per_100g": 373,
+      "sim": 0.7734308862163186
+     },
+     {
+      "fdc_id": 2708299,
+      "description": "Pancakes, plain, fast food / restaurant",
+      "kcal_per_100g": 307,
+      "sim": 0.7617310342595229
+     }
+    ],
+    "right": {
+     "description": "Dosa, plain",
+     "sim": 0.9179490052735589,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.9179492320048048,
+    "right_best_alt": {
+     "sim": 0.9179492320048048,
+     "text": "Dosa, plain"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2708347,
+     "description": "Dosa, plain",
+     "kcal_per_100g": 210,
+     "sim": 0.8478626194164075
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2708347,
+     "description": "Dosa, plain",
+     "kcal_per_100g": 210,
+     "sim": 0.9179490052735589
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2708347,
+     "description": "Dosa, plain",
+     "kcal_per_100g": 210,
+     "sim": 0.8478626194164075
+    },
+    "verdict": "right"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "chicken biryani",
+   "expect": 2706538,
+   "names": [
+    "Chicken biryani",
+    "Spiced chicken rice",
+    "Biryani with chicken"
+   ]
+  },
+  "names": [
+   {
+    "name": "Chicken biryani",
+    "top": [
+     {
+      "fdc_id": 2706538,
+      "description": "Biryani with chicken",
+      "kcal_per_100g": 104,
+      "sim": 0.8566115584008972
+     },
+     {
+      "fdc_id": 2706490,
+      "description": "Biryani with meat",
+      "kcal_per_100g": 145,
+      "sim": 0.8095161687751248
+     },
+     {
+      "fdc_id": 2708985,
+      "description": "Biryani with vegetables",
+      "kcal_per_100g": 109,
+      "sim": 0.7923788788205751
+     },
+     {
+      "fdc_id": 2708953,
+      "description": "Rice, fried, with chicken",
+      "kcal_per_100g": 173,
+      "sim": 0.7497181148513409
+     },
+     {
+      "fdc_id": 2706438,
+      "description": "Chicken curry with rice",
+      "kcal_per_100g": 116,
+      "sim": 0.7469582715755011
+     }
+    ],
+    "right": {
+     "description": "Biryani with chicken",
+     "sim": 0.8566115584008972,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8566115876884628,
+    "right_best_alt": {
+     "sim": 0.8566115876884628,
+     "text": "Biryani with chicken"
+    }
+   },
+   {
+    "name": "Spiced chicken rice",
+    "top": [
+     {
+      "fdc_id": 2708953,
+      "description": "Rice, fried, with chicken",
+      "kcal_per_100g": 173,
+      "sim": 0.7778822248964873
+     },
+     {
+      "fdc_id": 2706438,
+      "description": "Chicken curry with rice",
+      "kcal_per_100g": 116,
+      "sim": 0.768472598691534
+     },
+     {
+      "fdc_id": 2706537,
+      "description": "Chicken or turkey and rice, no sauce",
+      "kcal_per_100g": 149,
+      "sim": 0.7612308779495852
+     }
+    ],
+    "right": {
+     "description": "Biryani with chicken",
+     "sim": 0.7581318578092208,
+     "rank": 4
+    },
+    "right_desc_only_local": 0.7581323038900983,
+    "right_best_alt": {
+     "sim": 0.7581323038900983,
+     "text": "Biryani with chicken"
+    }
+   },
+   {
+    "name": "Biryani with chicken",
+    "top": [
+     {
+      "fdc_id": 2706538,
+      "description": "Biryani with chicken",
+      "kcal_per_100g": 104,
+      "sim": 0.8819354894661241
+     },
+     {
+      "fdc_id": 2706490,
+      "description": "Biryani with meat",
+      "kcal_per_100g": 145,
+      "sim": 0.8311564070797113
+     },
+     {
+      "fdc_id": 2708985,
+      "description": "Biryani with vegetables",
+      "kcal_per_100g": 109,
+      "sim": 0.8089821593133554
+     },
+     {
+      "fdc_id": 2708953,
+      "description": "Rice, fried, with chicken",
+      "kcal_per_100g": 173,
+      "sim": 0.7747169308955913
+     },
+     {
+      "fdc_id": 2706438,
+      "description": "Chicken curry with rice",
+      "kcal_per_100g": 116,
+      "sim": 0.7509026452092515
+     }
+    ],
+    "right": {
+     "description": "Biryani with chicken",
+     "sim": 0.8819354894661241,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.8819354325907668,
+    "right_best_alt": {
+     "sim": 0.8819354325907668,
+     "text": "Biryani with chicken"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2706538,
+     "description": "Biryani with chicken",
+     "kcal_per_100g": 104,
+     "sim": 0.8566115584008972
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2706538,
+     "description": "Biryani with chicken",
+     "kcal_per_100g": 104,
+     "sim": 0.8819354894661241
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2706538,
+     "description": "Biryani with chicken",
+     "kcal_per_100g": 104,
+     "sim": 0.8566115584008972
+    },
+    "verdict": "right"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "aloo paratha",
+   "expect": 2707715,
+   "names": [
+    "Aloo paratha",
+    "Potato stuffed flatbread",
+    "Bread, paratha, potato stuffed"
+   ]
+  },
+  "names": [
+   {
+    "name": "Aloo paratha",
+    "top": [
+     {
+      "fdc_id": 2707715,
+      "description": "Bread, paratha",
+      "kcal_per_100g": 326,
+      "sim": 0.7821393838925723
+     },
+     {
+      "fdc_id": 174076,
+      "description": "Bread, paratha, whole wheat, commercially prepared, frozen",
+      "kcal_per_100g": 326,
+      "sim": 0.7268395964717729
+     },
+     {
+      "fdc_id": 2261422,
+      "description": "Flour, potato",
+      "kcal_per_100g": 353,
+      "sim": 0.7201513672506873
+     },
+     {
+      "fdc_id": 168446,
+      "description": "Potato flour",
+      "kcal_per_100g": 357,
+      "sim": 0.7195493480991686
+     },
+     {
+      "fdc_id": 2707642,
+      "description": "Bread, potato",
+      "kcal_per_100g": 266,
+      "sim": 0.7162993292454198
+     }
+    ],
+    "right": {
+     "description": "Bread, paratha",
+     "sim": 0.7821393838925723,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.7821389709268698,
+    "right_best_alt": {
+     "sim": 0.7821389709268698,
+     "text": "Bread, paratha"
+    }
+   },
+   {
+    "name": "Potato stuffed flatbread",
+    "top": [
+     {
+      "fdc_id": 2707642,
+      "description": "Bread, potato",
+      "kcal_per_100g": 266,
+      "sim": 0.7850639458023514
+     },
+     {
+      "fdc_id": 167943,
+      "description": "Bread, potato",
+      "kcal_per_100g": 266,
+      "sim": 0.7850639458023514
+     },
+     {
+      "fdc_id": 2709489,
+      "description": "Potato skins, with cheese",
+      "kcal_per_100g": 199,
+      "sim": 0.7849716694717996
+     },
+     {
+      "fdc_id": 2709490,
+      "description": "Potato skins, with cheese and bacon",
+      "kcal_per_100g": 215,
+      "sim": 0.7701140919635892
+     },
+     {
+      "fdc_id": 2709552,
+      "description": "Potato pancake",
+      "kcal_per_100g": 196,
+      "sim": 0.7665613879353727
+     }
+    ],
+    "right": {
+     "description": "Bread, paratha",
+     "sim": 0.7199658417406583,
+     "rank": 49
+    },
+    "right_desc_only_local": 0.7199652553663886,
+    "right_best_alt": {
+     "sim": 0.7199652553663886,
+     "text": "Bread, paratha"
+    }
+   },
+   {
+    "name": "Bread, paratha, potato stuffed",
+    "top": [
+     {
+      "fdc_id": 2707642,
+      "description": "Bread, potato",
+      "kcal_per_100g": 266,
+      "sim": 0.821905038129969
+     },
+     {
+      "fdc_id": 167943,
+      "description": "Bread, potato",
+      "kcal_per_100g": 266,
+      "sim": 0.821905038129969
+     },
+     {
+      "fdc_id": 2707715,
+      "description": "Bread, paratha",
+      "kcal_per_100g": 326,
+      "sim": 0.811639174203282
+     },
+     {
+      "fdc_id": 2707643,
+      "description": "Bread, potato, toasted",
+      "kcal_per_100g": 292,
+      "sim": 0.7956656121623485
+     },
+     {
+      "fdc_id": 2707648,
+      "description": "Bread, sweet potato",
+      "kcal_per_100g": 241,
+      "sim": 0.7623945816974823
+     }
+    ],
+    "right": {
+     "description": "Bread, paratha",
+     "sim": 0.811639174203282,
+     "rank": 3
+    },
+    "right_desc_only_local": 0.8116385811103786,
+    "right_best_alt": {
+     "sim": 0.8116385811103786,
+     "text": "Bread, paratha"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2707715,
+     "description": "Bread, paratha",
+     "kcal_per_100g": 326,
+     "sim": 0.7821393838925723
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2707642,
+     "description": "Bread, potato",
+     "kcal_per_100g": 266,
+     "sim": 0.821905038129969
+    },
+    "verdict": "wrong"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2707642,
+     "description": "Bread, potato",
+     "kcal_per_100g": 266,
+     "sim": 0.7850639458023514
+    },
+    "verdict": "wrong"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "omelette",
+   "expect": 2707198,
+   "names": [
+    "Omelette",
+    "Egg omelet",
+    "Egg omelet or scrambled egg"
+   ]
+  },
+  "names": [
+   {
+    "name": "Omelette",
+    "top": [
+     {
+      "fdc_id": 172185,
+      "description": "Egg, whole, cooked, omelet",
+      "kcal_per_100g": 154,
+      "sim": 0.8189447879147697
+     },
+     {
+      "fdc_id": 2710808,
+      "description": "Other vegetables as ingredient in omelet",
+      "kcal_per_100g": 39,
+      "sim": 0.8073759800831164
+     },
+     {
+      "fdc_id": 2710807,
+      "description": "Tomatoes as ingredient in omelet",
+      "kcal_per_100g": 25,
+      "sim": 0.8049707202447591
+     },
+     {
+      "fdc_id": 2707206,
+      "description": "Egg omelet or scrambled egg, from fast food / restaurant",
+      "kcal_per_100g": 192,
+      "sim": 0.8026972777926183
+     },
+     {
+      "fdc_id": 2710781,
+      "description": "Breakfast meat as ingredient in omelet",
+      "kcal_per_100g": 252,
+      "sim": 0.7977267500352021
+     }
+    ],
+    "right": {
+     "description": "Egg omelet or scrambled egg, NS as to fat",
+     "sim": 0.7888091063996073,
+     "rank": 10
+    },
+    "right_desc_only_local": 0.7888086337853938,
+    "right_best_alt": {
+     "sim": 0.7888086337853938,
+     "text": "Egg omelet or scrambled egg, NS as to fat"
+    }
+   },
+   {
+    "name": "Egg omelet",
+    "top": [
+     {
+      "fdc_id": 2707200,
+      "description": "Egg omelet or scrambled egg, made with oil",
+      "kcal_per_100g": 192,
+      "sim": 0.8360629668010829
+     },
+     {
+      "fdc_id": 2707206,
+      "description": "Egg omelet or scrambled egg, from fast food / restaurant",
+      "kcal_per_100g": 192,
+      "sim": 0.8336774705610022
+     },
+     {
+      "fdc_id": 2707205,
+      "description": "Egg omelet or scrambled egg, no added fat",
+      "kcal_per_100g": 143,
+      "sim": 0.8295215151417333
+     },
+     {
+      "fdc_id": 172185,
+      "description": "Egg, whole, cooked, omelet",
+      "kcal_per_100g": 154,
+      "sim": 0.8293056488038583
+     },
+     {
+      "fdc_id": 2707201,
+      "description": "Egg omelet or scrambled egg, made with butter",
+      "kcal_per_100g": 182,
+      "sim": 0.8278076628954585
+     }
+    ],
+    "right": {
+     "description": "Egg omelet or scrambled egg, NS as to fat",
+     "sim": 0.8214855342865872,
+     "rank": 6
+    },
+    "right_desc_only_local": 0.8214857494948625,
+    "right_best_alt": {
+     "sim": 0.8214857494948625,
+     "text": "Egg omelet or scrambled egg, NS as to fat"
+    }
+   },
+   {
+    "name": "Egg omelet or scrambled egg",
+    "top": [
+     {
+      "fdc_id": 2707206,
+      "description": "Egg omelet or scrambled egg, from fast food / restaurant",
+      "kcal_per_100g": 192,
+      "sim": 0.8600491106363939
+     },
+     {
+      "fdc_id": 2707205,
+      "description": "Egg omelet or scrambled egg, no added fat",
+      "kcal_per_100g": 143,
+      "sim": 0.8513279951786571
+     },
+     {
+      "fdc_id": 2707200,
+      "description": "Egg omelet or scrambled egg, made with oil",
+      "kcal_per_100g": 192,
+      "sim": 0.8465595106603309
+     },
+     {
+      "fdc_id": 2707201,
+      "description": "Egg omelet or scrambled egg, made with butter",
+      "kcal_per_100g": 182,
+      "sim": 0.8462014152655352
+     },
+     {
+      "fdc_id": 2707204,
+      "description": "Egg omelet or scrambled egg, NS as to fat type",
+      "kcal_per_100g": 185,
+      "sim": 0.8428899522428935
+     }
+    ],
+    "right": {
+     "description": "Egg omelet or scrambled egg, NS as to fat",
+     "sim": 0.84287315265901,
+     "rank": 6
+    },
+    "right_desc_only_local": 0.8428731541757937,
+    "right_best_alt": {
+     "sim": 0.8428731541757937,
+     "text": "Egg omelet or scrambled egg, NS as to fat"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 172185,
+     "description": "Egg, whole, cooked, omelet",
+     "kcal_per_100g": 154,
+     "sim": 0.8189447879147697
+    },
+    "verdict": "wrong"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2707206,
+     "description": "Egg omelet or scrambled egg, from fast food / restaurant",
+     "kcal_per_100g": 192,
+     "sim": 0.8600491106363939
+    },
+    "verdict": "wrong"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2707206,
+     "description": "Egg omelet or scrambled egg, from fast food / restaurant",
+     "kcal_per_100g": 192,
+     "sim": 0.8600491106363939
+    },
+    "verdict": "wrong"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "upma",
+   "expect": 2709128,
+   "names": [
+    "Upma",
+    "Savory semolina porridge",
+    "Semolina, cooked with vegetables"
+   ]
+  },
+  "names": [
+   {
+    "name": "Upma",
+    "top": [
+     {
+      "fdc_id": 2709128,
+      "description": "Upma",
+      "kcal_per_100g": 87,
+      "sim": 0.9041460834335096
+     },
+     {
+      "fdc_id": 2708346,
+      "description": "Idli",
+      "kcal_per_100g": 128,
+      "sim": 0.7212927468377124
+     },
+     {
+      "fdc_id": 168933,
+      "description": "Semolina, unenriched",
+      "kcal_per_100g": 360,
+      "sim": 0.7104518664425965
+     },
+     {
+      "fdc_id": 169715,
+      "description": "Semolina, enriched",
+      "kcal_per_100g": 360,
+      "sim": 0.7040886660046786
+     },
+     {
+      "fdc_id": 2709933,
+      "description": "Hominy, cooked",
+      "kcal_per_100g": 88,
+      "sim": 0.7021554353426487
+     }
+    ],
+    "right": {
+     "description": "Upma",
+     "sim": 0.9041460834335096,
+     "rank": 1
+    },
+    "right_desc_only_local": 0.9041460187198284,
+    "right_best_alt": {
+     "sim": 0.9041460187198284,
+     "text": "Upma"
+    }
+   },
+   {
+    "name": "Savory semolina porridge",
+    "top": [
+     {
+      "fdc_id": 169715,
+      "description": "Semolina, enriched",
+      "kcal_per_100g": 360,
+      "sim": 0.7999161481732951
+     },
+     {
+      "fdc_id": 168933,
+      "description": "Semolina, unenriched",
+      "kcal_per_100g": 360,
+      "sim": 0.7838509831741577
+     },
+     {
+      "fdc_id": 2003589,
+      "description": "Flour, semolina, fine",
+      "kcal_per_100g": 366,
+      "sim": 0.7721030274174533
+     },
+     {
+      "fdc_id": 2708418,
+      "description": "Congee",
+      "kcal_per_100g": 39,
+      "sim": 0.7560299532645793
+     },
+     {
+      "fdc_id": 2708983,
+      "description": "Congee, with vegetables",
+      "kcal_per_100g": 38,
+      "sim": 0.7503357234418802
+     }
+    ],
+    "right": {
+     "description": "Upma",
+     "sim": 0.7061702890155702,
+     "rank": 39
+    },
+    "right_desc_only_local": 0.7061703363790788,
+    "right_best_alt": {
+     "sim": 0.7061703363790788,
+     "text": "Upma"
+    }
+   },
+   {
+    "name": "Semolina, cooked with vegetables",
+    "top": [
+     {
+      "fdc_id": 169715,
+      "description": "Semolina, enriched",
+      "kcal_per_100g": 360,
+      "sim": 0.8273160086606011
+     },
+     {
+      "fdc_id": 168933,
+      "description": "Semolina, unenriched",
+      "kcal_per_100g": 360,
+      "sim": 0.8145717625196273
+     },
+     {
+      "fdc_id": 2003589,
+      "description": "Flour, semolina, fine",
+      "kcal_per_100g": 366,
+      "sim": 0.8084075411868502
+     },
+     {
+      "fdc_id": 169700,
+      "description": "Couscous, cooked",
+      "kcal_per_100g": 112,
+      "sim": 0.7847424420746872
+     },
+     {
+      "fdc_id": 2003588,
+      "description": "Flour, semolina, coarse and semi-coarse",
+      "kcal_per_100g": 365,
+      "sim": 0.7841197309959428
+     }
+    ],
+    "right": {
+     "description": "Upma",
+     "sim": 0.7213339453939516,
+     "rank": 103
+    },
+    "right_desc_only_local": 0.721334167892098,
+    "right_best_alt": {
+     "sim": 0.721334167892098,
+     "text": "Upma"
+    }
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2709128,
+     "description": "Upma",
+     "kcal_per_100g": 87,
+     "sim": 0.9041460834335096
+    },
+    "verdict": "right"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2709128,
+     "description": "Upma",
+     "kcal_per_100g": 87,
+     "sim": 0.9041460834335096
+    },
+    "verdict": "right"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 169715,
+     "description": "Semolina, enriched",
+     "kcal_per_100g": 360,
+     "sim": 0.7999161481732951
+    },
+    "verdict": "wrong"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "raita (no Survey row)",
+   "expect": null,
+   "names": [
+    "Raita",
+    "Yogurt with cucumber",
+    "Cucumber yogurt dip"
+   ]
+  },
+  "names": [
+   {
+    "name": "Raita",
+    "top": [
+     {
+      "fdc_id": 2707569,
+      "description": "Yogurt, coconut milk",
+      "kcal_per_100g": 108,
+      "sim": 0.7403393809269774
+     },
+     {
+      "fdc_id": 2705393,
+      "description": "Buttermilk",
+      "kcal_per_100g": 43,
+      "sim": 0.7364385786448668
+     },
+     {
+      "fdc_id": 2705442,
+      "description": "Yogurt, liquid",
+      "kcal_per_100g": 74,
+      "sim": 0.7216692751140388
+     },
+     {
+      "fdc_id": 2707570,
+      "description": "Yogurt, almond milk",
+      "kcal_per_100g": 128,
+      "sim": 0.7179736021200801
+     },
+     {
+      "fdc_id": 2705414,
+      "description": "Yogurt, NFS",
+      "kcal_per_100g": 94,
+      "sim": 0.7095662490180145
+     }
+    ]
+   },
+   {
+    "name": "Yogurt with cucumber",
+    "top": [
+     {
+      "fdc_id": 2705443,
+      "description": "Yogurt tube",
+      "kcal_per_100g": 81,
+      "sim": 0.7864945484131143
+     },
+     {
+      "fdc_id": 169379,
+      "description": "Pickles, cucumber, sour",
+      "kcal_per_100g": 11,
+      "sim": 0.7823982007039542
+     },
+     {
+      "fdc_id": 167722,
+      "description": "Tofu yogurt",
+      "kcal_per_100g": 94,
+      "sim": 0.7808676402481276
+     },
+     {
+      "fdc_id": 2709819,
+      "description": "Cucumber salad, made with sour cream dressing",
+      "kcal_per_100g": 66,
+      "sim": 0.779651653974268
+     },
+     {
+      "fdc_id": 2705441,
+      "description": "Yogurt, Greek, with oats",
+      "kcal_per_100g": 149,
+      "sim": 0.7788599792540813
+     }
+    ]
+   },
+   {
+    "name": "Cucumber yogurt dip",
+    "top": [
+     {
+      "fdc_id": 2705449,
+      "description": "Vegetable dip, yogurt based",
+      "kcal_per_100g": 191,
+      "sim": 0.8303918859539847
+     },
+     {
+      "fdc_id": 2705445,
+      "description": "Onion dip, yogurt based",
+      "kcal_per_100g": 160,
+      "sim": 0.8152496568265498
+     },
+     {
+      "fdc_id": 2705447,
+      "description": "Spinach dip, yogurt based",
+      "kcal_per_100g": 159,
+      "sim": 0.8101024612633005
+     },
+     {
+      "fdc_id": 2705446,
+      "description": "Ranch dip, yogurt based",
+      "kcal_per_100g": 195,
+      "sim": 0.8028536669707206
+     },
+     {
+      "fdc_id": 2705448,
+      "description": "Tzatziki dip",
+      "kcal_per_100g": 91,
+      "sim": 0.79797413373316
+     }
+    ]
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2707569,
+     "description": "Yogurt, coconut milk",
+     "kcal_per_100g": 108,
+     "sim": 0.7403393809269774
+    },
+    "verdict": "should fall through"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 2705449,
+     "description": "Vegetable dip, yogurt based",
+     "kcal_per_100g": 191,
+     "sim": 0.8303918859539847
+    },
+    "verdict": "should fall through"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 2705449,
+     "description": "Vegetable dip, yogurt based",
+     "kcal_per_100g": 191,
+     "sim": 0.8303918859539847
+    },
+    "verdict": "should fall through"
+   }
+  }
+ },
+ {
+  "case": {
+   "dish": "aloo sabzi (no Survey row)",
+   "expect": null,
+   "names": [
+    "Aloo sabzi",
+    "Potato curry, dry",
+    "Spiced potatoes, stir-fried"
+   ]
+  },
+  "names": [
+   {
+    "name": "Aloo sabzi",
+    "top": [
+     {
+      "fdc_id": 2709556,
+      "description": "Soup, potato",
+      "kcal_per_100g": 90,
+      "sim": 0.7261797956134557
+     },
+     {
+      "fdc_id": 2709554,
+      "description": "Stewed potatoes",
+      "kcal_per_100g": 103,
+      "sim": 0.7221518490888692
+     },
+     {
+      "fdc_id": 2261422,
+      "description": "Flour, potato",
+      "kcal_per_100g": 353,
+      "sim": 0.7220072118014849
+     },
+     {
+      "fdc_id": 2710067,
+      "description": "Vegetable curry",
+      "kcal_per_100g": 86,
+      "sim": 0.7202716969960056
+     },
+     {
+      "fdc_id": 168446,
+      "description": "Potato flour",
+      "kcal_per_100g": 357,
+      "sim": 0.7170955999536888
+     }
+    ]
+   },
+   {
+    "name": "Potato curry, dry",
+    "top": [
+     {
+      "fdc_id": 171608,
+      "description": "Potato soup, instant, dry mix",
+      "kcal_per_100g": 343,
+      "sim": 0.7831210881851283
+     },
+     {
+      "fdc_id": 2709485,
+      "description": "Potato, hash brown, from dry mix",
+      "kcal_per_100g": 217,
+      "sim": 0.7777924074222557
+     },
+     {
+      "fdc_id": 171567,
+      "description": "Gravy, chicken, dry",
+      "kcal_per_100g": 381,
+      "sim": 0.7770190273197124
+     },
+     {
+      "fdc_id": 170039,
+      "description": "Potatoes, mashed, dehydrated, granules without milk, dry form",
+      "kcal_per_100g": 372,
+      "sim": 0.7700487741813843
+     },
+     {
+      "fdc_id": 170445,
+      "description": "Potatoes, mashed, dehydrated, flakes without milk, dry form",
+      "kcal_per_100g": 354,
+      "sim": 0.7669187784195437
+     }
+    ]
+   },
+   {
+    "name": "Spiced potatoes, stir-fried",
+    "top": [
+     {
+      "fdc_id": 170036,
+      "description": "Potatoes, hash brown, home-prepared",
+      "kcal_per_100g": 265,
+      "sim": 0.7656482379166897
+     },
+     {
+      "fdc_id": 2709476,
+      "description": "Potato, home fries, with vegetables",
+      "kcal_per_100g": 173,
+      "sim": 0.7653654239378818
+     },
+     {
+      "fdc_id": 2709554,
+      "description": "Stewed potatoes",
+      "kcal_per_100g": 103,
+      "sim": 0.765199098385139
+     },
+     {
+      "fdc_id": 167605,
+      "description": "Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil",
+      "kcal_per_100g": 242,
+      "sim": 0.7575657918560075
+     },
+     {
+      "fdc_id": 2709475,
+      "description": "Potato, home fries, ready-to-heat",
+      "kcal_per_100g": 197,
+      "sim": 0.7572270926384377
+     }
+    ]
+   }
+  ],
+  "picks": {
+   "primary": {
+    "row": {
+     "fdc_id": 2709556,
+     "description": "Soup, potato",
+     "kcal_per_100g": 90,
+     "sim": 0.7261797956134557
+    },
+    "verdict": "should fall through"
+   },
+   "max": {
+    "row": {
+     "fdc_id": 171608,
+     "description": "Potato soup, instant, dry mix",
+     "kcal_per_100g": 343,
+     "sim": 0.7831210881851283
+    },
+    "verdict": "should fall through"
+   },
+   "vote": {
+    "row": {
+     "fdc_id": 171608,
+     "description": "Potato soup, instant, dry mix",
+     "kcal_per_100g": 343,
+     "sim": 0.7831210881851283
+    },
+    "verdict": "should fall through"
+   }
+  }
+ }
+]
