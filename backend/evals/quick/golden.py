@@ -9,20 +9,26 @@ grams rule, USDA query, scaling) and adds what the golden set needs:
   * a report with tags, USDA per-unit weights and optional entries.
 
 Commands (each writes into runs/<label>/):
-  e2e    <label> [repeats] [--live]  pass 1 -> pass 2 -> USDA for every case
-  pass2  <label> [repeats] [--live]  pass 2 -> USDA on the first ok pass-1 output of each case
-  report <label>                     print the tables as Markdown
+  e2e    <label> [repeats] [--live] [--prompt P]             pass 1 -> pass 2 -> USDA for every case
+  pass2  <label> [repeats] [--live] [--prompt P] [--from L]  pass 2 -> USDA on the first ok pass-1 output
+                                                             of each case (or on runs/L/pass2-frozen.json)
+  report <label>                                             print the tables as Markdown
+  score  <label> [<label> ...]                               re-score recorded runs under the offline
+                                                             variants in variants.py (no model calls)
 
+--prompt P uses prompts/P.txt as the pass-2 system prompt (eval-only variants; default: snapshot.json).
 Without --live, e2e and pass2 print how many model calls they would make and stop.
 Default repeats: 3. Needs what run.py needs: OPENAI_API_KEY, Ollama on :11435, usda_db.
 """
 import collections, concurrent.futures as cf, datetime, json, os, statistics, sys, time, zoneinfo
 
 import run  # same directory; loads snapshot.json
+import variants
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GOLDEN = json.load(open(os.environ.get("GOLDEN_CASES", os.path.join(HERE, "../cases/golden.cases.json"))))
 CASES = {c["id"]: c for c in GOLDEN["cases"]}
+PROMPT = {"name": None, "text": None}  # pass-2 prompt variant, set by --prompt
 
 
 def context_of(case):
@@ -46,11 +52,14 @@ def pass1(case):
 
 
 def run_component(case, comp):
-    out, call = run.llm("pass2", context_prefix(context_of(case)) + "\n\n" + run.go_component_json(comp))
+    out, call = run.llm("pass2", context_prefix(context_of(case)) + "\n\n" + run.go_component_json(comp), PROMPT["text"])
     for ing in out["ingredients"]:
         if ing["portion"]["kind"] == "EXACT" and ing["portion"].get("per_unit_grams") is None:
             raise RuntimeError(f"portion_validation: {ing['name']}: EXACT portion requires per_unit_grams")
     en = run.enrich(out["ingredients"])
+    for e, raw in zip(en, out["ingredients"]):
+        e["portion"] = raw["portion"]  # kept so offline variants can recompute grams
+    call["prompt"] = PROMPT["name"] or "snapshot"
     return {"component": comp, "ingredients": en, "call": call,
             "kcal": [sum(i["kcal"][k] for i in en) for k in range(3)]}
 
@@ -90,9 +99,11 @@ def cmd_e2e(d, repeats, live):
     run.record(os.path.join(d, "e2e.jsonl"), jobs, run_e2e)
 
 
-def cmd_pass2(d, repeats, live):
+def cmd_pass2(d, repeats, live, src=None):
     frozen, seen = [], set()
-    for r in run.load(os.path.join(d, "e2e.jsonl")):
+    if src:
+        frozen = json.load(open(os.path.join(HERE, "runs", src, "pass2-frozen.json")))
+    for r in [] if src else run.load(os.path.join(d, "e2e.jsonl")):
         if r["status"] == "ok" and r["case"] not in seen:
             seen.add(r["case"])
             frozen += [{"case": r["case"], "idx": i, "component": c["component"]} for i, c in enumerate(r["components"])]
@@ -205,14 +216,111 @@ def cmd_report(d):
           f"{sum(c['completion_tokens'] or 0 for c in calls):,} output tokens.")
 
 
+VARIANTS = [(), ("rescale",), ("cooked",), ("units",), ("rescale", "cooked"), ("rescale", "units"),
+            ("rescale", "cooked", "units")]
+
+
+def vname(v):
+    return "+".join(v) or "as-is"
+
+
+def cmd_score(labels):
+    """Spread per case (e2e) and per frozen component (pass 2) under each offline variant."""
+    P, pct = print, run.pct
+    for label in labels:
+        d = os.path.join(HERE, "runs", label)
+        e2e, p2 = run.load(os.path.join(d, "e2e.jsonl")), run.load(os.path.join(d, "pass2.jsonl"))
+        variants.prefetch(e2e + p2)
+        prompts = {c.get("prompt", "snapshot") for r in e2e for c in r.get("calls", []) if c["stage"] == "pass2"} | \
+                  {r["call"].get("prompt", "snapshot") for r in p2 if r.get("call")}
+        P(f"# Variant scores: {label} (pass-2 prompt: {', '.join(sorted(prompts))})\n")
+        P("Each cell: spread (max - min) / median, then median nominal kcal. "
+          f"Rescale guard {variants.GUARD}; cooked margin {variants.MARGIN}.\n")
+        for title, recs, key in (("E2E per case", e2e, lambda r: r["case"]),
+                                 ("Pass 2 on frozen components", p2, lambda r: f"{r['case']}#{r['idx']}")):
+            if not recs:
+                continue
+            groups = collections.defaultdict(list)
+            for r in recs:
+                if r.get("status") == "ok":
+                    groups[key(r)].append(r)
+            P(f"## {title}\n")
+            P("| Item | Sum ratio (ingredients / component) | " + " | ".join(vname(v) for v in VARIANTS) + " |")
+            P("|---|---|" + "---|" * len(VARIANTS))
+            summary = {v: [] for v in VARIANTS}
+            guarded, factors = collections.Counter(), []
+            for item, rs in groups.items():
+                cells = []
+                for v in VARIANTS:
+                    totals = []
+                    for r in rs:
+                        t = 0
+                        for c in variants.components_of(r):
+                            kcal, f, g = variants.score_component(c, set(v))
+                            t += kcal[1]
+                            if v == ("rescale",):
+                                guarded[item] += g
+                                if f:
+                                    factors.append(1 / f)
+                        totals.append(t)
+                    s = run.spread(totals)
+                    summary[v].append(s)
+                    cells.append(f"{pct(s)} ({statistics.median(totals):.0f})")
+                ratios = []
+                for r in rs:
+                    for c in variants.components_of(r):
+                        _, f, _ = variants.score_component(c, set())
+                        ratios.append(f"{1 / f:.2f}" if f else "-")
+                name = rs[0]["component"]["canonical_name"] if "component" in rs[0] else ""
+                P(f"| {item} {name}{' (guarded ' + str(guarded[item]) + ')' if guarded[item] else ''} | "
+                  f"{', '.join(ratios[:9])}{' ...' if len(ratios) > 9 else ''} | " + " | ".join(cells) + " |")
+            P("\n| Variant | Median spread | Mean spread | Worst | Items over 25% |")
+            P("|---|---|---|---|---|")
+            for v in VARIANTS:
+                xs = [x for x in summary[v] if x is not None]
+                P(f"| {vname(v)} | {pct(statistics.median(xs))} | {pct(statistics.mean(xs))} | {pct(max(xs))} | "
+                  f"{sum(x > 0.25 for x in xs)}/{len(xs)} |")
+            if factors:
+                fs = sorted(factors)
+                P(f"\nSum ratio over {len(fs)} component runs: median {statistics.median(fs):.2f}, "
+                  f"min {fs[0]:.2f}, max {fs[-1]:.2f}; within 0.9-1.1: {sum(0.9 <= x <= 1.1 for x in fs)}/{len(fs)}; "
+                  f"rescale skipped by guard: {sum(guarded.values())}.\n")
+        # matching changes made by the cooked variant
+        changed = {}
+        for r in e2e + p2:
+            for c in variants.components_of(r):
+                for i in c["ingredients"]:
+                    row = variants.pick(i["canonical_name"], i["type"], True)
+                    if row and row["fdc_id"] != i["fdc_id"]:
+                        changed[i["canonical_name"]] = (i["description"], i["kcal_per_100g"], row["description"], row["kcal_per_100g"])
+        if changed:
+            P("## Rows changed by the cooked variant\n")
+            P("| Canonical name | Pipeline row (kcal/100 g) | Cooked-aware row (kcal/100 g) |")
+            P("|---|---|---|")
+            for n, (a, ak, b, bk) in sorted(changed.items()):
+                P(f"| {n} | {a} ({ak:.0f}) | {b} ({bk:.0f}) |")
+            P("")
+
+
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--live"]
-    live = "--live" in sys.argv
-    if len(args) < 2 or args[0] not in ("e2e", "pass2", "report"):
+    argv, opts = sys.argv[1:], {}
+    for flag in ("--prompt", "--from"):
+        if flag in argv:
+            i = argv.index(flag)
+            opts[flag] = argv[i + 1]
+            del argv[i:i + 2]
+    live = "--live" in argv
+    args = [a for a in argv if a != "--live"]
+    if len(args) < 2 or args[0] not in ("e2e", "pass2", "report", "score"):
         sys.exit(__doc__)
+    if "--prompt" in opts:
+        PROMPT.update(name=opts["--prompt"], text=open(os.path.join(HERE, "prompts", opts["--prompt"] + ".txt")).read())
     cmd, label = args[0], args[1]
+    if cmd == "score":
+        cmd_score(args[1:])
+        sys.exit(0)
     repeats = int(args[2]) if len(args) > 2 else 3
     d = os.path.join(HERE, "runs", label)
     os.makedirs(d, exist_ok=True)
-    {"e2e": lambda: cmd_e2e(d, repeats, live), "pass2": lambda: cmd_pass2(d, repeats, live),
+    {"e2e": lambda: cmd_e2e(d, repeats, live), "pass2": lambda: cmd_pass2(d, repeats, live, opts.get("--from")),
      "report": lambda: cmd_report(d)}[cmd]()

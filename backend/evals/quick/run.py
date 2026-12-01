@@ -59,13 +59,13 @@ def context_prefix():  # utils.go buildContextPrefix
             f"- Timezone: {c['timeZone']}\n- Capture Time: {t.isoformat()}\n")
 
 
-def llm(stage, user_content):
-    """One structured-output call, shaped like service.go / utils.go."""
+def llm(stage, user_content, system=None):
+    """One structured-output call, shaped like service.go / utils.go. `system` overrides the snapshot prompt."""
     start = time.time()
     res = post("https://api.openai.com/v1/chat/completions", {
         "model": SNAP["model"],
         "reasoning_effort": SNAP["reasoning_effort"],
-        "messages": [{"role": "system", "content": SNAP[f"{stage}_prompt"]},
+        "messages": [{"role": "system", "content": system or SNAP[f"{stage}_prompt"]},
                      {"role": "user", "content": user_content}],
         "response_format": {"type": "json_schema", "json_schema": {
             "name": f"{stage}_decomposition", "strict": True, "schema": SNAP[f"{stage}_schema"]}},

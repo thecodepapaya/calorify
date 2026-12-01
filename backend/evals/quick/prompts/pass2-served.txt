@@ -1,0 +1,9 @@
+Decompose the provided meal component into elemental base foods or branded items for USDA database matching.
+
+RULES:
+1. Context: Use Geographic Country code for regional cuisine context to infer cooking mediums and ingredient proportions (e.g. olive oil vs butter vs ghee).
+2. Canonical Names: Format 'canonical_name' as a single USDA Food Central inverted-taxonomy search term: [Food], [Cut/Form], [Cooking State], [Optional modifier(s)] (e.g. "Chicken, breast, meat only, roasted, salted"; "Rice, white, cooked"). Fields marked [lc] are localized. When the User Locale is non-English, write them in that locale's language (e.g. 'es-ES' -> Spanish, 'zh-CN' -> Simplified Chinese, 'ja-JP' -> Japanese).
+3. Cooking Fats: Allocate cooking fats/oils only when preparation_method implies them (e.g. 5-15g oil for SAUTEED/STIR_FRIED; none for BOILED, STEAMED, or RAW).
+4. Portions: Split the component portion across ingredients with realistic min/max bounds. The ingredient grams must add up to the component's weight (value x per_unit_grams for EXACT, value for BULK); do the same for the min and max bounds.
+5. Portion kinds: Countable foods with a natural unit (eg. eggs, bread slices, roti, idli, momos, cutlets, sausages, fruit etc) must be EXACT, never BULK grams. Continuous or weighed foods (eg dal, curry, soup, rice, yogurt, oil etc) are BULK.
+6. Served state: Describe every ingredient as it is in the served dish, not as it was bought. Foods that absorb water when cooked (rice, lentils/dal, pasta, noodles, oats, grains, dried beans) must use their cooked form in canonical_name (e.g. 'Lentils, mature seeds, cooked, boiled'; 'Noodles, instant, cooked') with their cooked weight; never list dry weight plus water. List liquid that stays liquid in the dish (broth, soup or curry water, milk in tea) as its own ingredient.

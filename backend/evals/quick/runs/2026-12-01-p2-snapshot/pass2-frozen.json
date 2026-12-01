@@ -1,0 +1,496 @@
+[
+ {
+  "case": "ctrl-banana",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Bananas, raw",
+   "name": "Banana",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 1,
+    "min_value": 1,
+    "origin": "USER_STATED",
+    "per_unit_grams": 120,
+    "per_unit_max_grams": 150,
+    "per_unit_min_grams": 90,
+    "value": 1
+   },
+   "preparation_method": "RAW"
+  }
+ },
+ {
+  "case": "ctrl-rice-grams",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Rice, white, cooked",
+   "name": "White rice",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 150,
+    "min_value": 150,
+    "origin": "USER_STATED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 150
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "in-thali-unstated",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Roti, whole wheat, cooked",
+   "name": "Roti",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 3,
+    "min_value": 3,
+    "origin": "USER_STATED",
+    "per_unit_grams": 40,
+    "per_unit_max_grams": 50,
+    "per_unit_min_grams": 30,
+    "value": 3
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "in-thali-unstated",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Lentil dal, cooked",
+   "name": "Dal",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 120,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 180
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "in-thali-unstated",
+  "idx": 2,
+  "component": {
+   "canonical_name": "Rice, white, cooked",
+   "name": "Chawal",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 100,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 160
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "in-thali-unstated",
+  "idx": 3,
+  "component": {
+   "canonical_name": "Okra, cooked, with spices",
+   "name": "Bhindi sabzi",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 180,
+    "min_value": 80,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 120
+   },
+   "preparation_method": "SAUTEED"
+  }
+ },
+ {
+  "case": "in-thali-unstated",
+  "idx": 4,
+  "component": {
+   "canonical_name": "Raita, yogurt-based, with vegetables",
+   "name": "Raita",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 150,
+    "min_value": 50,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 100
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "in-idli-misspelled",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Idli, steamed",
+   "name": "Idli",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 2,
+    "origin": "USER_STATED",
+    "per_unit_grams": 45,
+    "per_unit_max_grams": 55,
+    "per_unit_min_grams": 35,
+    "value": 2
+   },
+   "preparation_method": "STEAMED"
+  }
+ },
+ {
+  "case": "in-idli-misspelled",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Soup, sambar",
+   "name": "Sambar",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 180,
+    "min_value": 100,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 140
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "in-idli-misspelled",
+  "idx": 2,
+  "component": {
+   "canonical_name": "Chutney, coconut",
+   "name": "Coconut chutney",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 50,
+    "min_value": 20,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 35
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "in-masala-dosa-removal",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Dosa, plain, cooked",
+   "name": "Plain dosa",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 1,
+    "min_value": 1,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": 100,
+    "per_unit_max_grams": 140,
+    "per_unit_min_grams": 70,
+    "value": 1
+   },
+   "preparation_method": "SHALLOW_FRIED"
+  }
+ },
+ {
+  "case": "in-hinglish-poha-chai",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Poha, prepared, cooked",
+   "name": "Poha",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 350,
+    "min_value": 200,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 275
+   },
+   "preparation_method": "SAUTEED"
+  }
+ },
+ {
+  "case": "in-hinglish-poha-chai",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Tea, black, with milk and sugar",
+   "name": "Chai (कम चीनी)",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 250,
+    "min_value": 150,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 200
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "in-butter-chicken-addition",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Chicken, butter chicken, cooked",
+   "name": "Butter chicken",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 350,
+    "min_value": 200,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 275
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "in-butter-chicken-addition",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Bread, naan, buttered",
+   "name": "Butter naan",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 2,
+    "min_value": 2,
+    "origin": "USER_STATED",
+    "per_unit_grams": 110,
+    "per_unit_max_grams": 150,
+    "per_unit_min_grams": 80,
+    "value": 2
+   },
+   "preparation_method": "BAKED"
+  }
+ },
+ {
+  "case": "in-butter-chicken-addition",
+  "idx": 2,
+  "component": {
+   "canonical_name": "Butter, salted",
+   "name": "Extra butter",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 25,
+    "min_value": 5,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 15
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "in-palak-tofu-substitution",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Spinach, Indian style, cooked",
+   "name": "Tofu palak",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 350,
+    "min_value": 200,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 275
+   },
+   "preparation_method": "SIMMERED"
+  }
+ },
+ {
+  "case": "us-burger-no-bun",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Cheeseburger, double patty, without bun",
+   "name": "Double cheeseburger (no bun)",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 1,
+    "min_value": 1,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": 300,
+    "per_unit_max_grams": 400,
+    "per_unit_min_grams": 220,
+    "value": 1
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "us-burger-no-bun",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Potatoes, french fries, fried",
+   "name": "French fries",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 200,
+    "min_value": 80,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 140
+   },
+   "preparation_method": "DEEP_FRIED"
+  }
+ },
+ {
+  "case": "kr-ramyun-branded",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Noodles, instant, spicy, cooked",
+   "name": "Shin Ramyun with egg",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 750,
+    "min_value": 450,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 600
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "mx-tacos-prep",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Tacos, chicken, grilled",
+   "name": "Tacos de pollo a la plancha",
+   "portion": {
+    "kind": "EXACT",
+    "max_value": 3,
+    "min_value": 3,
+    "origin": "USER_STATED",
+    "per_unit_grams": 100,
+    "per_unit_max_grams": 130,
+    "per_unit_min_grams": 75,
+    "value": 3
+   },
+   "preparation_method": "GRILLED"
+  }
+ },
+ {
+  "case": "mx-tacos-prep",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Guacamole",
+   "name": "Guacamole",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 60,
+    "min_value": 20,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 40
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "gb-full-english-partial",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Full English breakfast, cooked",
+   "name": "Full English breakfast",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 750,
+    "min_value": 300,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 500
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "it-carbonara-grams",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Spaghetti, carbonara, prepared",
+   "name": "Spaghetti alla carbonara",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 200,
+    "min_value": 200,
+    "origin": "USER_STATED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 200
+   },
+   "preparation_method": "UNKNOWN"
+  }
+ },
+ {
+  "case": "ng-jollof-plantain",
+  "idx": 0,
+  "component": {
+   "canonical_name": "Rice, jollof, cooked",
+   "name": "Jollof rice",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 400,
+    "min_value": 200,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 300
+   },
+   "preparation_method": "BOILED"
+  }
+ },
+ {
+  "case": "ng-jollof-plantain",
+  "idx": 1,
+  "component": {
+   "canonical_name": "Plantains, ripe, fried",
+   "name": "Fried plantain",
+   "portion": {
+    "kind": "BULK",
+    "max_value": 150,
+    "min_value": 60,
+    "origin": "MODEL_INFERRED",
+    "per_unit_grams": null,
+    "per_unit_max_grams": null,
+    "per_unit_min_grams": null,
+    "value": 100
+   },
+   "preparation_method": "DEEP_FRIED"
+  }
+ }
+]

@@ -8,7 +8,7 @@ Eval cases, dated evaluation records and standalone eval scripts for meal analys
 |---|---|
 | [`cases/`](cases/) | Case files: inputs and expectations |
 | [`records/`](records/) | Dated evaluation records, named `YYYY-MM-DD-<topic>.md` |
-| [`quick/`](quick/) | Standalone scripts that copy pipeline behaviour, and their raw run output in `quick/runs/` |
+| [`quick/`](quick/) | Standalone scripts that copy pipeline behaviour, eval-only prompt variants in `quick/prompts/`, and raw run output in `quick/runs/` |
 
 ## Case files
 
@@ -25,7 +25,8 @@ All in `quick/`. They copy pipeline behaviour instead of calling it, so a change
 
 | Script | Does | Model calls |
 |---|---|---|
-| [`golden.py`](quick/golden.py) | Golden set: e2e, pass 2 on frozen components, report. Dry run unless `--live` | About 117 to 135 per e2e run |
+| [`golden.py`](quick/golden.py) | Golden set: e2e, pass 2 on frozen components (`--from` another run), report, and `score` for offline variants. `--prompt` swaps in a pass-2 prompt from `quick/prompts/`. Dry run unless `--live` | About 117 to 135 per e2e run; `score` none |
+| [`variants.py`](quick/variants.py) | Offline hypothesis variants used by `golden.py score`: `rescale`, `cooked`, `units` | None (Ollama and USDA DB only) |
 | [`run.py`](quick/run.py) | 2026-11-17 baseline set: e2e, pass 2 on frozen components, USDA matching, report | About 100 per repeat |
 | [`name_probe.py`](quick/name_probe.py) | Dish-name matching against USDA rows | None (Ollama only) |
 | [`dump_snapshot.sh`](quick/dump_snapshot.sh) | Writes prompts, schemas and model settings from source to `snapshot.json` | None |
@@ -43,26 +44,28 @@ Usage: [golden set](cases/golden-cases.md#running), [baseline set](records/2026-
 | 2026-11-17 | [Pass-2 per-component split](records/2026-11-17-pass2-per-component-split.md) | Does one pass-2 call per component cut latency? | Five-component meal: pass 2 12.07 s to 6.97 s; with reasoning effort `none`, end to end 19.10 s to 11.03 s |
 | 2026-11-30 | [Dish name probe](records/2026-11-30-name-probe.md) | Do several names per dish find the right Survey row more often than one? | No: plain name 9/10, more names 8/10 or 5/10. No similarity cutoff separates right from wrong |
 | 2026-11-30 | [Golden set baseline](records/2026-11-30-golden-baseline.md) | Variance on 14 harder, global cases | Controls stable; median spread 17%, worst 354% (ramyun, cooked noodles matched a dry branded row). Modifiers did not stand out |
+| 2026-12-01 | [Variance hypotheses H1 to H4](records/2026-12-01-variance-hypotheses.md) | Do rescaling, a served-state pass-2 prompt, cooked-state USDA matching or a unit-weight table cut variance? | Served prompt plus cooked matching plus rescaling: e2e mean spread 44% to 23%, worst 351% to 59%. Rescaling alone inflates dry-grain dishes; unit table has little effect. USDA row choice is now the main source |
 
 ## What the records show so far
 
 Variance (the current priority):
 
 1. **Pass 2 is the main source.** On identical frozen components it spread up to 95% (2026-11-17, idli) and 58% (2026-11-30, idli again), with roti, sambar, dosa, chutney and carbonara at 23 to 41%.
-2. **Pass-2 grams are not tied to the component.** Ingredient grams summed to 0.54 to 1.4 times the component (2026-11-17), and a 1 g component still produced 396 kcal (2026-11-30). Rescaling to the component's weight is the first fix to test.
+2. **Pass-2 grams are not tied to the component.** Ingredient grams summed to 0.54 to 1.4 times the component (2026-11-17), and a 1 g component still produced 396 kcal (2026-11-30). Rescaling alone inflates dishes that pass 2 lists as dry grain or batter (dosa, poha); a prompt asking for served-state ingredients that add up brings 87% of sums within ±10% and removes those cases, and rescaling is then a safe net (2026-12-01).
 3. **Pass 2 keeps a dish whole or splits it, and optional ingredients come and go** (oil, sugar, onion, tomato).
 4. **Pass-1 unit weights vary** for countable foods (omelette 60 or 100 g, idli 40 to 50 g against USDA's 38 g), and pass 1 sometimes changes how many components it lists (tacos 2, 2, 1).
 5. **Not a major source in these samples:** stated modifications, Hinglish and non-Indian input, and single foods with stated amounts (0 to 2%).
+6. **Once pass-2 sizes are fixed, USDA row choice dominates:** near-identical names land on very different rows (bacon 898 or 146 kcal/100 g, plantain raw or green fried), and optional fats come and go (2026-12-01). A fixed unit-weight table had little effect.
 
 USDA matching:
 
-6. **Raw versus cooked** is not filtered: cooked potatoes matched the raw row; cooked noodles matched a dry branded row (2,510 kcal for one packet).
-7. **Wrong rows at low similarity** (coconut to ground veal, idli to black beans and rice), but right and wrong scores overlap, so a cutoff alone cannot decide (2026-11-17, 2026-11-30).
-8. **More names do not help dish matching;** the plain dish name works best (2026-11-30 probe).
+7. **Raw versus cooked** is not filtered: cooked potatoes matched the raw row; cooked noodles matched a dry branded row (2,510 kcal for one packet). A state-aware re-pick among the top rows removes these outliers (worst e2e 351% to 89%, 2026-12-01).
+8. **Wrong rows at low similarity** (coconut to ground veal, idli to black beans and rice), but right and wrong scores overlap, so a cutoff alone cannot decide (2026-11-17, 2026-11-30).
+9. **More names do not help dish matching;** the plain dish name works best (2026-11-30 probe).
 
 Latency:
 
-9. **Per-component pass 2 and reasoning effort `none`** brought a five-component meal from 24.82 s to 11.03 s locally. Two passes stay (2026-09-02).
+10. **Per-component pass 2 and reasoning effort `none`** brought a five-component meal from 24.82 s to 11.03 s locally. Two passes stay (2026-09-02).
 
 ## Planned harness
 

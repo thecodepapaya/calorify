@@ -74,4 +74,14 @@ python3 golden.py pass2 golden-<label> 3 --live # live: pass 2 again on the firs
 python3 golden.py report golden-<label>
 ```
 
-`pass2` freezes the first successful pass-1 output of each case, so its spread is pass 2 and USDA matching only. To test a hypothesis, run the set once on the current code as the baseline, change the code, run again under a new label, and compare the two reports. Like `run.py`, it copies pipeline behaviour, so the maintenance rule in [`backend/TODO.md`](../../TODO.md) applies.
+`pass2` freezes the first successful pass-1 output of each case, so its spread is pass 2 and USDA matching only. To test a hypothesis, run the set once on the current code as the baseline, change the code, run again under a new label, and compare the two reports.
+
+Hypotheses can also be tested without changing Go code:
+
+```bash
+python3 golden.py pass2 <label> 5 --from <frozen-label> --live          # same frozen components as another run
+python3 golden.py pass2 <label> 5 --from <frozen-label> --prompt pass2-served --live  # eval-only prompt in quick/prompts/
+python3 golden.py score <label> [<label> ...]                           # offline variants, no model calls
+```
+
+`score` recomputes calories from recorded runs under the variants in [`quick/variants.py`](../quick/variants.py): `rescale` (ingredient grams scaled to the component), `cooked` (USDA match respects cooked state) and `units` (USDA per-unit grams for countable foods), alone and combined. Runs recorded from 2026-12-01 keep each ingredient's raw portion, so `units` also applies to pass-2 ingredients. Like `run.py`, it copies pipeline behaviour, so the maintenance rule in [`backend/TODO.md`](../../TODO.md) applies.
