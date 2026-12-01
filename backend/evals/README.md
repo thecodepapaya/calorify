@@ -15,6 +15,7 @@ Eval cases, dated evaluation records and standalone eval scripts for meal analys
 | File | Used by | Contents |
 |---|---|---|
 | [`golden.cases.json`](cases/golden.cases.json) (v1) | `quick/golden.py` | 14 frozen inputs for repeated variance checks: Indian and global, modifiers, misspellings, branded. No accuracy references. Described in [golden-cases.md](cases/golden-cases.md) |
+| [`golden-references.json`](cases/golden-references.json) | `quick/golden.py accuracy` | USDA Survey energy density for 15 golden components, and totals for the 5 with stated amounts. Agreement with USDA, not ground truth |
 | [`baseline-2026-11-17.cases.json`](cases/baseline-2026-11-17.cases.json) | `quick/run.py` | The 13 inputs of the 2026-11-17 baseline; three single foods carry sourced calorie references |
 | [`meal-analysis.cases.json`](cases/meal-analysis.cases.json) (v3) | No runner yet | 12 cases across 11 countries, with expected components and portion bounds. Uses the retired `COUNT`/`AMOUNT` kinds; v4 is planned |
 | [`usda-resolver.cases.json`](cases/usda-resolver.cases.json) | `quick/run.py usda` | 115 groups of ingredient names, no gold rows yet |
@@ -25,8 +26,8 @@ All in `quick/`. They copy pipeline behaviour instead of calling it, so a change
 
 | Script | Does | Model calls |
 |---|---|---|
-| [`golden.py`](quick/golden.py) | Golden set: e2e, pass 2 on frozen components (`--from` another run), report, and `score` for offline variants. `--prompt` swaps in a pass-2 prompt from `quick/prompts/`. Dry run unless `--live` | About 117 to 135 per e2e run; `score` none |
-| [`variants.py`](quick/variants.py) | Offline hypothesis variants used by `golden.py score`: `rescale`, `cooked`, `units` | None (Ollama and USDA DB only) |
+| [`golden.py`](quick/golden.py) | Golden set: e2e, pass 2 on frozen components (`--from` another run), report, `score` for offline variants and `accuracy` against USDA Survey references. `--prompt` swaps in a pass-2 prompt from `quick/prompts/`. Dry run unless `--live` | About 117 to 135 per e2e run; `score` none |
+| [`variants.py`](quick/variants.py) | Offline hypothesis variants used by `golden.py score` and `accuracy`: `rescale`, `cooked`, `units`, and direct Survey dish matching | None (Ollama and USDA DB only) |
 | [`run.py`](quick/run.py) | 2026-11-17 baseline set: e2e, pass 2 on frozen components, USDA matching, report | About 100 per repeat |
 | [`name_probe.py`](quick/name_probe.py) | Dish-name matching against USDA rows | None (Ollama only) |
 | [`dump_snapshot.sh`](quick/dump_snapshot.sh) | Writes prompts, schemas and model settings from source to `snapshot.json` | None |
@@ -45,6 +46,7 @@ Usage: [golden set](cases/golden-cases.md#running), [baseline set](records/2026-
 | 2026-11-30 | [Dish name probe](records/2026-11-30-name-probe.md) | Do several names per dish find the right Survey row more often than one? | No: plain name 9/10, more names 8/10 or 5/10. No similarity cutoff separates right from wrong |
 | 2026-11-30 | [Golden set baseline](records/2026-11-30-golden-baseline.md) | Variance on 14 harder, global cases | Controls stable; median spread 17%, worst 354% (ramyun, cooked noodles matched a dry branded row). Modifiers did not stand out |
 | 2026-12-01 | [Variance hypotheses H1 to H4](records/2026-12-01-variance-hypotheses.md) | Do rescaling, a served-state pass-2 prompt, cooked-state USDA matching or a unit-weight table cut variance? | Served prompt plus cooked matching plus rescaling: e2e mean spread 44% to 23%, worst 351% to 59%. Rescaling alone inflates dry-grain dishes; unit table has little effect. USDA row choice is now the main source |
+| 2026-12-01 | [Accuracy and direct dish matching](records/2026-12-01-accuracy-and-dish-matching.md) | How close are calories to USDA Survey, and would matching pass-1 dishes straight to Survey rows beat pass 2? | Served prompt + rescale + cooked: 11/15 densities within 20%, stated totals 5% off. Dish matching is exact on a hit but stably wrong on a miss (roti to wheat cereal, −84%), and its totals inherit pass-1 unit weights; not without reviewed aliases |
 
 ## What the records show so far
 
@@ -62,6 +64,11 @@ USDA matching:
 7. **Raw versus cooked** is not filtered: cooked potatoes matched the raw row; cooked noodles matched a dry branded row (2,510 kcal for one packet). A state-aware re-pick among the top rows removes these outliers (worst e2e 351% to 89%, 2026-12-01).
 8. **Wrong rows at low similarity** (coconut to ground veal, idli to black beans and rice), but right and wrong scores overlap, so a cutoff alone cannot decide (2026-11-17, 2026-11-30).
 9. **More names do not help dish matching;** the plain dish name works best (2026-11-30 probe).
+
+Accuracy (against USDA Survey):
+
+11. **Starches and simple foods are within 0 to 8%; the misses are systematic:** oil in vegetable sabzi (+106 to +171%), milk in chai (−52 to −65%), fat in dal (−15 to −37%), cheese or tortilla in tacos (2026-12-01).
+12. **Direct Survey dish matching by similarity is not a replacement for pass 2:** wrong rows cannot be gated out by score or word overlap (2026-11-30 probe, 2026-12-01).
 
 Latency:
 

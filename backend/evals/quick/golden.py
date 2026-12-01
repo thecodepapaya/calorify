@@ -15,6 +15,9 @@ Commands (each writes into runs/<label>/):
   report <label>                                             print the tables as Markdown
   score  <label> [<label> ...]                               re-score recorded runs under the offline
                                                              variants in variants.py (no model calls)
+  accuracy <label> [<label> ...]                             compare recorded e2e runs with the USDA Survey
+                                                             references in ../cases/golden-references.json, for
+                                                             the pipeline, rescale+cooked and direct dish matching
 
 --prompt P uses prompts/P.txt as the pass-2 system prompt (eval-only variants; default: snapshot.json).
 Without --live, e2e and pass2 print how many model calls they would make and stop.
@@ -125,6 +128,25 @@ def cmd_pass2(d, repeats, live, src=None):
 
 # ---- report ---------------------------------------------------------------------
 
+def match_expected(case, runs):
+    """Map each expected key to [(run, component index)] over ok e2e runs. Plural-tolerant aliases;
+    required entries claim components first, so an optional entry only takes a component no required entry took."""
+    def matches(c, aliases):
+        return run.has_alias(c["canonical_name"] + " " + c["name"], aliases + [a + "s" for a in aliases])
+
+    claimed = {id(r): set() for r in runs}
+    found = {}
+    for exp in sorted(case["expect"], key=lambda e: bool(e.get("optional"))):
+        found[exp["key"]] = []
+        for r in runs:
+            m = [i for i, c in enumerate(r["pass1"]["components"])
+                 if i not in claimed[id(r)] and matches(c, exp["aliases"])]
+            if m:
+                claimed[id(r)].add(m[0])
+                found[exp["key"]].append((r, m[0]))
+    return found
+
+
 def cmd_report(d):
     P, pct, vals, spread, num = print, run.pct, run.vals, run.spread, run.num
     e2e, p2 = run.load(os.path.join(d, "e2e.jsonl")), run.load(os.path.join(d, "pass2.jsonl"))
@@ -166,25 +188,11 @@ def cmd_report(d):
     P("\n## Pass 1: expected components across repeats\n")
     P("| Case | Component | Found | Kind | Count / grams value | Per-unit grams | USDA per-unit | Nominal grams | Grams spread | Origin | Canonical names |")
     P("|---|---|---|---|---|---|---|---|---|---|---|")
-    def matches(c, aliases):  # plural-tolerant: "taco" also matches "Tacos"
-        return run.has_alias(c["canonical_name"] + " " + c["name"], aliases + [a + "s" for a in aliases])
-
     for case in GOLDEN["cases"]:
         ok = [r for r in by_case[case["id"]] if r["status"] == "ok"]
-        # Required entries claim components first; an optional entry only matches a component no required entry took.
-        order = sorted(case["expect"], key=lambda e: bool(e.get("optional")))
-        claimed = {id(r): set() for r in ok}
-        found = {}
-        for exp in order:
-            found[exp["key"]] = []
-            for r in ok:
-                m = [i for i, c in enumerate(r["pass1"]["components"])
-                     if i not in claimed[id(r)] and matches(c, exp["aliases"])]
-                if m:
-                    claimed[id(r)].add(m[0])
-                    found[exp["key"]].append(r["pass1"]["components"][m[0]])
+        found = match_expected(case, ok)
         for exp in case["expect"]:
-            hits = found[exp["key"]]
+            hits = [r["pass1"]["components"][i] for r, i in found[exp["key"]]]
             g = [run.grams(c["portion"])[1] for c in hits]
             ref = exp.get("perUnitGrams")
             key = exp["key"] + (" (optional)" if exp.get("optional") else "")
@@ -302,6 +310,99 @@ def cmd_score(labels):
             P("")
 
 
+METHODS = [
+    ("pipeline", lambda c: variants.score_component(c, set())[0]),
+    ("rescale+cooked", lambda c: variants.score_component(c, {"rescale", "cooked"})[0]),
+    ("dish", lambda c: variants.score_dish(c, False)[0]),
+    ("dish-gated", lambda c: variants.score_dish(c, True)[0]),
+]
+
+
+def err_cell(vals, ref):
+    """Median of the values and the median signed error against ref."""
+    if not vals:
+        return "-"
+    m = statistics.median(vals)
+    return f"{m:.0f} ({(m - ref) / ref * 100:+.0f}%)"
+
+
+def cmd_accuracy(labels):
+    P, pct = print, run.pct
+    refs = json.load(open(os.path.join(HERE, "../cases/golden-references.json")))["references"]
+    for label in labels:
+        e2e = [r for r in run.load(os.path.join(HERE, "runs", label, "e2e.jsonl")) if r["status"] == "ok"]
+        variants.prefetch(e2e)
+        variants.dish_rows([c["component"]["canonical_name"] for r in e2e for c in r["components"]])
+        by_case = collections.defaultdict(list)
+        for r in e2e:
+            by_case[r["case"]].append(r)
+        P(f"# Accuracy against USDA Survey: {label}\n")
+        P("Each cell: median over runs, then its error against the reference. Density is component kcal per 100 g "
+          "of the pass-1 component weight, so it ignores portion size. `dish` uses the nearest Survey row for every "
+          "component; `dish-gated` only when the row shares a non-generic word with the dish name, else rescale+cooked.\n")
+        density_err = {m: [] for m, _ in METHODS}
+        total_err = {m: [] for m, _ in METHODS}
+        rows_d, rows_t, picks = [], [], []
+        for ref in refs:
+            hits = match_expected(CASES[ref["case"]], by_case[ref["case"]])[ref["key"]]
+            comps = [r["components"][i] for r, i in hits]
+            cells_d, cells_t = [], []
+            for m, fn in METHODS:
+                dens, tots = [], []
+                for c in comps:
+                    k = fn(c)[1]
+                    g = run.grams(c["component"]["portion"])[1]
+                    tots.append(k)
+                    if g > 0:
+                        dens.append(k / g * 100)
+                cells_d.append(err_cell(dens, ref["kcalPer100g"]))
+                if dens:
+                    density_err[m].append((statistics.median(dens) - ref["kcalPer100g"]) / ref["kcalPer100g"])
+                if "grams" in ref:
+                    rk = ref["kcalPer100g"] * ref["grams"] / 100
+                    cells_t.append(err_cell(tots, rk))
+                    if tots:
+                        total_err[m].append((statistics.median(tots) - rk) / rk)
+            rows_d.append(f"| {ref['case']} | {ref['key']} | {ref['row']} | {ref['kcalPer100g']} | {len(comps)} | " + " | ".join(cells_d) + " |")
+            if "grams" in ref:
+                rows_t.append(f"| {ref['case']} | {ref['key']} | {ref['basis']} | {ref['kcalPer100g'] * ref['grams'] / 100:.0f} | " + " | ".join(cells_t) + " |")
+            chosen = collections.Counter()
+            for c in comps:
+                row = variants._dish.get(c["component"]["canonical_name"])
+                if row:
+                    ok = variants.dish_accepted(c["component"], row)
+                    chosen[f"{row['description']} ({row['kcal_per_100g']:.0f}{'' if ok else ', rejected'})"] += 1
+            picks.append(f"| {ref['case']} | {ref['key']} | {ref['row']} | {run.vals(chosen.elements())} |")
+        names = " | ".join(m for m, _ in METHODS)
+        P("## Energy density (kcal per 100 g)\n")
+        P(f"| Case | Component | Reference row | Ref | Runs | {names} |")
+        P("|---|---|---|---|---|" + "---|" * len(METHODS))
+        P("\n".join(rows_d))
+        P("\n## Totals where the amount is stated\n")
+        P(f"| Case | Component | Reference basis | Ref kcal | {names} |")
+        P("|---|---|---|---|" + "---|" * len(METHODS))
+        P("\n".join(rows_t))
+        P("\n## Summary\n")
+        P("Errors are per-reference medians; spread is per case over all components, as in `score`.\n")
+        P("| Method | Density: median abs error | Density: median signed | Density within 20% | Totals: median abs error | "
+          "Case spread: median | mean | worst |")
+        P("|---|---|---|---|---|---|---|---|")
+        for m, fn in METHODS:
+            d, t = density_err[m], total_err[m]
+            spreads = []
+            for cid, rs in by_case.items():
+                spreads.append(run.spread([sum(fn(c)[1] for c in r["components"]) for r in rs]))
+            sp = [x for x in spreads if x is not None]
+            P(f"| {m} | {pct(statistics.median(abs(x) for x in d))} | {pct(statistics.median(d))} | "
+              f"{sum(abs(x) <= 0.2 for x in d)}/{len(d)} | {pct(statistics.median(abs(x) for x in t))} | "
+              f"{pct(statistics.median(sp))} | {pct(statistics.mean(sp))} | {pct(max(sp))} |")
+        P("\n## Survey rows the dish method picked\n")
+        P("| Case | Component | Reference row | Rows picked (kcal/100 g), count |")
+        P("|---|---|---|---|")
+        P("\n".join(picks))
+        P("")
+
+
 if __name__ == "__main__":
     argv, opts = sys.argv[1:], {}
     for flag in ("--prompt", "--from"):
@@ -311,13 +412,13 @@ if __name__ == "__main__":
             del argv[i:i + 2]
     live = "--live" in argv
     args = [a for a in argv if a != "--live"]
-    if len(args) < 2 or args[0] not in ("e2e", "pass2", "report", "score"):
+    if len(args) < 2 or args[0] not in ("e2e", "pass2", "report", "score", "accuracy"):
         sys.exit(__doc__)
     if "--prompt" in opts:
         PROMPT.update(name=opts["--prompt"], text=open(os.path.join(HERE, "prompts", opts["--prompt"] + ".txt")).read())
     cmd, label = args[0], args[1]
-    if cmd == "score":
-        cmd_score(args[1:])
+    if cmd in ("score", "accuracy"):
+        (cmd_score if cmd == "score" else cmd_accuracy)(args[1:])
         sys.exit(0)
     repeats = int(args[2]) if len(args) > 2 else 3
     d = os.path.join(HERE, "runs", label)

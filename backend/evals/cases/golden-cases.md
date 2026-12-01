@@ -82,6 +82,7 @@ Hypotheses can also be tested without changing Go code:
 python3 golden.py pass2 <label> 5 --from <frozen-label> --live          # same frozen components as another run
 python3 golden.py pass2 <label> 5 --from <frozen-label> --prompt pass2-served --live  # eval-only prompt in quick/prompts/
 python3 golden.py score <label> [<label> ...]                           # offline variants, no model calls
+python3 golden.py accuracy <label> [<label> ...]                        # e2e runs against USDA Survey references
 ```
 
-`score` recomputes calories from recorded runs under the variants in [`quick/variants.py`](../quick/variants.py): `rescale` (ingredient grams scaled to the component), `cooked` (USDA match respects cooked state) and `units` (USDA per-unit grams for countable foods), alone and combined. Runs recorded from 2026-12-01 keep each ingredient's raw portion, so `units` also applies to pass-2 ingredients. Like `run.py`, it copies pipeline behaviour, so the maintenance rule in [`backend/TODO.md`](../../TODO.md) applies.
+`score` recomputes calories from recorded runs under the variants in [`quick/variants.py`](../quick/variants.py): `rescale` (ingredient grams scaled to the component), `cooked` (USDA match respects cooked state) and `units` (USDA per-unit grams for countable foods), alone and combined. Runs recorded from 2026-12-01 keep each ingredient's raw portion, so `units` also applies to pass-2 ingredients. `accuracy` compares e2e runs with [`golden-references.json`](golden-references.json) for the pipeline, `rescale+cooked`, and direct Survey dish matching (with and without a word-overlap gate). Like `run.py`, it copies pipeline behaviour, so the maintenance rule in [`backend/TODO.md`](../../TODO.md) applies.

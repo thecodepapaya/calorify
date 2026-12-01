@@ -187,3 +187,53 @@ def components_of(rec):
     if rec.get("status") != "ok":
         return []
     return rec["components"] if "components" in rec else [rec]
+
+
+# ---- dish matching: pass-1 component straight to a USDA Survey row, no pass 2 ---------------
+
+DISH_SQL = """
+SELECT row_to_json(t) FROM (
+  SELECT fdc_id, description, kcal_per_100g, 1 - (embedding <=> '{v}'::vector) AS similarity
+  FROM usda_foods WHERE data_type = 'survey_food' AND embedding IS NOT NULL
+  ORDER BY embedding <=> '{v}'::vector ASC LIMIT 1) t;
+"""
+# Words that say nothing about which dish it is; a gated match must share some other word.
+GENERIC = {"cooked", "fried", "with", "plain", "prepared", "steamed", "grilled", "style", "indian", "south", "homemade",
+           "sauce", "fresh", "white", "whole", "made", "without", "bowl", "home", "recipe", "restaurant", "from",
+           "added", "fat", "and", "the", "nfs", "type", "spicy", "instant", "boiled", "baked", "roasted", "chicken",
+           "beef", "pork", "vegetable", "vegetables", "meat", "rice", "cheese", "egg", "eggs", "potato", "potatoes"}
+_dish = {}
+
+
+def dish_rows(names):
+    todo = [n for n in dict.fromkeys(names) if n not in _dish]
+    if not todo:
+        return
+    emb = run.post(run.OLLAMA + "/api/embed", {"model": run.SNAP["embedding_model"],
+                                               "input": ["task: search result | query: " + n for n in todo]})["embeddings"]
+
+    def one(i):
+        vec = "[" + ",".join(f"{x:.6f}" for x in emb[i]) + "]"
+        out = subprocess.run(["docker", "exec", "-i", "usda_db", "psql", "-U", "user", "-d", "usda_db", "-At"],
+                             input=DISH_SQL.format(v=vec), capture_output=True, text=True, check=True).stdout
+        return json.loads(out.strip()) if out.strip() else None
+
+    with cf.ThreadPoolExecutor(run.WORKERS) as ex:
+        for n, row in zip(todo, ex.map(one, range(len(todo)))):
+            _dish[n] = row
+
+
+def dish_accepted(comp, row):
+    """Gate: the Survey row shares a non-generic word (plural-tolerant) with the component's names."""
+    def ws(t):
+        return {w.rstrip("s") for w in words(t) if len(w) >= 3} - {g.rstrip("s") for g in GENERIC}
+    return bool(ws(comp["canonical_name"] + " " + comp["name"]) & ws(row["description"]))
+
+
+def score_dish(rec_comp, gated, fallback=("rescale", "cooked")):
+    """kcal triple and the row used (None when the gate fell back to pass 2)."""
+    comp = rec_comp["component"]
+    row = _dish.get(comp["canonical_name"])
+    if row is None or (gated and not dish_accepted(comp, row)):
+        return score_component(rec_comp, set(fallback))[0], None
+    return [round(row["kcal_per_100g"] * g / 100) for g in run.grams(comp["portion"])], row

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "description": "Calorie references for golden.cases.json components that have a USDA Survey (FNDDS) row. kcalPer100g is the row's energy density; grams is set only when the input states the amount, or a count with a USDA unit weight (cited in golden.cases.json). These measure agreement with USDA Survey, not ground truth. Used by quick/golden.py accuracy.",
+  "references": [
+    {"case": "ctrl-banana", "key": "banana", "fdc": 2709224, "row": "Banana, raw", "kcalPer100g": 97, "grams": 126, "basis": "1 banana x 126 g"},
+    {"case": "ctrl-rice-grams", "key": "rice", "fdc": 2708403, "row": "Rice, white, cooked, NS as to fat", "kcalPer100g": 129, "grams": 150, "basis": "150 g stated"},
+    {"case": "in-thali-unstated", "key": "roti", "fdc": 2707713, "row": "Bread, chappatti or roti", "kcalPer100g": 299, "grams": 120, "basis": "3 x 40 g (medium)"},
+    {"case": "in-thali-unstated", "key": "dal", "fdc": 2707427, "row": "Dal", "kcalPer100g": 145},
+    {"case": "in-thali-unstated", "key": "rice", "fdc": 2708403, "row": "Rice, white, cooked, NS as to fat", "kcalPer100g": 129},
+    {"case": "in-thali-unstated", "key": "bhindi", "fdc": 2709947, "row": "Okra, fresh, cooked, fat added", "kcalPer100g": 59},
+    {"case": "in-idli-misspelled", "key": "idli", "fdc": 2708346, "row": "Idli", "kcalPer100g": 128, "grams": 76, "basis": "2 x 38 g"},
+    {"case": "in-idli-misspelled", "key": "sambar", "fdc": 2707430, "row": "Sambar, vegetable stew", "kcalPer100g": 86},
+    {"case": "in-masala-dosa-removal", "key": "dosa", "fdc": 2708347, "row": "Dosa, plain (filling removed)", "kcalPer100g": 210},
+    {"case": "in-hinglish-poha-chai", "key": "chai", "fdc": 2710506, "row": "Tea, hot, with milk (input says less sugar)", "kcalPer100g": 51},
+    {"case": "in-butter-chicken-addition", "key": "naan", "fdc": 2707613, "row": "Bread, naan", "kcalPer100g": 311},
+    {"case": "us-burger-no-bun", "key": "fries", "fdc": 2709456, "row": "Potato, french fries, NFS (restaurant 289, fast food 312)", "kcalPer100g": 225},
+    {"case": "kr-ramyun-branded", "key": "ramyun", "fdc": 2709152, "row": "Soup, ramen noodles, water added", "kcalPer100g": 66},
+    {"case": "mx-tacos-prep", "key": "taco", "fdc": 2708519, "row": "Taco, corn tortilla, chicken, cheese", "kcalPer100g": 211, "grams": 315, "basis": "3 x 105 g"},
+    {"case": "mx-tacos-prep", "key": "guacamole", "fdc": 2709307, "row": "Guacamole, NFS", "kcalPer100g": 155}
+  ]
+}
