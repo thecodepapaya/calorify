@@ -1,0 +1,447 @@
+{
+ "version": 1,
+ "description": "Acceptable USDA rows for ingredient names written by pass 2 in the golden runs, labelled by hand on 2026-12-01 for the Jev reranking eval. Covers the names where Jev or the pipeline picked rows more than 15% apart in kcal, ranked by calories at stake (95% of it), plus names from the candidate recall probe.",
+ "rule": "A pick is acceptable if its fdc_id is listed, or its kcal per 100 g is within 10% of a listed row's. \"none\" means no shortlisted row is right, so \"None of these\" is the right answer. Rows follow the state the name says (raw, dry, cooked); added fat is listed separately by pass 2, so plain cooked rows are preferred.",
+ "labels": {
+  "Bacon, back, cooked": {
+   "acceptable": [
+    1973098
+   ]
+  },
+  "Bacon, back, cooked, grilled": {
+   "acceptable": [
+    1973098
+   ]
+  },
+  "Bacon, back, cooked, pan-fried": {
+   "acceptable": [
+    168383,
+    1973098
+   ],
+   "note": "back-bacon rows; kcal below UK back bacon"
+  },
+  "Bacon, pork, back, cooked, fried": {
+   "acceptable": [
+    1973098
+   ]
+  },
+  "Bacon, pork, back, cooked, grilled": {
+   "acceptable": [
+    1973098
+   ]
+  },
+  "Bacon, pork, back, cooked, pan-fried": {
+   "acceptable": [
+    1973098
+   ],
+   "note": "back bacon; not streaky, not rendered fat"
+  },
+  "Beans, baked, canned, heated": {
+   "acceptable": [
+    2707390,
+    175182,
+    175185
+   ]
+  },
+  "Beef, ground, cooked, patty": {
+   "acceptable": [
+    2705855,
+    1662571,
+    171797
+   ]
+  },
+  "Cheese, American, pasteurized process": {
+   "acceptable": [
+    2032615,
+    325198,
+    2705764
+   ],
+   "note": "not low fat"
+  },
+  "Cheese, American, pasteurized process, sliced": {
+   "acceptable": [
+    1019551,
+    2705764,
+    325198,
+    1989472
+   ],
+   "note": "not low fat"
+  },
+  "Cheese, American, pasteurized, slices": {
+   "acceptable": [
+    2056651,
+    325198,
+    2705764
+   ],
+   "note": "not low fat"
+  },
+  "Cheese, Pecorino Romano": {
+   "acceptable": [
+    171249,
+    1995743
+   ]
+  },
+  "Chicken, breast, meat only, cooked": {
+   "acceptable": [
+    171478,
+    171477
+   ]
+  },
+  "Chicken, breast, meat only, grilled": {
+   "acceptable": [
+    171534,
+    2705968
+   ]
+  },
+  "Coconut, meat, fresh, grated": {
+   "acceptable": [
+    2707500,
+    170169
+   ]
+  },
+  "Coconut, meat, raw": {
+   "acceptable": [
+    170169
+   ]
+  },
+  "Ginger, cooked": {
+   "acceptable": [
+    169231
+   ],
+   "note": "raw row acceptable; pickled is wrong"
+  },
+  "Idli, steamed": {
+   "acceptable": [
+    2708346
+   ]
+  },
+  "Milk, whole, fluid": {
+   "acceptable": [
+    2705385,
+    746782,
+    171265,
+    172217
+   ],
+   "note": "not buttermilk"
+  },
+  "Mushroom, cooked": {
+   "acceptable": [
+    2709938,
+    2710797
+   ]
+  },
+  "Mushrooms, cooked": {
+   "acceptable": [
+    2709938,
+    2710797
+   ]
+  },
+  "Mushrooms, white, cooked": {
+   "acceptable": [
+    168537
+   ],
+   "note": "not battered fried"
+  },
+  "Noodles, instant, cooked": {
+   "acceptable": [
+    2708352
+   ]
+  },
+  "Noodles, instant, ramen, cooked": {
+   "acceptable": [
+    2708352
+   ]
+  },
+  "Noodles, instant, ramen, dry": {
+   "acceptable": [
+    401923
+   ],
+   "note": "name says dry"
+  },
+  "Noodles, instant, ramen, prepared": {
+   "acceptable": [
+    2709152
+   ],
+   "note": "prepared ramen with water"
+  },
+  "Noodles, instant, spicy, cooked": {
+   "acceptable": [
+    2708352
+   ],
+   "note": "cooked noodles; dry branded rows wrong"
+  },
+  "Noodles, ramen, instant, cooked": {
+   "acceptable": [
+    2708352
+   ]
+  },
+  "Oil, vegetable": {
+   "acceptable": [
+    2023883,
+    2710180,
+    172337,
+    172370
+   ]
+  },
+  "Oil, vegetable, cooking": {
+   "acceptable": [
+    2009645,
+    2710180,
+    171413
+   ]
+  },
+  "Okra, cooked": {
+   "acceptable": [
+    169261
+   ],
+   "note": "plain cooked; oil is listed separately in pass 2"
+  },
+  "Pasta, dry, cooked": {
+   "acceptable": [
+    2708357,
+    169737
+   ]
+  },
+  "Pasta, dry, spaghetti": {
+   "acceptable": [
+    168927
+   ],
+   "note": "name says dry"
+  },
+  "Peppers, sweet, red, cooked": {
+   "acceptable": [
+    2709977
+   ]
+  },
+  "Plantains, cooked": {
+   "acceptable": [
+    2709558,
+    2709559
+   ]
+  },
+  "Plantains, ripe, cooked": {
+   "acceptable": [
+    2709558,
+    2709561,
+    2709562,
+    2709559,
+    169131
+   ]
+  },
+  "Plantains, ripe, fried": {
+   "acceptable": [
+    2709559
+   ],
+   "note": "ripe plantain cooked with oil; green fried is wrong"
+  },
+  "Pork, bacon, back, cooked, fried": {
+   "acceptable": [
+    1973098
+   ]
+  },
+  "Pork, cured, bacon, cooked": {
+   "acceptable": [
+    2705889,
+    167914
+   ]
+  },
+  "Pork, cured, pancetta, cooked": {
+   "acceptable": [
+    2705889,
+    167914
+   ]
+  },
+  "Potato, brown, hash brown, cooked": {
+   "acceptable": [
+    2709483,
+    170036,
+    2709486
+   ]
+  },
+  "Potato, hash brown, cooked": {
+   "acceptable": [
+    2709483,
+    170036,
+    170044,
+    2709486
+   ]
+  },
+  "Potatoes, french fried": {
+   "acceptable": [
+    2709458
+   ]
+  },
+  "Potatoes, french fries, deep-fried": {
+   "acceptable": [
+    2709457,
+    2709458
+   ]
+  },
+  "Potatoes, french fries, fried": {
+   "acceptable": [
+    2709458,
+    2709457
+   ]
+  },
+  "Potatoes, hash brown, cooked": {
+   "acceptable": [
+    170036,
+    2709483,
+    170044
+   ]
+  },
+  "Rice, flakes, cooked": {
+   "acceptable": [
+    "none"
+   ],
+   "note": "no cooked rice-flake row listed"
+  },
+  "Rice, flattened, cooked": {
+   "acceptable": [
+    356556,
+    2710788
+   ],
+   "note": "cooked rice as proxy for cooked poha"
+  },
+  "Rice, white, cooked": {
+   "acceptable": [
+    356556,
+    2708408,
+    2710788,
+    2708403
+   ]
+  },
+  "Rice, white, long-grain, cooked": {
+   "acceptable": [
+    169757,
+    2710788,
+    168878,
+    169759
+   ]
+  },
+  "Rice, white, raw": {
+   "acceptable": [
+    169756,
+    2512381
+   ],
+   "note": "name says raw (batter grain)"
+  },
+  "Sausage, pork, cooked": {
+   "acceptable": [
+    2706191
+   ]
+  },
+  "Sausage, pork, cooked, pan-fried": {
+   "acceptable": [
+    174578
+   ]
+  },
+  "Soup, broth, prepared from instant ramen seasoning": {
+   "acceptable": [
+    "none"
+   ],
+   "note": "no broth-only row listed"
+  },
+  "Soup, broth, ramen, prepared": {
+   "acceptable": [
+    171583,
+    "none"
+   ],
+   "note": "broth only (noodles listed separately); ramen soup row counts noodles twice"
+  },
+  "Soup, instant ramen, prepared": {
+   "acceptable": [
+    2709152
+   ],
+   "note": "closest listed; no broth-only row"
+  },
+  "Soup, ramen broth, prepared": {
+   "acceptable": [
+    "none"
+   ],
+   "note": "no broth-only row listed"
+  },
+  "Spinach, cooked": {
+   "acceptable": [
+    168463,
+    2710791
+   ],
+   "note": "plain cooked; fat listed separately"
+  },
+  "Tofu, cooked": {
+   "acceptable": [
+    2038883
+   ],
+   "note": "not fried"
+  },
+  "Tofu, raw": {
+   "acceptable": [
+    172476,
+    172475
+   ]
+  },
+  "Tomato, cooked": {
+   "acceptable": [
+    170050,
+    2710795
+   ]
+  },
+  "Tomatoes, cooked": {
+   "acceptable": [
+    170050,
+    2710795
+   ]
+  },
+  "Tortilla, corn, cooked": {
+   "acceptable": [
+    2707823
+   ]
+  },
+  "Tortilla, corn, ready-to-heat": {
+   "acceptable": [
+    2707823,
+    175036
+   ]
+  },
+  "Vegetables, mixed, cooked": {
+   "acceptable": [
+    2034320,
+    2710030
+   ],
+   "note": "sambar vegetables, no added fat"
+  },
+  "Water": {
+   "acceptable": [
+    2710707
+   ],
+   "note": "branded WATER at 42 kcal is wrong"
+  },
+  "Wheat flour, whole grain": {
+   "acceptable": [
+    168893,
+    168944
+   ],
+   "note": "not oat flour"
+  },
+  "Wheat flour, whole-grain": {
+   "acceptable": [
+    2023836,
+    790085,
+    168944
+   ]
+  },
+  "Wheat, whole grain flour, cooked": {
+   "acceptable": [
+    "none"
+   ],
+   "note": "roti; no listed row is roti"
+  },
+  "Wheat, whole grain, flour": {
+   "acceptable": [
+    790085,
+    2023836,
+    168944
+   ]
+  }
+ }
+}

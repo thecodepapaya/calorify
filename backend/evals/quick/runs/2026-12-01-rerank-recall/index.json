@@ -1,0 +1,526 @@
+{
+ "runs": [
+  "2026-11-30-golden-baseline",
+  "2026-12-01-p2-snapshot",
+  "2026-12-01-p2-served",
+  "2026-12-01-e2e-snapshot",
+  "2026-12-01-e2e-served"
+ ],
+ "names": 428,
+ "uses": 2664,
+ "different": [
+  {
+   "name": "Cashew nuts, raw",
+   "type": "BASE",
+   "uses": 8,
+   "default": {
+    "src": "base",
+    "fdc_id": 170162,
+    "description": "Nuts, cashew nuts, raw",
+    "kcal_per_100g": 553,
+    "similarity": 0.9003603759650801
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2515374,
+    "description": "Nuts, cashew nuts, raw",
+    "kcal_per_100g": 533,
+    "similarity": 0.9003603759650801
+   }
+  },
+  {
+   "name": "Cheese, parmesan",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 171247,
+    "description": "Cheese, parmesan, grated",
+    "kcal_per_100g": 420,
+    "similarity": 0.8998925179019762
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 325036,
+    "description": "Cheese, parmesan, grated",
+    "kcal_per_100g": 421,
+    "similarity": 0.8998925179019762
+   }
+  },
+  {
+   "name": "Cheese, parmesan, grated",
+   "type": "BASE",
+   "uses": 9,
+   "default": {
+    "src": "base",
+    "fdc_id": 171247,
+    "description": "Cheese, parmesan, grated",
+    "kcal_per_100g": 420,
+    "similarity": 0.9286936905068574
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 325036,
+    "description": "Cheese, parmesan, grated",
+    "kcal_per_100g": 421,
+    "similarity": 0.9286936905068574
+   }
+  },
+  {
+   "name": "Coconut, meat, fresh, grated",
+   "type": "BASE",
+   "uses": 4,
+   "default": {
+    "src": "base",
+    "fdc_id": 167903,
+    "description": "Pork, fresh, ground, cooked",
+    "kcal_per_100g": 297,
+    "similarity": 0.7774886124577791
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2707500,
+    "description": "Coconut, fresh",
+    "kcal_per_100g": 354,
+    "similarity": 0.8439215673184955
+   }
+  },
+  {
+   "name": "Coconut, meat, raw",
+   "type": "BASE",
+   "uses": 10,
+   "default": {
+    "src": "base",
+    "fdc_id": 175290,
+    "description": "Veal, ground, raw",
+    "kcal_per_100g": 197,
+    "similarity": 0.7792322155587962
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 170169,
+    "description": "Nuts, coconut meat, raw",
+    "kcal_per_100g": 354,
+    "similarity": 0.8753778486995732
+   }
+  },
+  {
+   "name": "Cream, heavy, fluid",
+   "type": "BASE",
+   "uses": 5,
+   "default": {
+    "src": "base",
+    "fdc_id": 2705597,
+    "description": "Cream, heavy",
+    "kcal_per_100g": 343,
+    "similarity": 0.8777684105823975
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2346386,
+    "description": "Cream, heavy",
+    "kcal_per_100g": 336,
+    "similarity": 0.8777684105823975
+   }
+  },
+  {
+   "name": "Cucumber, with peel, raw",
+   "type": "BASE",
+   "uses": 16,
+   "default": {
+    "src": "base",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "kcal_per_100g": 15,
+    "similarity": 0.9221314195484389
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2346406,
+    "description": "Cucumber, with peel, raw",
+    "kcal_per_100g": 13.9,
+    "similarity": 0.9221314195484389
+   }
+  },
+  {
+   "name": "Cucumbers, with peel, raw",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 168409,
+    "description": "Cucumber, with peel, raw",
+    "kcal_per_100g": 15,
+    "similarity": 0.9028216815291302
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2346406,
+    "description": "Cucumber, with peel, raw",
+    "kcal_per_100g": 13.9,
+    "similarity": 0.9028216815291302
+   }
+  },
+  {
+   "name": "Garlic, raw",
+   "type": "BASE",
+   "uses": 20,
+   "default": {
+    "src": "base",
+    "fdc_id": 2709786,
+    "description": "Garlic, raw",
+    "kcal_per_100g": 143,
+    "similarity": 0.9183521720802681
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 1104647,
+    "description": "Garlic, raw",
+    "kcal_per_100g": 143,
+    "similarity": 0.9183521720802681
+   }
+  },
+  {
+   "name": "Idli, steamed",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 2706353,
+    "description": "Oysters, steamed",
+    "kcal_per_100g": 65,
+    "similarity": 0.7485324297749367
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2708346,
+    "description": "Idli",
+    "kcal_per_100g": 128,
+    "similarity": 0.8392313101657056
+   }
+  },
+  {
+   "name": "Mustard seed, whole, dried",
+   "type": "BASE",
+   "uses": 2,
+   "default": {
+    "src": "base",
+    "fdc_id": 170929,
+    "description": "Spices, mustard seed, ground",
+    "kcal_per_100g": 508,
+    "similarity": 0.8064295072644182
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 170150,
+    "description": "Seeds, sesame seeds, whole, dried",
+    "kcal_per_100g": 573,
+    "similarity": 0.8102013612274521
+   }
+  },
+  {
+   "name": "Mustard seed, whole, raw",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 2709606,
+    "description": "Mustard greens, raw",
+    "kcal_per_100g": 27,
+    "similarity": 0.8453931120274883
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 169256,
+    "description": "Mustard greens, raw",
+    "kcal_per_100g": 27,
+    "similarity": 0.8453931120274883
+   }
+  },
+  {
+   "name": "Mustard seed, yellow",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 172234,
+    "description": "Mustard, prepared, yellow",
+    "kcal_per_100g": 60,
+    "similarity": 0.8467030068347013
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 326698,
+    "description": "Mustard, prepared, yellow",
+    "kcal_per_100g": 61,
+    "similarity": 0.8467030068347013
+   }
+  },
+  {
+   "name": "Mustard, prepared",
+   "type": "BASE",
+   "uses": 2,
+   "default": {
+    "src": "base",
+    "fdc_id": 172234,
+    "description": "Mustard, prepared, yellow",
+    "kcal_per_100g": 60,
+    "similarity": 0.9086447630392022
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 326698,
+    "description": "Mustard, prepared, yellow",
+    "kcal_per_100g": 61,
+    "similarity": 0.9086447630392022
+   }
+  },
+  {
+   "name": "Oil, coconut",
+   "type": "BASE",
+   "uses": 36,
+   "default": {
+    "src": "base",
+    "fdc_id": 171412,
+    "description": "Oil, coconut",
+    "kcal_per_100g": 892,
+    "similarity": 0.9231186921719166
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 330458,
+    "description": "Oil, coconut",
+    "kcal_per_100g": 833,
+    "similarity": 0.9231186921719166
+   }
+  },
+  {
+   "name": "Oil, vegetable, canola",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 748278,
+    "description": "Oil, canola",
+    "kcal_per_100g": 884,
+    "similarity": 0.9024981056172986
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 172336,
+    "description": "Oil, canola",
+    "kcal_per_100g": 884,
+    "similarity": 0.9024981056172986
+   }
+  },
+  {
+   "name": "Onion, raw",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 2709795,
+    "description": "Onions, raw",
+    "kcal_per_100g": 38,
+    "similarity": 0.9192655875049882
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 170000,
+    "description": "Onions, raw",
+    "kcal_per_100g": 40,
+    "similarity": 0.9192655875049882
+   }
+  },
+  {
+   "name": "Rice, flakes, cooked",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 2708356,
+    "description": "Rice noodles, cooked",
+    "kcal_per_100g": 107,
+    "similarity": 0.8218466288407807
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2708402,
+    "description": "Rice, cooked, NFS",
+    "kcal_per_100g": 129,
+    "similarity": 0.8262773880995777
+   }
+  },
+  {
+   "name": "Sambar powder",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 170924,
+    "description": "Spices, curry powder",
+    "kcal_per_100g": 325,
+    "similarity": 0.7796228699641157
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2707430,
+    "description": "Sambar, vegetable stew",
+    "kcal_per_100g": 86,
+    "similarity": 0.7869641096677519
+   }
+  },
+  {
+   "name": "Seasoning mix, instant noodle, spicy",
+   "type": "BRANDED",
+   "uses": 1,
+   "default": {
+    "src": "branded",
+    "fdc_id": 2034239,
+    "description": "CHILI SEASONING MIX",
+    "kcal_per_100g": 286,
+    "similarity": 0.8151581598087042
+   },
+   "exact": {
+    "src": "branded",
+    "fdc_id": 1923540,
+    "description": "CHILI SEASONING MIX",
+    "kcal_per_100g": 312,
+    "similarity": 0.8151581598087042
+   }
+  },
+  {
+   "name": "Soup, broth, prepared from instant ramen seasoning",
+   "type": "BRANDED",
+   "uses": 1,
+   "default": {
+    "src": "branded",
+    "fdc_id": 2032445,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8214439324008974
+   },
+   "exact": {
+    "src": "branded",
+    "fdc_id": 2029386,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8214439324008974
+   }
+  },
+  {
+   "name": "Soup, broth, ramen, prepared",
+   "type": "BRANDED",
+   "uses": 2,
+   "default": {
+    "src": "branded",
+    "fdc_id": 2032445,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8474839976374215
+   },
+   "exact": {
+    "src": "branded",
+    "fdc_id": 2029386,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8474839976374215
+   }
+  },
+  {
+   "name": "Soup, instant ramen, prepared",
+   "type": "BRANDED",
+   "uses": 2,
+   "default": {
+    "src": "branded",
+    "fdc_id": 2032445,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8476325001062017
+   },
+   "exact": {
+    "src": "branded",
+    "fdc_id": 2029386,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8476325001062017
+   }
+  },
+  {
+   "name": "Soup, ramen broth, prepared",
+   "type": "BRANDED",
+   "uses": 1,
+   "default": {
+    "src": "branded",
+    "fdc_id": 2032445,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8530025815374875
+   },
+   "exact": {
+    "src": "branded",
+    "fdc_id": 2029386,
+    "description": "RAMEN NOODLE SOUP",
+    "kcal_per_100g": 442,
+    "similarity": 0.8530025815374875
+   }
+  },
+  {
+   "name": "Sugar, granulated",
+   "type": "BASE",
+   "uses": 22,
+   "default": {
+    "src": "base",
+    "fdc_id": 169655,
+    "description": "Sugars, granulated",
+    "kcal_per_100g": 387,
+    "similarity": 0.922816212345413
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 746784,
+    "description": "Sugars, granulated",
+    "kcal_per_100g": 385,
+    "similarity": 0.922816212345413
+   }
+  },
+  {
+   "name": "Sugars, granulated",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 169655,
+    "description": "Sugars, granulated",
+    "kcal_per_100g": 387,
+    "similarity": 0.9417833092903481
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 746784,
+    "description": "Sugars, granulated",
+    "kcal_per_100g": 385,
+    "similarity": 0.9417833092903481
+   }
+  },
+  {
+   "name": "Tomatoes, canned, crushed",
+   "type": "BASE",
+   "uses": 1,
+   "default": {
+    "src": "base",
+    "fdc_id": 170501,
+    "description": "Tomatoes, crushed, canned",
+    "kcal_per_100g": 32,
+    "similarity": 0.9320005733967186
+   },
+   "exact": {
+    "src": "base",
+    "fdc_id": 2685581,
+    "description": "Tomatoes, crushed, canned",
+    "kcal_per_100g": 32.3,
+    "similarity": 0.9320005733967186
+   }
+  }
+ ]
+}

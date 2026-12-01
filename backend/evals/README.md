@@ -15,6 +15,7 @@ Eval cases, dated evaluation records and standalone eval scripts for meal analys
 | File | Used by | Contents |
 |---|---|---|
 | [`golden.cases.json`](cases/golden.cases.json) (v1) | `quick/golden.py` | 14 frozen inputs for repeated variance checks: Indian and global, modifiers, misspellings, branded. No accuracy references. Described in [golden-cases.md](cases/golden-cases.md) |
+| [`usda-row-labels.json`](cases/usda-row-labels.json) | `quick/jev_report.py` | Acceptable USDA rows for 70 ingredient names from the golden runs, by calories at stake; hand-labelled |
 | [`golden-references.json`](cases/golden-references.json) | `quick/golden.py accuracy` | USDA Survey energy density for 15 golden components, and totals for the 5 with stated amounts. Agreement with USDA, not ground truth |
 | [`baseline-2026-11-17.cases.json`](cases/baseline-2026-11-17.cases.json) | `quick/run.py` | The 13 inputs of the 2026-11-17 baseline; three single foods carry sourced calorie references |
 | [`meal-analysis.cases.json`](cases/meal-analysis.cases.json) (v3) | No runner yet | 12 cases across 11 countries, with expected components and portion bounds. Uses the retired `COUNT`/`AMOUNT` kinds; v4 is planned |
@@ -29,6 +30,8 @@ All in `quick/`. They copy pipeline behaviour instead of calling it, so a change
 | [`golden.py`](quick/golden.py) | Golden set: e2e, pass 2 on frozen components (`--from` another run), report, `score` for offline variants and `accuracy` against USDA Survey references. `--prompt` swaps in a pass-2 prompt from `quick/prompts/`. Dry run unless `--live` | About 117 to 135 per e2e run; `score` none |
 | [`variants.py`](quick/variants.py) | Offline hypothesis variants used by `golden.py score` and `accuracy`: `rescale`, `cooked`, `units`, and direct Survey dish matching | None (Ollama and USDA DB only) |
 | [`run.py`](quick/run.py) | 2026-11-17 baseline set: e2e, pass 2 on frozen components, USDA matching, report | About 100 per repeat |
+| [`jev_eval.py`](quick/jev_eval.py) | Jev experiments on the recorded golden runs: latency, USDA row choice, grams, dish rows, portions, other decisions, direct calories. Client in [`jev.py`](quick/jev.py); analysis in [`jev_report.py`](quick/jev_report.py) | Jev only; needs a TypeSafe key |
+| [`rerank_probe.py`](quick/rerank_probe.py) | Candidate recall for USDA reranking, and the pipeline's vector search against an exact scan | None (Ollama and USDA DB only) |
 | [`name_probe.py`](quick/name_probe.py) | Dish-name matching against USDA rows | None (Ollama only) |
 | [`dump_snapshot.sh`](quick/dump_snapshot.sh) | Writes prompts, schemas and model settings from source to `snapshot.json` | None |
 
@@ -47,6 +50,8 @@ Usage: [golden set](cases/golden-cases.md#running), [baseline set](records/2026-
 | 2026-11-30 | [Golden set baseline](records/2026-11-30-golden-baseline.md) | Variance on 14 harder, global cases | Controls stable; median spread 17%, worst 354% (ramyun, cooked noodles matched a dry branded row). Modifiers did not stand out |
 | 2026-12-01 | [Variance hypotheses H1 to H4](records/2026-12-01-variance-hypotheses.md) | Do rescaling, a served-state pass-2 prompt, cooked-state USDA matching or a unit-weight table cut variance? | Served prompt plus cooked matching plus rescaling: e2e mean spread 44% to 23%, worst 351% to 59%. Rescaling alone inflates dry-grain dishes; unit table has little effect. USDA row choice is now the main source |
 | 2026-12-01 | [Accuracy and direct dish matching](records/2026-12-01-accuracy-and-dish-matching.md) | How close are calories to USDA Survey, and would matching pass-1 dishes straight to Survey rows beat pass 2? | Served prompt + rescale + cooked: 11/15 densities within 20%, stated totals 5% off. Dish matching is exact on a hit but stably wrong on a miss (roti to wheat cereal, −84%), and its totals inherit pass-1 unit weights; not without reviewed aliases |
+| 2026-12-01 | [USDA candidate recall](records/2026-12-01-usda-candidate-recall.md) | Is the right row among the candidates a reranker would see, and does the current search return the nearest row? | Right row in the embedding top 15 for 11 of 13 wrongly matched names; whole-string trigram adds nothing. The default HNSW search misses the nearest base row for coconut and idli (shared index, `ef_search` 40) |
+| 2026-12-01 | [Jev evals](records/2026-12-01-jev-evals.md) | Can Jev make the pipeline's closed decisions: USDA rows, grams, dish rows, stated amounts, branded, optional ingredients? | A round costs about 0.33 s whatever it holds. Row choice 74% acceptable against 56% for top-1. Grams are consistent but overestimate pieces. A dish-row flow cuts golden spread from 18% to 11% (median) and 41% to 21% (mean) |
 
 ## What the records show so far
 
@@ -62,17 +67,27 @@ Variance (the current priority):
 USDA matching:
 
 7. **Raw versus cooked** is not filtered: cooked potatoes matched the raw row; cooked noodles matched a dry branded row (2,510 kcal for one packet). A state-aware re-pick among the top rows removes these outliers (worst e2e 351% to 89%, 2026-12-01).
-8. **Wrong rows at low similarity** (coconut to ground veal, idli to black beans and rice), but right and wrong scores overlap, so a cutoff alone cannot decide (2026-11-17, 2026-11-30).
+8. **Wrong rows at low similarity** (coconut to ground veal, idli to black beans and rice), but right and wrong scores overlap, so a cutoff alone cannot decide (2026-11-17, 2026-11-30). Coconut to veal and idli to oysters were later traced to search misses (finding 10).
 9. **More names do not help dish matching;** the plain dish name works best (2026-11-30 probe).
+10. **The vector search misses some nearest rows:** the base query runs on the shared HNSW index (locally 91% branded rows) at `ef_search` 40 and filters afterwards. 27 of 428 names get a different row than from an exact scan; 4 materially better, 2 worse (2026-12-01).
+11. **A reranker has the right row to choose from in most cases:** it is in the embedding top 15 for 11 of 13 wrongly matched names, usually at rank 2 to 4. Lexical recall depends on the query string (head word, generic name), not the method (2026-12-01).
 
 Accuracy (against USDA Survey):
 
-11. **Starches and simple foods are within 0 to 8%; the misses are systematic:** oil in vegetable sabzi (+106 to +171%), milk in chai (−52 to −65%), fat in dal (−15 to −37%), cheese or tortilla in tacos (2026-12-01).
-12. **Direct Survey dish matching by similarity is not a replacement for pass 2:** wrong rows cannot be gated out by score or word overlap (2026-11-30 probe, 2026-12-01).
+12. **Starches and simple foods are within 0 to 8%; the misses are systematic:** oil in vegetable sabzi (+106 to +171%), milk in chai (−52 to −65%), fat in dal (−15 to −37%), cheese or tortilla in tacos (2026-12-01).
+13. **"Only ate half" is not applied reliably:** pass 1 names the meal "half" but gives the component a full plate's weight, and pass 2 lists a full breakfast; totals ranged from 679 to 2,059 kcal (2026-12-01).
+14. **Direct Survey dish matching by similarity is not a replacement for pass 2:** wrong rows cannot be gated out by score or word overlap (2026-11-30 probe, 2026-12-01).
+
+Jev as the decision step (2026-12-01):
+
+15. **A round of Jev questions costs about 0.33 s however many questions it holds;** answers differ slightly between identical calls, so code should use expected values or medians, not the single most likely option.
+16. **Jev must read the user's words, not the LLM's rewrite:** gram answers held steady across pass-1 runs with the user's text (0% median spread) and broke with the rewrite (20%, with absurd outliers).
+17. **Jev picks better rows and dish rows than nearest-neighbour search,** but plain descriptions let in branded rows, data-source labels cause false "none" answers, and some names have no right row to pick.
+18. **Jev's grams are consistent but biased** (idli 80 g a piece against USDA's 38 g); asking for totals and reading the median of the answer helps.
 
 Latency:
 
-10. **Per-component pass 2 and reasoning effort `none`** brought a five-component meal from 24.82 s to 11.03 s locally. Two passes stay (2026-09-02).
+19. **Per-component pass 2 and reasoning effort `none`** brought a five-component meal from 24.82 s to 11.03 s locally. Two passes stay (2026-09-02).
 
 ## Planned harness
 

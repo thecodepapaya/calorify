@@ -3,6 +3,7 @@
 Status: secondary to the [evals plan](meal-analysis-evals.md) since 2026-11-16; variance and accuracy come first. Agreed 2026-11-14.
 Owner: Ashutosh (core logic) + agent (mechanical plumbing, on request)
 Scope: `backend/internal/analysis/` pipeline latency. No pass-1/pass-2 merge; two-pass decomposition is a quality invariant.
+Related (2026-12-01): [Jev-centred pipeline](jev-centred-pipeline.md), a redesign that replaces most generated output with Jev decisions.
 
 ## 0. Where this stands (2026-11-17)
 

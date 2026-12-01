@@ -2,7 +2,7 @@
 
 Status: idea, from a brainstorm on 2026-11-30, reviewed the same day by seven independent reviewers (section 7). Nothing built, no decisions final. Not ready to build until the decisions in section 8 are made.
 Scope: matching pass-1 components to known dishes without similarity judgement at request time.
-Related: [latency plan L3](meal-analysis-latency-optimization.md#l3-pass-2-recipe-table) (recipe table, which this would replace or narrow), [USDA Survey Recipes](usda-survey-recipes.md), [USDA raw data guide](../../backend/docs/usda-raw-data-guide.md).
+Related: [latency plan L3](meal-analysis-latency-optimization.md#l3-pass-2-recipe-table) (recipe table, which this would replace or narrow), [USDA Survey Recipes](usda-survey-recipes.md), [USDA raw data guide](../../backend/docs/usda-raw-data-guide.md), [USDA reranking](usda-reranking.md) (shortlist plus Jev pick for ingredient rows).
 
 ## 1. Why
 
@@ -134,3 +134,6 @@ Suggested staging, each stage measurable:
 8. Version 1 scope: eval-case dishes only, or the full seed list; whether single-ingredient Survey rows (roti) count as hits.
 9. Alias coverage must match what pass 1 actually writes, which only stored analyses show.
 10. Using the catalog as the `usda` eval gold set would let it grade itself; that eval is also ingredient-to-row, not dish-to-row.
+11. Entry shape (2026-12-01): one fixed value per dish, or a family with a few attributes and fixed defaults (dal: lentil type, tempering fat none, light or heavy). Families absorb the assumed-fat variance (butter, oil) with one default per attribute, but each template is more to write and review.
+12. Matching (2026-12-01): exact alias lookup, which hits or misses safely but misses spelling variants; or a Jev Choice over a retrieved shortlist ([USDA reranking plan](usda-reranking.md)), which catches variants but adds a pick that can be wrong. Roti matched wheat cereal (−84%) when its row was not in the shortlist. A stable wrong match is acceptable only if it is close; that one was not.
+13. Order of entries without usage logs: dishes the evals show vary most (idli, dosa, sambar, chutney, dal, roti, oily sabzi, chai), then the seed list in section 3, then the miss queue once real users arrive.

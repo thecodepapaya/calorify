@@ -1,0 +1,300 @@
+{
+ "k": 15,
+ "results": [
+  {
+   "name": "Idli, steamed",
+   "pipeline_matched": "Oysters, steamed",
+   "acceptable": [
+    2708346
+   ],
+   "embedding_rank": 1,
+   "trigram_rank": 2,
+   "in_union_top_k": true,
+   "union_size": 20,
+   "embedding_top3": [
+    "Idli",
+    "Oysters, steamed",
+    "Fish, salmon, steamed"
+   ],
+   "trigram_top3": [
+    "Oysters, steamed",
+    "Idli",
+    "Fish, cod, steamed"
+   ]
+  },
+  {
+   "name": "Idli, rice and black gram, steamed",
+   "pipeline_matched": "Black beans and white rice (dish method)",
+   "acceptable": [
+    2708346
+   ],
+   "embedding_rank": 1,
+   "trigram_rank": null,
+   "in_union_top_k": true,
+   "union_size": 26,
+   "embedding_top3": [
+    "Idli",
+    "Black beans and white rice",
+    "Black beans and brown rice"
+   ],
+   "trigram_top3": [
+    "Black beans and brown rice",
+    "Black beans and white rice",
+    "Beef and rice with gravy"
+   ]
+  },
+  {
+   "name": "Roti, whole wheat, cooked",
+   "pipeline_matched": "Whole wheat cereal, cooked (dish method)",
+   "acceptable": [
+    2707713
+   ],
+   "embedding_rank": 18,
+   "trigram_rank": null,
+   "in_union_top_k": false,
+   "union_size": 26,
+   "embedding_top3": [
+    "Whole wheat cereal, cooked",
+    "Tortilla, whole wheat",
+    "Roll, whole wheat"
+   ],
+   "trigram_top3": [
+    "Whole wheat cereal, cooked",
+    "Roll, whole wheat",
+    "Wheat, khorasan, cooked"
+   ]
+  },
+  {
+   "name": "Coconut, meat, raw",
+   "pipeline_matched": "Veal, ground, raw",
+   "acceptable": [
+    170169,
+    2707500
+   ],
+   "embedding_rank": 1,
+   "trigram_rank": 1,
+   "in_union_top_k": true,
+   "union_size": 23,
+   "embedding_top3": [
+    "Nuts, coconut meat, raw",
+    "Coconut, fresh",
+    "Nuts, coconut milk, raw (liquid expressed from grated meat and water)"
+   ],
+   "trigram_top3": [
+    "Nuts, coconut meat, raw",
+    "Coconut milk",
+    "Oil, coconut"
+   ]
+  },
+  {
+   "name": "Pork, bacon, back, cooked, pan-fried",
+   "pipeline_matched": "Pork, bacon, rendered fat, cooked",
+   "acceptable": [
+    168383,
+    2705884,
+    167914,
+    167712,
+    168321,
+    749420,
+    2705885
+   ],
+   "embedding_rank": 2,
+   "trigram_rank": 2,
+   "in_union_top_k": true,
+   "union_size": 20,
+   "embedding_top3": [
+    "Pork, bacon, rendered fat, cooked",
+    "Pork, cured, bacon, cooked, baked",
+    "Pork, cured, bacon, pre-sliced, cooked, pan-fried"
+   ],
+   "trigram_top3": [
+    "Pork, cured, bacon, pre-sliced, cooked, pan-fried",
+    "Canadian bacon, cooked, pan-fried",
+    "Pork, cured, bacon, cooked, baked"
+   ]
+  },
+  {
+   "name": "Plantains, ripe, cooked",
+   "pipeline_matched": "Plantains, ripe, raw",
+   "acceptable": [
+    2709558,
+    2709561,
+    2709562,
+    2709559,
+    169131
+   ],
+   "embedding_rank": 3,
+   "trigram_rank": 2,
+   "in_union_top_k": true,
+   "union_size": 17,
+   "embedding_top3": [
+    "Plantains, ripe, raw",
+    "Plantains, overripe, raw",
+    "Plantain, cooked with oil"
+   ],
+   "trigram_top3": [
+    "Plantains, ripe, raw",
+    "Plantain, cooked with oil",
+    "Plantains, overripe, raw"
+   ]
+  },
+  {
+   "name": "Plantains, ripe, fried",
+   "pipeline_matched": "Plantains, green, fried",
+   "acceptable": [
+    168200,
+    2709559
+   ],
+   "embedding_rank": 4,
+   "trigram_rank": 5,
+   "in_union_top_k": true,
+   "union_size": 19,
+   "embedding_top3": [
+    "Plantains, green, fried",
+    "Plantains, ripe, raw",
+    "Plantains, overripe, raw"
+   ],
+   "trigram_top3": [
+    "Plantains, ripe, raw",
+    "Plantains, green, fried",
+    "Plantains, overripe, raw"
+   ]
+  },
+  {
+   "name": "Noodles, instant, spicy, cooked",
+   "pipeline_matched": "INSTANT NOODLES (branded, dry)",
+   "acceptable": [
+    2709152
+   ],
+   "embedding_rank": 44,
+   "trigram_rank": null,
+   "in_union_top_k": false,
+   "union_size": 19,
+   "embedding_top3": [
+    "Noodles, cooked",
+    "Noodles, whole grain, cooked",
+    "Noodles, egg, enriched, cooked"
+   ],
+   "trigram_top3": [
+    "Noodles, cooked",
+    "Rice noodles, cooked",
+    "Rice noodles, cooked"
+   ]
+  },
+  {
+   "name": "Pasta, dry, cooked",
+   "pipeline_matched": "Pasta, dry, unenriched",
+   "acceptable": [
+    2708357,
+    169751,
+    169737,
+    172014,
+    168928
+   ],
+   "embedding_rank": 2,
+   "trigram_rank": 1,
+   "in_union_top_k": true,
+   "union_size": 23,
+   "embedding_top3": [
+    "Pasta, dry, unenriched",
+    "Pasta, cooked",
+    "Pasta, dry, enriched"
+   ],
+   "trigram_top3": [
+    "Pasta, cooked",
+    "Pasta, vegetable, cooked",
+    "Pasta, whole grain, cooked"
+   ]
+  },
+  {
+   "name": "Milk, whole, fluid",
+   "pipeline_matched": "Milk, buttermilk, fluid, whole",
+   "acceptable": [
+    2705385,
+    746782,
+    171265,
+    172217
+   ],
+   "embedding_rank": 2,
+   "trigram_rank": 2,
+   "in_union_top_k": true,
+   "union_size": 23,
+   "embedding_top3": [
+    "Milk, buttermilk, fluid, whole",
+    "Milk, whole",
+    "Milk, sheep, fluid"
+   ],
+   "trigram_top3": [
+    "Milk, buttermilk, fluid, whole",
+    "Milk, whole",
+    "Milk, sheep, fluid"
+   ]
+  },
+  {
+   "name": "Cheese, American, pasteurized process, slice",
+   "pipeline_matched": "Cheese, pasteurized process, American, low fat",
+   "acceptable": [
+    170853,
+    325198,
+    171290
+   ],
+   "embedding_rank": 2,
+   "trigram_rank": 6,
+   "in_union_top_k": true,
+   "union_size": 17,
+   "embedding_top3": [
+    "Cheese, pasteurized process, American, low fat",
+    "Cheese, pasteurized process, American, without added vitamin D",
+    "Cheese food, pasteurized process, American, without added vitamin D"
+   ],
+   "trigram_top3": [
+    "Cheese spread, pasteurized process, American",
+    "Cheese, pasteurized process, American, low fat",
+    "Cheese, pasteurized process, cheddar or American, low sodium"
+   ]
+  },
+  {
+   "name": "Wheat flour, whole grain",
+   "pipeline_matched": "Flour, oat, whole grain",
+   "acceptable": [
+    168893,
+    168944
+   ],
+   "embedding_rank": 2,
+   "trigram_rank": 2,
+   "in_union_top_k": true,
+   "union_size": 22,
+   "embedding_top3": [
+    "Flour, oat, whole grain",
+    "Wheat flour, whole-grain, soft wheat",
+    "Flour, whole wheat, unenriched"
+   ],
+   "trigram_top3": [
+    "Flour, oat, whole grain",
+    "Wheat flour, whole-grain, soft wheat",
+    "Flour, spelt, whole grain"
+   ]
+  },
+  {
+   "name": "Ginger, cooked",
+   "pipeline_matched": "Ginger root, raw (H3 moved it to pickled)",
+   "acceptable": [
+    169231
+   ],
+   "embedding_rank": 1,
+   "trigram_rank": 34,
+   "in_union_top_k": true,
+   "union_size": 26,
+   "embedding_top3": [
+    "Ginger root, raw",
+    "Ginger root, pickled",
+    "Garlic, cooked"
+   ],
+   "trigram_top3": [
+    "Cookie, gingersnaps",
+    "Cookies, gingersnaps",
+    "Garlic, cooked"
+   ]
+  }
+ ]
+}

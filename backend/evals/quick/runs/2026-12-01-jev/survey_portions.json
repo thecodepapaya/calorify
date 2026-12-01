@@ -1,0 +1,700 @@
+{
+ "2705885": {
+  "label": "Bacon cooked",
+  "description": "Bacon, NS as to type of meat, cooked",
+  "portions": [
+   [
+    "Guideline amount if topping",
+    8
+   ],
+   [
+    "Guideline amount on regular sandwich",
+    16
+   ],
+   [
+    "1 cup, pieces",
+    80
+   ],
+   [
+    "1 medium slice (yield after cooking)",
+    8
+   ],
+   [
+    "1 oz, raw (yield after cooking)",
+    8
+   ],
+   [
+    "Quantity not specified",
+    16
+   ],
+   [
+    "1 thick slice (yield after cooking)",
+    12
+   ],
+   [
+    "1 oz, cooked",
+    28.35
+   ],
+   [
+    "1 thin slice (yield after cooking)",
+    5
+   ]
+  ]
+ },
+ "2706190": {
+  "label": "Sausage NFS",
+  "description": "Sausage, NFS",
+  "portions": [
+   [
+    "1 piece",
+    35
+   ],
+   [
+    "1 slice",
+    15
+   ],
+   [
+    "1 patty",
+    35
+   ],
+   [
+    "1 cocktail or miniature link",
+    10
+   ],
+   [
+    "1 cubic inch",
+    18
+   ],
+   [
+    "1 breakfast size link",
+    20
+   ],
+   [
+    "1 cup, NFS",
+    138
+   ],
+   [
+    "1 bun-size or griller link",
+    75
+   ],
+   [
+    "Quantity not specified",
+    60
+   ],
+   [
+    "1 oz, cooked",
+    28.35
+   ]
+  ]
+ },
+ "2706437": {
+  "label": "Chicken curry",
+  "description": "Chicken curry",
+  "portions": [
+   [
+    "Quantity not specified",
+    240
+   ],
+   [
+    "1 cup",
+    240
+   ]
+  ]
+ },
+ "2706888": {
+  "label": "Cheeseburger NFS",
+  "description": "Cheeseburger, NFS",
+  "portions": [
+   [
+    "1 cheeseburger",
+    165
+   ],
+   [
+    "Quantity not specified",
+    165
+   ]
+  ]
+ },
+ "2707154": {
+  "label": "Egg boiled",
+  "description": "Egg, whole, boiled or poached",
+  "portions": [
+   [
+    "1 egg",
+    50
+   ],
+   [
+    "1 slice",
+    5
+   ],
+   [
+    "1 cup",
+    135
+   ],
+   [
+    "Quantity not specified",
+    50
+   ]
+  ]
+ },
+ "2707155": {
+  "label": "Egg fried",
+  "description": "Egg, whole, fried, NS as to fat",
+  "portions": [
+   [
+    "1 egg",
+    55
+   ],
+   [
+    "Quantity not specified",
+    55
+   ],
+   [
+    "1 cup",
+    135
+   ]
+  ]
+ },
+ "2707390": {
+  "label": "Baked beans",
+  "description": "Baked beans",
+  "portions": [
+   [
+    "1 cup",
+    260
+   ],
+   [
+    "Quantity not specified",
+    130
+   ]
+  ]
+ },
+ "2707427": {
+  "label": "Dal",
+  "description": "Dal",
+  "portions": [
+   [
+    "1 cup",
+    240
+   ],
+   [
+    "Quantity not specified",
+    240
+   ]
+  ]
+ },
+ "2707430": {
+  "label": "Sambar",
+  "description": "Sambar, vegetable stew",
+  "portions": [
+   [
+    "1 cup",
+    248
+   ],
+   [
+    "Quantity not specified",
+    124
+   ]
+  ]
+ },
+ "2707599": {
+  "label": "Bread white toasted",
+  "description": "Bread, white, toasted",
+  "portions": [
+   [
+    "1 cup",
+    40
+   ],
+   [
+    "1 cubic inch",
+    3.9
+   ],
+   [
+    "Quantity not specified",
+    25
+   ],
+   [
+    "1 slice, snack-size",
+    9
+   ],
+   [
+    "1 small or thin/very thin slice",
+    22
+   ],
+   [
+    "1 slice, crust not eaten",
+    12
+   ],
+   [
+    "1 large or thick slice",
+    39
+   ],
+   [
+    "1 medium or regular slice",
+    25
+   ]
+  ]
+ },
+ "2707613": {
+  "label": "Naan",
+  "description": "Bread, naan",
+  "portions": [
+   [
+    "Quantity not specified",
+    44
+   ],
+   [
+    "1 piece (1/4 of 10\" dia)",
+    44
+   ],
+   [
+    "1 surface inch",
+    2.4
+   ],
+   [
+    "1 Naan (10\" dia)",
+    177
+   ]
+  ]
+ },
+ "2707713": {
+  "label": "Roti",
+  "description": "Bread, chappatti or roti",
+  "portions": [
+   [
+    "1 surface inch",
+    1
+   ],
+   [
+    "Quantity not specified",
+    40
+   ],
+   [
+    "1 large chappatti or roti (8\")",
+    52
+   ],
+   [
+    "1 medium chappatti or roti (7\")",
+    40
+   ],
+   [
+    "1 small chappatti or roti (6\")",
+    27
+   ]
+  ]
+ },
+ "2708346": {
+  "label": "Idli",
+  "description": "Idli",
+  "portions": [
+   [
+    "1 item",
+    38
+   ],
+   [
+    "1 surface inch",
+    9.8
+   ],
+   [
+    "Quantity not specified",
+    76
+   ]
+  ]
+ },
+ "2708347": {
+  "label": "Dosa plain",
+  "description": "Dosa, plain",
+  "portions": [
+   [
+    "Quantity not specified",
+    80
+   ],
+   [
+    "1 small",
+    35
+   ],
+   [
+    "1 large",
+    155
+   ],
+   [
+    "1 surface inch",
+    1
+   ],
+   [
+    "1 medium",
+    80
+   ]
+  ]
+ },
+ "2708357": {
+  "label": "Pasta cooked",
+  "description": "Pasta, cooked",
+  "portions": [
+   [
+    "1 cup, cooked",
+    140
+   ],
+   [
+    "1 oz, dry, yields",
+    80
+   ],
+   [
+    "Quantity not specified",
+    140
+   ]
+  ]
+ },
+ "2708403": {
+  "label": "Rice white NS fat",
+  "description": "Rice, white, cooked, NS as to fat",
+  "portions": [
+   [
+    "1 cup, cooked",
+    163
+   ],
+   [
+    "Quantity not specified",
+    122
+   ]
+  ]
+ },
+ "2708519": {
+  "label": "Taco chicken",
+  "description": "Taco, corn tortilla, chicken, cheese",
+  "portions": [
+   [
+    "1 small/regular",
+    105
+   ],
+   [
+    "1 cup",
+    120
+   ],
+   [
+    "1 miniature",
+    50
+   ],
+   [
+    "Quantity not specified",
+    105
+   ],
+   [
+    "1 large",
+    160
+   ]
+  ]
+ },
+ "2709129": {
+  "label": "Dosa with filling",
+  "description": "Dosa, with filling",
+  "portions": [
+   [
+    "1 large",
+    523
+   ],
+   [
+    "1 medium",
+    267
+   ],
+   [
+    "1 surface inch",
+    3.4
+   ],
+   [
+    "Quantity not specified",
+    267
+   ],
+   [
+    "1 small",
+    113
+   ]
+  ]
+ },
+ "2709152": {
+  "label": "Ramen soup water added",
+  "description": "Soup, ramen noodles, water added",
+  "portions": [
+   [
+    "Quantity not specified",
+    245
+   ],
+   [
+    "1 cup",
+    245
+   ],
+   [
+    "1 oz, dry, yields",
+    165
+   ],
+   [
+    "1 individual container",
+    440
+   ]
+  ]
+ },
+ "2709153": {
+  "label": "Ramen bowl NFS",
+  "description": "Ramen bowl, NFS",
+  "portions": [
+   [
+    "1 cup",
+    245
+   ],
+   [
+    "Quantity not specified",
+    245
+   ]
+  ]
+ },
+ "2709224": {
+  "label": "Banana raw",
+  "description": "Banana, raw",
+  "portions": [
+   [
+    "1 cup, mashed",
+    225
+   ],
+   [
+    "1 banana",
+    126
+   ],
+   [
+    "1 cup",
+    150
+   ],
+   [
+    "1 slice",
+    6
+   ],
+   [
+    "Quantity not specified",
+    126
+   ],
+   [
+    "1 linear inch",
+    15
+   ]
+  ]
+ },
+ "2709307": {
+  "label": "Guacamole NFS",
+  "description": "Guacamole, NFS",
+  "portions": [
+   [
+    "1 tablespoon",
+    15
+   ],
+   [
+    "1 individual container",
+    70
+   ],
+   [
+    "Quantity not specified",
+    60
+   ]
+  ]
+ },
+ "2709309": {
+  "label": "Chutney",
+  "description": "Chutney",
+  "portions": [
+   [
+    "Quantity not specified",
+    32
+   ],
+   [
+    "1 tablespoon",
+    16
+   ]
+  ]
+ },
+ "2709456": {
+  "label": "Fries NFS",
+  "description": "Potato, french fries, NFS",
+  "portions": [
+   [
+    "1 waffle",
+    8
+   ],
+   [
+    "1 cup",
+    60
+   ],
+   [
+    "1 shoestring",
+    2
+   ],
+   [
+    "1 crinkle cut",
+    5
+   ],
+   [
+    "1 spiral or curly",
+    8
+   ],
+   [
+    "1 wedge",
+    9
+   ],
+   [
+    "1 fry, NS as to shape",
+    5
+   ],
+   [
+    "Quantity not specified",
+    110
+   ],
+   [
+    "1 straight cut",
+    5
+   ]
+  ]
+ },
+ "2709462": {
+  "label": "Fries restaurant",
+  "description": "Potato, french fries, restaurant",
+  "portions": [
+   [
+    "1 crinkle cut",
+    5
+   ],
+   [
+    "1 value/dollar menu order",
+    85
+   ],
+   [
+    "1 medium fast food order",
+    145
+   ],
+   [
+    "1 straight cut",
+    5
+   ],
+   [
+    "1 fry, NS as to shape",
+    5
+   ],
+   [
+    "1 wedge",
+    9
+   ],
+   [
+    "1 waffle",
+    8
+   ],
+   [
+    "1 cup",
+    60
+   ],
+   [
+    "1 spiral or curly",
+    8
+   ],
+   [
+    "1 kids meal order",
+    70
+   ],
+   [
+    "1 small fast food order",
+    110
+   ],
+   [
+    "1 shoestring",
+    2
+   ],
+   [
+    "1 large fast food order",
+    180
+   ],
+   [
+    "Quantity not specified",
+    110
+   ]
+  ]
+ },
+ "2709559": {
+  "label": "Plantain cooked with oil",
+  "description": "Plantain, cooked with oil",
+  "portions": [
+   [
+    "1 slice",
+    25
+   ],
+   [
+    "1 cup",
+    170
+   ],
+   [
+    "1 whole",
+    225
+   ],
+   [
+    "Quantity not specified",
+    85
+   ]
+  ]
+ },
+ "2709631": {
+  "label": "Palak paneer",
+  "description": "Palak Paneer",
+  "portions": [
+   [
+    "Quantity not specified",
+    100
+   ],
+   [
+    "1 cup",
+    200
+   ]
+  ]
+ },
+ "2709947": {
+  "label": "Okra fat added",
+  "description": "Okra, fresh, cooked, fat added",
+  "portions": [
+   [
+    "Quantity not specified",
+    83
+   ],
+   [
+    "1 cup",
+    165
+   ],
+   [
+    "1 pod",
+    10
+   ]
+  ]
+ },
+ "2710506": {
+  "label": "Tea hot with milk",
+  "description": "Tea, hot, with milk",
+  "portions": [
+   [
+    "1 cup",
+    240
+   ],
+   [
+    "1 fl oz",
+    30
+   ],
+   [
+    "1 large",
+    600
+   ],
+   [
+    "1 small",
+    360
+   ],
+   [
+    "Quantity not specified",
+    360
+   ],
+   [
+    "1 medium",
+    480
+   ]
+  ]
+ }
+}

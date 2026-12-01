@@ -4,6 +4,15 @@ The meal analysis engine in `backend` turns user food input (text or image) into
 
 This is the current behaviour of `internal/analysis`. Open work is tracked in [`TODO.md`](../TODO.md) section 3.
 
+## Design history
+
+Variance comes first. Calories that change for the same meal erode trust more than calories that are wrong the same way each time, and a consistent error is easier to diagnose and fix. A consistent error is only found by comparing against references, which is what the golden set's USDA references are for ([accuracy record](../evals/records/2026-12-01-accuracy-and-dish-matching.md)).
+
+- Earlier versions asked the model for calories directly. Results varied in what it recognised (kadhi rice taken for yellow rice, rotis miscounted in images) and in what it assumed from text (butter or no butter, portion weights).
+- A clarification flow was added to confirm quantities and clarify ingredients (quantity questions are stage 4 below).
+- The model's arithmetic was still unreliable, so calories moved to USDA reference rows: the model describes the meal, and code looks up and scales the values.
+- The variance that remains is in pass-2 ingredient grams and USDA row choice; see the findings in the [evals README](../evals/README.md#what-the-records-show-so-far) and the [USDA reranking plan](../../docs/plans/usda-reranking.md).
+
 ## Pipeline Overview
 
 `POST /users/meals/analysis` validates the input, creates a `meal_analysis` row, returns the id, and starts the pipeline in a background goroutine (`service.go` `runPipeline`). The whole pipeline runs under a 30 s timeout.
@@ -52,6 +61,7 @@ User Input (Text / Image)
 
 - All ingredient names are embedded in one batch call to Ollama (`embeddinggemma-2`, 768 dimensions). Query text is `"task: search result | query: " + canonical_name`; the index-time prefix `"title: none | content: " + description` is applied by `cmd/usda embed` (see [USDA Database Tool](usda-database.md)).
 - `searchUsda` (`db.go`) takes the top row from base foods and the top row from branded foods, and prefers base for `BASE` ingredients and branded for `BRANDED`.
+- Both searches order by cosine distance with `LIMIT 1` and leave `hnsw.ef_search` at pgvector's default of 40. Locally the planner serves the base search from the shared HNSW index over all embedded rows and drops branded rows afterwards, so the nearest base row can be missed: coconut matched ground veal and idli matched oysters ([candidate recall record](../evals/records/2026-12-01-usda-candidate-recall.md)). The production query plan has not been checked.
 - There is no similarity threshold and no fallback. The best candidate is taken unconditionally, and an ingredient with no candidate fails the analysis.
 - Searches run in parallel, at most 10 at once per analysis.
 - Macros per 100 g (energy, protein, fat, carbs, fibre) are scaled to each ingredient's minimum, nominal and maximum grams, then summed per component and for the meal.

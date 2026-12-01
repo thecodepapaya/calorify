@@ -1,0 +1,105 @@
+{"rep": 0, "case": "ctrl-banana", "name": "Banana", "fdc": 2709224, "choice": "1 x 1 banana (126 g each)", "choice_grams": 126, "ev_grams": 126.0, "confidence": 0.97}
+{"rep": 0, "case": "ctrl-rice-grams", "name": "Cooked white rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 158.5, "confidence": 0.83}
+{"rep": 0, "case": "ctrl-rice-grams", "name": "White rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 157.3, "confidence": 0.86}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Back bacon", "fdc": 2705889, "choice": "0.5 x typical serving, amount not specified (16 g each)", "choice_grams": 8.0, "ev_grams": 9.9, "confidence": 0.57}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Baked beans", "fdc": 2707390, "choice": "0.5 x typical serving, amount not specified (130 g each)", "choice_grams": 65.0, "ev_grams": 98.8, "confidence": 0.45}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Cooked tomato", "fdc": 2709721, "choice": "0.5 x typical serving, amount not specified (120 g each)", "choice_grams": 60.0, "ev_grams": 66.5, "confidence": 0.42}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Fried egg", "fdc": 2707155, "choice": "0.5 x typical serving, amount not specified (55 g each)", "choice_grams": 27.5, "ev_grams": 33.3, "confidence": 0.49}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Pork sausage", "fdc": 2706191, "choice": "0.5 x typical serving, amount not specified (60 g each)", "choice_grams": 30.0, "ev_grams": 35.3, "confidence": 0.63}
+{"rep": 0, "case": "gb-full-english-partial", "name": "Toast", "fdc": 2707599, "choice": "0.5 x typical serving, amount not specified (25 g each)", "choice_grams": 12.5, "ev_grams": 15.7, "confidence": 0.36}
+{"rep": 0, "case": "in-butter-chicken-addition", "name": "Butter naan", "fdc": 2707613, "choice": "2 x 1 Naan (10\" dia) (177 g each)", "choice_grams": 354, "ev_grams": 221.0, "confidence": 0.47}
+{"rep": 0, "case": "in-butter-chicken-addition", "name": "Extra butter", "fdc": 2710155, "choice": "1 x 1 tablespoon (14 g each)", "choice_grams": 14, "ev_grams": 20.7, "confidence": 0.18}
+{"rep": 0, "case": "in-hinglish-poha-chai", "name": "Chai (kam cheeni)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 248.4, "confidence": 0.93}
+{"rep": 0, "case": "in-hinglish-poha-chai", "name": "Chai (कम चीनी)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 248.4, "confidence": 0.93}
+{"rep": 0, "case": "in-hinglish-poha-chai", "name": "Chai, kam cheeni", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 244.8, "confidence": 0.96}
+{"rep": 0, "case": "in-hinglish-poha-chai", "name": "Chai, less sugar", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 248.4, "confidence": 0.94}
+{"rep": 0, "case": "in-hinglish-poha-chai", "name": "Chai, lightly sweetened", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 249.6, "confidence": 0.92}
+{"rep": 0, "case": "in-idli-misspelled", "name": "Coconut chutney", "fdc": 2709309, "choice": "1 x typical serving, amount not specified (32 g each)", "choice_grams": 32, "ev_grams": 35.8, "confidence": 0.56}
+{"rep": 0, "case": "in-idli-misspelled", "name": "Idli", "fdc": 2708346, "choice": "2 x 1 item (38 g each)", "choice_grams": 76, "ev_grams": 84.4, "confidence": 0.87}
+{"rep": 0, "case": "in-idli-misspelled", "name": "Sambar", "fdc": 2707430, "choice": "1 x 1 cup (248 g each)", "choice_grams": 248, "ev_grams": 226.3, "confidence": 0.64}
+{"rep": 0, "case": "in-masala-dosa-removal", "name": "Masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 98.7, "confidence": 0.5}
+{"rep": 0, "case": "in-masala-dosa-removal", "name": "Plain dosa", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 108.1, "confidence": 0.37}
+{"rep": 0, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 102.0, "confidence": 0.47}
+{"rep": 0, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 98.8, "confidence": 0.52}
+{"rep": 0, "case": "in-thali-unstated", "name": "Bhindi sabzi", "fdc": 2709947, "choice": "1 x typical serving, amount not specified (83 g each)", "choice_grams": 83, "ev_grams": 106.3, "confidence": 0.54}
+{"rep": 0, "case": "in-thali-unstated", "name": "Chawal", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 177.0, "confidence": 0.53}
+{"rep": 0, "case": "in-thali-unstated", "name": "Dal", "fdc": 2707427, "choice": "1 x typical serving, amount not specified (240 g each)", "choice_grams": 240, "ev_grams": 237.6, "confidence": 0.44}
+{"rep": 0, "case": "in-thali-unstated", "name": "Raita", "fdc": 2705449, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 61.1, "confidence": 0.85}
+{"rep": 0, "case": "in-thali-unstated", "name": "Roti", "fdc": 2707713, "choice": "3 x 1 medium chappatti or roti (7\") (40 g each)", "choice_grams": 120, "ev_grams": 121.7, "confidence": 0.62}
+{"rep": 0, "case": "it-carbonara-grams", "name": "Spaghetti alla carbonara", "fdc": 2708861, "choice": "1 x typical serving, amount not specified (250 g each)", "choice_grams": 250, "ev_grams": 243.8, "confidence": 0.45}
+{"rep": 0, "case": "kr-ramyun-branded", "name": "Shin Ramyun", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 247.4, "confidence": 0.87}
+{"rep": 0, "case": "kr-ramyun-branded", "name": "Shin Ramyun with egg", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 249.9, "confidence": 0.88}
+{"rep": 0, "case": "mx-tacos-prep", "name": "Guacamole", "fdc": 2709307, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 97.1, "confidence": 0.23}
+{"rep": 0, "case": "ng-jollof-plantain", "name": "Fried plantain", "fdc": 2709559, "choice": "1 x typical serving, amount not specified (85 g each)", "choice_grams": 85, "ev_grams": 110.1, "confidence": 0.59}
+{"rep": 0, "case": "ng-jollof-plantain", "name": "Jollof rice", "fdc": 2709010, "choice": "1 x 1 cup (209 g each)", "choice_grams": 209, "ev_grams": 209.4, "confidence": 0.4}
+{"rep": 0, "case": "us-burger-no-bun", "name": "French fries", "fdc": 2709462, "choice": "1 x typical serving, amount not specified (110 g each)", "choice_grams": 110, "ev_grams": 112.8, "confidence": 0.53}
+{"rep": 1, "case": "ctrl-banana", "name": "Banana", "fdc": 2709224, "choice": "1 x 1 banana (126 g each)", "choice_grams": 126, "ev_grams": 126.0, "confidence": 0.97}
+{"rep": 1, "case": "ctrl-rice-grams", "name": "Cooked white rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 160.7, "confidence": 0.83}
+{"rep": 1, "case": "ctrl-rice-grams", "name": "White rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 158.9, "confidence": 0.8}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Back bacon", "fdc": 2705889, "choice": "0.5 x typical serving, amount not specified (16 g each)", "choice_grams": 8.0, "ev_grams": 10.1, "confidence": 0.56}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Baked beans", "fdc": 2707390, "choice": "0.5 x 1 cup (260 g each)", "choice_grams": 130.0, "ev_grams": 101.4, "confidence": 0.45}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Cooked tomato", "fdc": 2709721, "choice": "0.5 x typical serving, amount not specified (120 g each)", "choice_grams": 60.0, "ev_grams": 69.4, "confidence": 0.4}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Fried egg", "fdc": 2707155, "choice": "0.5 x typical serving, amount not specified (55 g each)", "choice_grams": 27.5, "ev_grams": 34.6, "confidence": 0.42}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Pork sausage", "fdc": 2706191, "choice": "0.5 x typical serving, amount not specified (60 g each)", "choice_grams": 30.0, "ev_grams": 35.6, "confidence": 0.63}
+{"rep": 1, "case": "gb-full-english-partial", "name": "Toast", "fdc": 2707599, "choice": "0.5 x typical serving, amount not specified (25 g each)", "choice_grams": 12.5, "ev_grams": 16.5, "confidence": 0.36}
+{"rep": 1, "case": "in-butter-chicken-addition", "name": "Butter naan", "fdc": 2707613, "choice": "2 x 1 Naan (10\" dia) (177 g each)", "choice_grams": 354, "ev_grams": 207.7, "confidence": 0.42}
+{"rep": 1, "case": "in-butter-chicken-addition", "name": "Extra butter", "fdc": 2710155, "choice": "1 x 1 tablespoon (14 g each)", "choice_grams": 14, "ev_grams": 20.2, "confidence": 0.2}
+{"rep": 1, "case": "in-hinglish-poha-chai", "name": "Chai (kam cheeni)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 252.0, "confidence": 0.91}
+{"rep": 1, "case": "in-hinglish-poha-chai", "name": "Chai (कम चीनी)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 254.4, "confidence": 0.89}
+{"rep": 1, "case": "in-hinglish-poha-chai", "name": "Chai, kam cheeni", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 244.8, "confidence": 0.96}
+{"rep": 1, "case": "in-hinglish-poha-chai", "name": "Chai, less sugar", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 247.2, "confidence": 0.94}
+{"rep": 1, "case": "in-hinglish-poha-chai", "name": "Chai, lightly sweetened", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 248.4, "confidence": 0.93}
+{"rep": 1, "case": "in-idli-misspelled", "name": "Coconut chutney", "fdc": 2709309, "choice": "1 x typical serving, amount not specified (32 g each)", "choice_grams": 32, "ev_grams": 35.8, "confidence": 0.61}
+{"rep": 1, "case": "in-idli-misspelled", "name": "Idli", "fdc": 2708346, "choice": "2 x 1 item (38 g each)", "choice_grams": 76, "ev_grams": 85.1, "confidence": 0.86}
+{"rep": 1, "case": "in-idli-misspelled", "name": "Sambar", "fdc": 2707430, "choice": "1 x 1 cup (248 g each)", "choice_grams": 248, "ev_grams": 223.8, "confidence": 0.64}
+{"rep": 1, "case": "in-masala-dosa-removal", "name": "Masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 96.8, "confidence": 0.53}
+{"rep": 1, "case": "in-masala-dosa-removal", "name": "Plain dosa", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 102.7, "confidence": 0.42}
+{"rep": 1, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 97.6, "confidence": 0.52}
+{"rep": 1, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 99.1, "confidence": 0.5}
+{"rep": 1, "case": "in-thali-unstated", "name": "Bhindi sabzi", "fdc": 2709947, "choice": "1 x typical serving, amount not specified (83 g each)", "choice_grams": 83, "ev_grams": 106.7, "confidence": 0.54}
+{"rep": 1, "case": "in-thali-unstated", "name": "Chawal", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 183.3, "confidence": 0.52}
+{"rep": 1, "case": "in-thali-unstated", "name": "Dal", "fdc": 2707427, "choice": "1 x typical serving, amount not specified (240 g each)", "choice_grams": 240, "ev_grams": 238.8, "confidence": 0.44}
+{"rep": 1, "case": "in-thali-unstated", "name": "Raita", "fdc": 2705449, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 60.8, "confidence": 0.85}
+{"rep": 1, "case": "in-thali-unstated", "name": "Roti", "fdc": 2707713, "choice": "3 x 1 medium chappatti or roti (7\") (40 g each)", "choice_grams": 120, "ev_grams": 122.5, "confidence": 0.48}
+{"rep": 1, "case": "it-carbonara-grams", "name": "Spaghetti alla carbonara", "fdc": 2708861, "choice": "1 x typical serving, amount not specified (250 g each)", "choice_grams": 250, "ev_grams": 241.2, "confidence": 0.52}
+{"rep": 1, "case": "kr-ramyun-branded", "name": "Shin Ramyun", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 245.0, "confidence": 0.88}
+{"rep": 1, "case": "kr-ramyun-branded", "name": "Shin Ramyun with egg", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 249.9, "confidence": 0.85}
+{"rep": 1, "case": "mx-tacos-prep", "name": "Guacamole", "fdc": 2709307, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 91.0, "confidence": 0.29}
+{"rep": 1, "case": "ng-jollof-plantain", "name": "Fried plantain", "fdc": 2709559, "choice": "1 x typical serving, amount not specified (85 g each)", "choice_grams": 85, "ev_grams": 112.1, "confidence": 0.62}
+{"rep": 1, "case": "ng-jollof-plantain", "name": "Jollof rice", "fdc": 2709010, "choice": "1 x typical serving, amount not specified (157 g each)", "choice_grams": 157, "ev_grams": 212.8, "confidence": 0.37}
+{"rep": 1, "case": "us-burger-no-bun", "name": "French fries", "fdc": 2709462, "choice": "1 x typical serving, amount not specified (110 g each)", "choice_grams": 110, "ev_grams": 108.9, "confidence": 0.59}
+{"rep": 2, "case": "ctrl-banana", "name": "Banana", "fdc": 2709224, "choice": "1 x 1 banana (126 g each)", "choice_grams": 126, "ev_grams": 126.0, "confidence": 0.96}
+{"rep": 2, "case": "ctrl-rice-grams", "name": "Cooked white rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 158.3, "confidence": 0.8}
+{"rep": 2, "case": "ctrl-rice-grams", "name": "White rice", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 158.5, "confidence": 0.83}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Back bacon", "fdc": 2705889, "choice": "0.5 x typical serving, amount not specified (16 g each)", "choice_grams": 8.0, "ev_grams": 10.8, "confidence": 0.47}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Baked beans", "fdc": 2707390, "choice": "0.5 x typical serving, amount not specified (130 g each)", "choice_grams": 65.0, "ev_grams": 98.1, "confidence": 0.44}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Cooked tomato", "fdc": 2709721, "choice": "0.5 x typical serving, amount not specified (120 g each)", "choice_grams": 60.0, "ev_grams": 66.9, "confidence": 0.49}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Fried egg", "fdc": 2707155, "choice": "0.5 x typical serving, amount not specified (55 g each)", "choice_grams": 27.5, "ev_grams": 32.7, "confidence": 0.58}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Pork sausage", "fdc": 2706191, "choice": "0.5 x typical serving, amount not specified (60 g each)", "choice_grams": 30.0, "ev_grams": 36.3, "confidence": 0.64}
+{"rep": 2, "case": "gb-full-english-partial", "name": "Toast", "fdc": 2707599, "choice": "0.5 x typical serving, amount not specified (25 g each)", "choice_grams": 12.5, "ev_grams": 15.8, "confidence": 0.42}
+{"rep": 2, "case": "in-butter-chicken-addition", "name": "Butter naan", "fdc": 2707613, "choice": "2 x 1 piece (1/4 of 10\" dia) (44 g each)", "choice_grams": 88, "ev_grams": 205.0, "confidence": 0.43}
+{"rep": 2, "case": "in-butter-chicken-addition", "name": "Extra butter", "fdc": 2710155, "choice": "1 x 1 tablespoon (14 g each)", "choice_grams": 14, "ev_grams": 19.8, "confidence": 0.22}
+{"rep": 2, "case": "in-hinglish-poha-chai", "name": "Chai (kam cheeni)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 248.4, "confidence": 0.93}
+{"rep": 2, "case": "in-hinglish-poha-chai", "name": "Chai (कम चीनी)", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 253.2, "confidence": 0.9}
+{"rep": 2, "case": "in-hinglish-poha-chai", "name": "Chai, kam cheeni", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 247.2, "confidence": 0.95}
+{"rep": 2, "case": "in-hinglish-poha-chai", "name": "Chai, less sugar", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 247.2, "confidence": 0.94}
+{"rep": 2, "case": "in-hinglish-poha-chai", "name": "Chai, lightly sweetened", "fdc": 2710506, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 252.0, "confidence": 0.91}
+{"rep": 2, "case": "in-idli-misspelled", "name": "Coconut chutney", "fdc": 2709309, "choice": "1 x typical serving, amount not specified (32 g each)", "choice_grams": 32, "ev_grams": 36.1, "confidence": 0.56}
+{"rep": 2, "case": "in-idli-misspelled", "name": "Idli", "fdc": 2708346, "choice": "2 x 1 item (38 g each)", "choice_grams": 76, "ev_grams": 89.7, "confidence": 0.79}
+{"rep": 2, "case": "in-idli-misspelled", "name": "Sambar", "fdc": 2707430, "choice": "1 x 1 cup (248 g each)", "choice_grams": 248, "ev_grams": 222.6, "confidence": 0.6}
+{"rep": 2, "case": "in-masala-dosa-removal", "name": "Masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 100.5, "confidence": 0.48}
+{"rep": 2, "case": "in-masala-dosa-removal", "name": "Plain dosa", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 101.3, "confidence": 0.47}
+{"rep": 2, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 99.4, "confidence": 0.52}
+{"rep": 2, "case": "in-masala-dosa-removal", "name": "Plain masala dosa (without potato filling)", "fdc": 2708347, "choice": "1 x typical serving, amount not specified (80 g each)", "choice_grams": 80, "ev_grams": 99.0, "confidence": 0.53}
+{"rep": 2, "case": "in-thali-unstated", "name": "Bhindi sabzi", "fdc": 2709947, "choice": "1 x typical serving, amount not specified (83 g each)", "choice_grams": 83, "ev_grams": 104.7, "confidence": 0.57}
+{"rep": 2, "case": "in-thali-unstated", "name": "Chawal", "fdc": 2708408, "choice": "1 x 1 cup, cooked (158 g each)", "choice_grams": 158, "ev_grams": 184.5, "confidence": 0.54}
+{"rep": 2, "case": "in-thali-unstated", "name": "Dal", "fdc": 2707427, "choice": "1 x 1 cup (240 g each)", "choice_grams": 240, "ev_grams": 238.8, "confidence": 0.44}
+{"rep": 2, "case": "in-thali-unstated", "name": "Raita", "fdc": 2705449, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 61.0, "confidence": 0.82}
+{"rep": 2, "case": "in-thali-unstated", "name": "Roti", "fdc": 2707713, "choice": "3 x 1 medium chappatti or roti (7\") (40 g each)", "choice_grams": 120, "ev_grams": 122.1, "confidence": 0.54}
+{"rep": 2, "case": "it-carbonara-grams", "name": "Spaghetti alla carbonara", "fdc": 2708861, "choice": "1 x typical serving, amount not specified (250 g each)", "choice_grams": 250, "ev_grams": 241.2, "confidence": 0.48}
+{"rep": 2, "case": "kr-ramyun-branded", "name": "Shin Ramyun", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 245.0, "confidence": 0.86}
+{"rep": 2, "case": "kr-ramyun-branded", "name": "Shin Ramyun with egg", "fdc": 2709159, "choice": "1 x typical serving, amount not specified (245 g each)", "choice_grams": 245, "ev_grams": 247.5, "confidence": 0.88}
+{"rep": 2, "case": "mx-tacos-prep", "name": "Guacamole", "fdc": 2709307, "choice": "1 x typical serving, amount not specified (60 g each)", "choice_grams": 60, "ev_grams": 91.1, "confidence": 0.25}
+{"rep": 2, "case": "ng-jollof-plantain", "name": "Fried plantain", "fdc": 2709559, "choice": "1 x typical serving, amount not specified (85 g each)", "choice_grams": 85, "ev_grams": 105.5, "confidence": 0.65}
+{"rep": 2, "case": "ng-jollof-plantain", "name": "Jollof rice", "fdc": 2709010, "choice": "1 x 1 cup (209 g each)", "choice_grams": 209, "ev_grams": 208.9, "confidence": 0.39}
+{"rep": 2, "case": "us-burger-no-bun", "name": "French fries", "fdc": 2709462, "choice": "1 x typical serving, amount not specified (110 g each)", "choice_grams": 110, "ev_grams": 110.0, "confidence": 0.55}
