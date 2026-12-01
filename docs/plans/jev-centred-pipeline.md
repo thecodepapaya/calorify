@@ -47,21 +47,41 @@ Most of that time is spent generating output tokens that Jev or code could repla
 
 ## 4. Target shape
 
-```text
-text  ──► LLM: what is in the meal (names, generic names, stated amounts)
-photo ──► LLM with vision: what is in the meal, and what it looks like (count, container, how full)
-      ──► embedding and lexical candidate search                        ~0.1 s
-      ──► one Jev round: dish or USDA row, grams, fat, preparation,     ~0.3 to 0.6 s
-          stated or not, branded, optional ingredients
-      ──► code: grams x kcal per 100 g, ranges, clarification triggers
-dishes without a confident match ──► pass 2, with Jev's rows and grams rescaled to the component
-display text ──► separate call, alongside
-```
+High-level design of the whole system after the redesign: [jev-centred-pipeline.excalidraw](jev-centred-pipeline.excalidraw). Open it with the Excalidraw VS Code extension or at excalidraw.com. Lanes show who does what (LLM, code, Jev, data). Each box carries a worked example, "2 idlis with coconut chutney and a cup of sambar": idli and sambar match Survey dish rows, and coconut chutney has no right row, so it takes the fallback. The same example is written out in [Worked example](#worked-example) below. Today's pipeline is in the [pipeline doc](../../backend/docs/meal-analysis-pipeline.md#pipeline-overview).
+
+| Part | Handles | Never handles |
+|---|---|---|
+| LLM | What is in the meal, generic names for search, stated amounts, what a photo shows, ingredient lists for unmatched dishes, display text | Calories, row choice, unstated portion numbers |
+| Jev | Every closed choice: dish or USDA row, grams over a fixed scale, stated or not, branded, fat level, optional ingredients, portion eaten, meal type, health score | Open text, calories, images (not production-ready) |
+| Code | Candidate search, confidence gates, medians and ranges, all arithmetic, clarification triggers | Judgement calls |
+| USDA database | Calories and macros per 100 g | - |
+
+The wait is extraction plus one Jev round for a matched dish. An unmatched dish adds pass 2 and a second Jev round. Open choices in this shape are marked in section 6: the quantity method (decision 2), the dish-row policy (3), display text (6) and partial eating (7).
 
 - **Decided (2026-12-01): photos keep an LLM call first, then Jev, in sequence.** Jev's image support is not production-ready.
 - **Decided (2026-12-01): calories stay with the USDA database.** Jev never estimates calories directly. Its direct estimates were the most consistent option tested (2% spread), but consistently wrong is not acceptable (idli +90%, tacos −37%).
 - **For a matched dish, the wait is the extraction call plus about 0.4 s,** against about 7 s today. The extraction call becomes nearly all of the wait, so its output length is the main lever left.
 - **In the simulation on recorded runs, this shape cut golden spread a lot.** Median fell from 18% to 11% and mean from 41% to 21%. Jev found a dish row for 69% of components (Jev evals, finding 9).
+
+### Worked example
+
+The diagram's steps as text, for "2 idlis with coconut chutney and a cup of sambar" (country IN, 08:30). The kcal come from local USDA rows. The idli piece weight (38 g) is the USDA Survey portion. Two inputs are illustrative: Jev's probabilities and the 240 g for a cup of sambar.
+
+| Step | Who | Example |
+|---|---|---|
+| Input | App | The text, with country, locale and time; or a photo of the plate |
+| 1. Extraction | LLM | idli, count 2 (stated); coconut chutney, amount not given; sambar, "a cup" (stated). No guessed numbers. For a photo it describes the plate: "2 idlis on a steel plate, small bowl of white chutney, katori of sambar ¾ full" |
+| Display text | LLM, in parallel | Name "South Indian breakfast", quantity, and a tip. Off the path the user waits on |
+| 2. Candidate search | Code (Ollama embeddings, pgvector, lexical) | Shortlists from the dish, base and branded pools. Coconut chutney's shortlist holds only the fruit "Chutney" row (246 kcal per 100 g) and raw coconut, plus "None of these" |
+| 3. Jev round 1 | Jev, one request | Rows: idli to Idli 0.91, sambar to "Sambar, vegetable stew" 0.88, coconut chutney to "None of these" 0.72. Chutney grams: median 40 g (p10 20 g, p90 75 g). Sambar "a cup": 240 g. Stated: yes 0.99. Branded: no 0.98. Fat level: medium. Meal type: breakfast 0.94 |
+| 4. Confident dish row? | Code | Idli and sambar use their dish rows. Coconut chutney has none, so it takes the fallback |
+| 5. Pass 2 (fallback only) | LLM | Coconut chutney: grated coconut 25 g, roasted chana dal 8 g, green chilli 2 g, a pinch of salt |
+| 6. Jev round 2 | Jev | One row per ingredient: coconut to "Nuts, coconut meat, raw" 0.86; chana dal to "Chickpeas, mature seeds" 0.64; chilli to "Peppers, hot chili, green" 0.93 |
+| 7. Arithmetic | Code | Idli: 2 × 38 g × 1.28 = 97 kcal. Sambar: 240 g × 0.86 = 206 kcal. Chutney: 35 g of ingredients gives 120 kcal; rescaled to Jev's 40 g that is 137 kcal, range 69–257. Meal about 440 kcal |
+| 8. Ask a question? | Code | The chutney range is wide on a calorie-dense item, so ask "How much chutney?" (1 tbsp, 2 tbsp, small bowl). At most 2 questions |
+| Output | Postgres, app | The result and question go to `meal_analysis` and `llm_call`; the app polls for the result |
+
+Without step 4's gate, the coconut chutney would get the fruit chutney row: 246 kcal per 100 g, with no coconut in it. Jev evals finding 8 records that harmful miss.
 
 ## 5. Quantities with Jev
 
