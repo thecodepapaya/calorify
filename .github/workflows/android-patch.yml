@@ -53,7 +53,7 @@ jobs:
           shorebird-token: ${{ secrets.SHOREBIRD_TOKEN }}
 
       - name: Create Shorebird Android patch
-        uses: shorebirdtech/shorebird-patch@06df73215dc3fafdef1d949fe4866a6822d145f9 # v1
+        uses: shorebirdtech/shorebird-patch@5926a7550cbe6e024e6d6be074d2ab712aa62ba9 # v1
         env:
           MEASURE_API_KEY: ${{ secrets.MEASURE_API_KEY }}
         with:
