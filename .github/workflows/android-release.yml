@@ -67,7 +67,7 @@ jobs:
           df -h /
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
         with:
           ruby-version: "3.3.13"
           bundler-cache: true
@@ -97,7 +97,7 @@ jobs:
         run: bundle exec fastlane android validate_changelog
 
       - name: Build Android AppBundle with Shorebird
-        uses: shorebirdtech/shorebird-release@8605c991e8f513451c775ae3909984e9476748a2 # v1
+        uses: shorebirdtech/shorebird-release@a1cf9110be72c8488ed82e4e16bbb07fc5940158 # v1
         env:
           MEASURE_API_KEY: ${{ secrets.MEASURE_API_KEY }}
         with:
