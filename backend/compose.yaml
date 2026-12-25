@@ -15,8 +15,6 @@ services:
         condition: service_healthy
       ollama:
         condition: service_healthy
-      phoenix:
-        condition: service_started
     secrets: [ "firebase-adminsdk.json" ]
     healthcheck:
       test: [ "CMD-SHELL", "wget -q -O - http://localhost:8000/ready > /dev/null || exit 1" ]
@@ -54,7 +52,10 @@ services:
       retries: 5
 
   ollama:
-    image: ollama/ollama:latest
+    # CPU-only build of ollama/ollama without the bundled CUDA libraries (~0.5GB instead of ~4.3GB).
+    # Upgrade: docker compose build --pull ollama && docker compose up -d ollama
+    image: ollama-cpu:latest
+    build: ./ollama-cpu
     container_name: ollama
     restart: unless-stopped
     ports: [ "11435:11434" ]
@@ -75,23 +76,10 @@ services:
       retries: 3
       start_period: 10s
 
-  phoenix:
-    image: arizephoenix/phoenix:latest
-    container_name: phoenix
-    restart: unless-stopped
-    ports:
-      - "6006:6006"
-    environment:
-      - PHOENIX_WORKING_DIR=/mnt/data
-      - PHOENIX_ENABLE_AUTH=false
-    volumes:
-      - phoenix_data:/mnt/data
-
 volumes:
   calorify_pgdata:
   usda_pgdata:
   ollama_models:
-  phoenix_data:
 
 secrets:
   firebase-adminsdk.json:

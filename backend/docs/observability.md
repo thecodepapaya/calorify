@@ -4,9 +4,9 @@ The Go backend has three sources of pipeline visibility: OpenTelemetry traces, t
 
 ## Distributed Tracing (OpenTelemetry)
 
-Distributed tracing is configured in `internal/telemetry/telemetry.go` using the OpenTelemetry Go SDK and OTLP HTTP exporter (collected by the Phoenix container in `compose.yaml`).
+Distributed tracing is configured in `internal/telemetry/telemetry.go` using the OpenTelemetry Go SDK and OTLP HTTP exporter. No collector runs in `compose.yaml` (the Phoenix container was removed); point the exporter at any OTLP HTTP collector to collect traces.
 
-- **Collector Target**: Configured via `OTEL_EXPORTER_OTLP_ENDPOINT` (default `http://localhost:6006`, the Phoenix container).
+- **Collector Target**: Configured via `OTEL_EXPORTER_OTLP_ENDPOINT` (default `http://localhost:6006`). With nothing listening there, span exports fail in the background and the pipeline is unaffected.
 - **Instrumented Spans** (see `internal/analysis/service.go`):
   - `meal_analysis_pipeline`: root span for the full background pipeline, carrying analysis id, user uid, input text/image attributes.
   - `decompose_components`: Pass 1 LLM component decomposition.
